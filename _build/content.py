@@ -362,9 +362,9 @@ PROJECTS = [
         ],
         "links": [("Open the live simulation", "../lab/swirl-orbits.html")],
         "body": [
-            ("p", "It started with a question: if you pull the plug in a tank of water, can you have three swirls turning around a common centre instead of one? You can. Swirls that spin the same way push each other around, and up to seven of them settle into a turning polygon that holds its shape."),
+            ("p", "It started with a question: if you pull the plug in a tank of water, can you have three swirls turning around a common centre instead of one? You can. Swirls that spin the same way push each other around, and up to six of them settle into a turning polygon that holds its shape. Seven only just."),
             ("p", "Open a drain in the middle and the polygon starts to fall inwards. The swirls speed up as they get closer and merge, one by one, into a single vortex. It is the same dance as two black holes spiralling into each other. The difference is that a vortex can be torn apart again, and a black hole never can."),
-            ("p", "The green specks are drops of water carried by the flow; the orange dots are the swirls. Set seven swirls, close the drain and nudge one: the ring trembles and keeps turning, and sometimes one swirl drops into the middle while the other six carry on around it."),
+            ("p", "The green specks are drops of water carried by the flow; the orange dots are the swirls. Set seven swirls, close the drain and nudge one: the ring trembles and keeps turning for a while. Sometimes one swirl drops into the middle while the other six carry on around it; leave it long enough and the ring falls apart into chaos, swirls pairing up and wandering, never settling again."),
         ],
     },
     {
