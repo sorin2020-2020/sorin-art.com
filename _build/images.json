@@ -1582,5 +1582,21 @@
   "m": "assets/img/not-alone-37-m.jpg",
   "mh": 506,
   "mw": 900
+ },
+ "media/swirl-orbits/cover.jpg": {
+  "l": "assets/img/swirl-orbits-01-l.jpg",
+  "lh": 1080,
+  "lw": 1080,
+  "m": "assets/img/swirl-orbits-01-m.jpg",
+  "mh": 900,
+  "mw": 900
+ },
+ "media/swirl-orbits/poster.jpg": {
+  "l": "assets/img/swirl-orbits-02-l.jpg",
+  "lh": 1080,
+  "lw": 1080,
+  "m": "assets/img/swirl-orbits-02-m.jpg",
+  "mh": 900,
+  "mw": 900
  }
 }

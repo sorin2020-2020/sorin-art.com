@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swirl orbits — Sorin Angeleanu</title>
+<style>
+  @font-face { font-family:"Archivo"; src:url("../assets/fonts/archivo-latin.woff2") format("woff2"); font-weight:100 900; font-display:swap; }
+  :root { --paper:#ecedef; --ink:#000; --mute:#585d65; --line:#c6c9ce; --signal:#1f2bff; --bg:#0b0b0b; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; background:var(--paper); color:var(--ink); font-family:"Archivo",system-ui,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:20px 16px 56px; }
+  nav { display:flex; justify-content:space-between; font-size:14px; margin-bottom:28px; }
+  a { color:var(--signal); }
+  h1 { font-weight:600; font-size:clamp(1.5rem,1.2rem + 1.2vw,2.125rem); margin:0 0 6px; }
+  .sub { color:var(--mute); font-size:15px; margin:0 0 22px; line-height:1.5; max-width:62ch; }
+  .stage { position:relative; width:100%; max-width:min(92vw,78vh); margin:0 auto; }
+  canvas { width:100%; aspect-ratio:1; display:block; background:var(--bg); }
+  .rec { position:absolute; top:12px; left:12px; display:none; align-items:center; gap:8px; font-size:13px; color:#fff; background:rgba(0,0,0,.6); padding:4px 10px; border-radius:999px; }
+  .rec.on { display:flex; }
+  .dot { width:9px; height:9px; border-radius:50%; background:#E24B4A; animation:b 1s infinite; }
+  @keyframes b { 50% { opacity:.25; } }
+  .row { display:flex; align-items:center; gap:12px; margin:14px 0 0; }
+  .row label { font-size:14px; color:var(--mute); min-width:90px; }
+  .row input { flex:1; accent-color:var(--signal); }
+  .row output { font-size:14px; min-width:28px; text-align:right; }
+  .btns { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+  button { font:inherit; font-size:14px; color:var(--ink); background:transparent; border:1px solid var(--ink); padding:8px 14px; cursor:pointer; }
+  button:hover { background:var(--ink); color:var(--paper); }
+  button.primary { background:var(--signal); border-color:var(--signal); color:#fff; }
+  #status { font-size:13px; color:var(--mute); margin:12px 0 0; min-height:1.2em; }
+  .stage:fullscreen { max-width:none; display:flex; align-items:center; justify-content:center; background:var(--bg); }
+  .stage:fullscreen canvas { width:auto; height:100vh; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="../index.html">← sorin-art.com</a><a href="../work/swirl-orbits.html">About this work</a></nav>
+  <h1>Swirl orbits</h1>
+  <p class="sub">Point vortices spinning the same way orbit their common centre. Up to seven hold as a stable polygon; a drain pulls them into an inspiral and merger.</p>
+
+  <div class="stage" id="stage">
+    <canvas id="c" width="1080" height="1080" aria-label="Vortex simulation"></canvas>
+    <div class="rec" id="recBadge"><span class="dot"></span><span id="recTime">30</span>s</div>
+  </div>
+
+  <div class="row"><label for="n">Swirls</label><input type="range" id="n" min="2" max="7" step="1" value="7"><output id="no">7</output></div>
+  <div class="row"><label for="q">Drain pull</label><input type="range" id="q" min="0" max="100" step="1" value="0"><output id="qo">0</output></div>
+  <div class="row"><label for="t">Trail length</label><input type="range" id="t" min="1" max="20" step="1" value="8"><output id="to">8</output></div>
+
+  <div class="btns">
+    <button id="reset">Reset</button>
+    <button id="nudge">Nudge one</button>
+    <button id="pause">Pause</button>
+    <button id="full">Fullscreen</button>
+    <button id="record" class="primary">Record 30 s</button>
+  </div>
+  <p id="status"></p>
+</main>
+
+<script>
+(() => {
+  const S = 1080;
+  const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+  const $ = id => document.getElementById(id);
+  const nEl = $('n'), qEl = $('q'), tEl = $('t'), statusEl = $('status');
+  const BG = '#0b0b0b';
+  const D2 = 0.0009, TRACERS = 2600, SUB = 6, DT = 0.004;
+  let V = [], P = [], paused = false;
+
+  const rp = () => { const r = Math.sqrt(Math.random()) * 0.95, a = Math.random() * 6.2832; return { x: r * Math.cos(a), y: r * Math.sin(a) }; };
+
+  function reset(nudge) {
+    const n = +nEl.value; V = [];
+    for (let i = 0; i < n; i++) { const a = 2 * Math.PI * i / n; V.push({ x: 0.4 * Math.cos(a), y: 0.4 * Math.sin(a), g: 1 }); }
+    if (nudge && V.length) V[0].x += 0.07;
+    P = []; for (let i = 0; i < TRACERS; i++) P.push(rp());
+    ctx.fillStyle = BG; ctx.fillRect(0, 0, S, S);
+  }
+
+  function vel(x, y, skip) {
+    let u = 0, v = 0;
+    for (let j = 0; j < V.length; j++) {
+      if (j === skip) continue;
+      const k = V[j], dx = x - k.x, dy = y - k.y, f = k.g / (2 * Math.PI * (dx * dx + dy * dy + D2));
+      u -= f * dy; v += f * dx;
+    }
+    const Q = +qEl.value * 0.0008, s = -Q / (2 * Math.PI * (x * x + y * y + 0.0004));
+    return [u + s * x, v + s * y];
+  }
+  const vv = () => V.map((k, i) => vel(k.x, k.y, i));
+
+  function step(dt) {
+    const k1 = vv(), sv = V.map(k => ({ x: k.x, y: k.y }));
+    V.forEach((k, i) => { k.x += k1[i][0] * dt / 2; k.y += k1[i][1] * dt / 2; });
+    const k2 = vv();
+    V.forEach((k, i) => { k.x = sv[i].x + k2[i][0] * dt; k.y = sv[i].y + k2[i][1] * dt; });
+    for (let i = 0; i < V.length; i++) for (let j = i + 1; j < V.length; j++) {
+      const a = V[i], b = V[j], dx = a.x - b.x, dy = a.y - b.y;
+      if (dx * dx + dy * dy < 0.0025) {
+        const g = a.g + b.g; a.x = (a.x * a.g + b.x * b.g) / g; a.y = (a.y * a.g + b.y * b.g) / g; a.g = g;
+        V.splice(j, 1); j--;
+      }
+    }
+    const Q = +qEl.value;
+    for (const p of P) {
+      const u = vel(p.x, p.y, -1); p.x += u[0] * dt; p.y += u[1] * dt;
+      const r2 = p.x * p.x + p.y * p.y;
+      if (r2 > 1 || (Q > 0 && r2 < 0.0009)) { const n = rp(); p.x = n.x; p.y = n.y; }
+    }
+  }
+
+  const X = x => S / 2 + x * S * 0.475;
+
+  function draw() {
+    const fade = 0.32 / +tEl.value;
+    ctx.fillStyle = `rgba(11,11,11,${fade.toFixed(3)})`; ctx.fillRect(0, 0, S, S);
+    ctx.fillStyle = 'rgba(93,202,165,0.85)';
+    for (const p of P) ctx.fillRect(X(p.x) - 1.4, X(p.y) - 1.4, 2.8, 2.8);
+    if (+qEl.value > 0) { ctx.strokeStyle = '#878787'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(S / 2, S / 2, 10, 0, 6.2832); ctx.stroke(); }
+    ctx.fillStyle = '#D85A30';
+    for (const k of V) { ctx.beginPath(); ctx.arc(X(k.x), X(k.y), 7 + 7 * Math.sqrt(k.g), 0, 6.2832); ctx.fill(); }
+  }
+
+  function loop() { if (!paused) for (let i = 0; i < SUB; i++) step(DT); draw(); requestAnimationFrame(loop); }
+
+  nEl.addEventListener('input', () => { $('no').textContent = nEl.value; reset(false); });
+  qEl.addEventListener('input', () => { $('qo').textContent = qEl.value; });
+  tEl.addEventListener('input', () => { $('to').textContent = tEl.value; });
+  $('reset').onclick = () => reset(false);
+  $('nudge').onclick = () => { if (V.length) V[0].x += 0.07; };
+  $('pause').onclick = () => { paused = !paused; $('pause').textContent = paused ? 'Play' : 'Pause'; };
+  $('full').onclick = () => { const st = $('stage'); if (document.fullscreenElement) document.exitFullscreen(); else if (st.requestFullscreen) st.requestFullscreen(); };
+  document.addEventListener('keydown', e => { if (e.key === 'f' || e.key === 'F') $('full').click(); if (e.key === ' ') { e.preventDefault(); $('pause').click(); } });
+
+  let recording = false;
+  function pickType() {
+    const types = ['video/mp4;codecs=avc1', 'video/mp4', 'video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm'];
+    return types.find(t => window.MediaRecorder && MediaRecorder.isTypeSupported(t)) || '';
+  }
+  $('record').onclick = () => {
+    if (recording) return;
+    if (!window.MediaRecorder || !cv.captureStream) { statusEl.textContent = 'Recording is not supported in this browser. Try Chrome, Edge, Firefox or Safari 14.1+.'; return; }
+    const type = pickType(), ext = type.includes('mp4') ? 'mp4' : 'webm';
+    const stream = cv.captureStream(60);
+    const rec = new MediaRecorder(stream, type ? { mimeType: type, videoBitsPerSecond: 12e6 } : { videoBitsPerSecond: 12e6 });
+    const chunks = [];
+    rec.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
+    rec.onstop = () => {
+      recording = false; $('recBadge').classList.remove('on'); $('record').textContent = 'Record 30 s';
+      const blob = new Blob(chunks, { type: type || 'video/webm' });
+      const url = URL.createObjectURL(blob), name = `swirl-orbits-${V.length}-${Date.now()}.${ext}`;
+      const a = document.createElement('a'); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+      statusEl.innerHTML = '';
+      const link = document.createElement('a'); link.id = 'dl'; link.href = url; link.download = name; link.textContent = `Download again (${(blob.size / 1e6).toFixed(1)} MB, ${ext})`;
+      statusEl.append('Saved. ', link);
+    };
+    if (paused) $('pause').click();
+    recording = true; rec.start(1000);
+    $('recBadge').classList.add('on'); $('record').textContent = 'Recording…'; statusEl.textContent = '';
+    let left = 30; $('recTime').textContent = left;
+    const iv = setInterval(() => { left--; $('recTime').textContent = left; if (left <= 0) { clearInterval(iv); rec.stop(); stream.getTracks().forEach(t => t.stop()); } }, 1000);
+  };
+
+  reset(true); loop();
+})();
+</script>
+</body>
+</html>

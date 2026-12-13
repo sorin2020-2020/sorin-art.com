@@ -346,6 +346,28 @@ PROJECTS = [
     },
     # ---------------- In progress
     {
+        "slug": "swirl-orbits",
+        "group": "techno-art-vibe-coding",
+        "title": "Swirl Orbits",
+        "year": "2026",
+        "medium": "Live simulation in the browser, written with AI",
+        "summary": "Seven whirlpools circling a common centre, holding their shape or falling into one. A sketch for Merging Black Holes that you can play with.",
+        "cover": "media/swirl-orbits/cover.jpg",
+        "clip": {"src": "assets/video/swirl-orbits.mp4", "poster": "media/swirl-orbits/poster.jpg",
+                 "caption": "Seven swirls, one of them nudged out of place, with the drain closed. Recorded from the simulation."},
+        "meta": [
+            ("Status", "Live: open the simulation and record your own 30 second video"),
+            ("Code", "Written in conversation with Claude (Anthropic)"),
+            ("Related", "Merging Black Holes"),
+        ],
+        "links": [("Open the live simulation", "../lab/swirl-orbits.html")],
+        "body": [
+            ("p", "It started with a question: if you pull the plug in a tank of water, can you have three swirls turning around a common centre instead of one? You can. Swirls that spin the same way push each other around, and up to seven of them settle into a turning polygon that holds its shape."),
+            ("p", "Open a drain in the middle and the polygon starts to fall inwards. The swirls speed up as they get closer and merge, one by one, into a single vortex. It is the same dance as two black holes spiralling into each other. The difference is that a vortex can be torn apart again, and a black hole never can."),
+            ("p", "The green specks are drops of water carried by the flow; the orange dots are the swirls. Set seven swirls, close the drain and nudge one: the ring trembles and keeps turning, and sometimes one swirl drops into the middle while the other six carry on around it."),
+        ],
+    },
+    {
         "slug": "teaching-a-cnc-to-touch",
         "group": "techno-art-vibe-coding",
         "title": "Teaching a CNC to Touch",
