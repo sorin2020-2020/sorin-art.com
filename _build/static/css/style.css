@@ -398,3 +398,38 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 .jewel-band .thesis-band-title { overflow-wrap: normal; word-break: keep-all; hyphens: none; font-size: clamp(1.9rem, 0.9rem + 2.4vw, 3.4rem); font-size: min(3.75rem, 14.5cqi); }
 .next-version { margin-top: clamp(56px, 8vw, 112px); }
 .nv-text { margin-top: 28px; }
+
+/* ---------- footer: the working ant (links to the studio machine monitor) */
+.ant-track { position: relative; height: 34px; margin-top: 28px; }
+.ant { position: absolute; left: 0; bottom: 0; color: var(--mute); line-height: 0; animation: ant-x 40s linear infinite; }
+.ant:hover, .ant:focus-visible { color: var(--signal); }
+.ant svg { display: block; animation: ant-flip 40s steps(1) infinite; }
+.ant .legs-a { animation: ant-step 0.5s steps(1) infinite; }
+.ant .legs-b { animation: ant-step 0.5s steps(1) infinite reverse; }
+@keyframes ant-x { 0% { left: 0; } 50% { left: calc(100% - 52px); } 100% { left: 0; } }
+@keyframes ant-flip { 0% { transform: scaleX(1); } 50% { transform: scaleX(-1); } }
+@keyframes ant-step { 0% { opacity: 1; } 50% { opacity: 0; } }
+.ant:hover, .ant:hover svg, .ant:hover .legs-a, .ant:hover .legs-b { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .ant, .ant svg, .ant .legs-a, .ant .legs-b { animation: none; }
+  .ant .legs-b { opacity: 0; }
+}
+
+/* ---------- studio machine monitor */
+.monitor { max-width: 900px; margin: clamp(32px, 6vw, 72px) 0; }
+.monitor h1 { font-size: var(--step-3); font-weight: 700; font-stretch: 112%; line-height: 1; letter-spacing: -0.02em; margin: 0 0 0.3em; }
+.monitor .mon-lead { color: var(--mute); margin: 0 0 2rem; }
+.mon-state { display: inline-block; padding: 0.35em 0.8em; font-weight: 700; letter-spacing: 0.04em; border: 2px solid currentColor; }
+.mon-state[data-s="RUN"] { color: #0a8a3a; }
+.mon-state[data-s="IDLE"] { color: var(--signal); }
+.mon-state[data-s="HOLD"], .mon-state[data-s="DOOR"] { color: #b86e00; }
+.mon-state[data-s="ALARM"], .mon-state[data-s="DISCONNECTED"], .mon-state[data-s="NO PENDANT"], .mon-state[data-s="OFFLINE"] { color: #d0002a; }
+.mon-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem 2rem; margin: 2rem 0; }
+.mon-grid dt { color: var(--mute); font-size: var(--step--1); margin-bottom: 0.2em; }
+.mon-grid dd { margin: 0; font-variant-numeric: tabular-nums; font-size: var(--step-0); overflow-wrap: anywhere; }
+.mon-bar { height: 10px; background: var(--plate); margin: 0.4rem 0 2rem; }
+.mon-bar span { display: block; height: 100%; width: 0; background: var(--signal); transition: width 0.6s; }
+.mon-events { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); font-size: var(--step--1); }
+.mon-events li { padding: 0.5em 0; border-bottom: 1px solid var(--line); display: flex; gap: 1.5em; }
+.mon-events time { color: var(--mute); min-width: 9em; font-variant-numeric: tabular-nums; }
+.mon-note { color: var(--mute); font-size: var(--step--1); margin-top: 2rem; }

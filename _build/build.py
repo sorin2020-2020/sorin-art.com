@@ -86,8 +86,18 @@ def nice_date(iso):
     return f"{d.day} {d.strftime('%B %Y')}"
 
 
+# ---------------------------------------------------------------- the working ant (link to the studio machine monitor)
+ANT_LINK = """<div class="ant-track"><a class="ant" href="monitor.html" aria-label="Studio machine monitor" title="studio machine">
+<svg viewBox="0 0 40 24" width="52" height="31" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+<g class="legs-a"><path d="M14 13 L10 20"/><path d="M20 13 L20 21"/><path d="M26 13 L30 20"/></g>
+<g class="legs-b"><path d="M14 13 L9 18"/><path d="M20 13 L22 21"/><path d="M26 13 L31 18"/></g>
+<path d="M33 8 Q36 3 39 4"/><path d="M33 8 Q34 2 37 1"/></g>
+<g fill="currentColor"><ellipse cx="10" cy="12" rx="6" ry="4"/><ellipse cx="20" cy="12" rx="3.2" ry="2.6"/><circle cx="29" cy="10" r="3.4"/>
+<rect class="crumb" x="25" y="3" width="5" height="3" rx="1"/></g></svg></a></div>
+"""
+
 # ---------------------------------------------------------------- html helpers
-def page(title, body, depth=0, desc=None, cls="", path="", image=None, extra_head=""):
+def page(title, body, depth=0, desc=None, cls="", path="", image=None, extra_head="", ant=False):
     r = "../" * depth
     desc = desc or f"{ARTIST['name']}, {ARTIST['tagline'][0].lower()}{ARTIST['tagline'][1:]}"
     full = title if title == ARTIST["name"] else f"{title} | {ARTIST['name']}"
@@ -131,7 +141,7 @@ def page(title, body, depth=0, desc=None, cls="", path="", image=None, extra_hea
     <li>{e(ARTIST['location'])}</li>
     <li>&copy; <span data-year>2026</span> {e(ARTIST['name'])}</li>
   </ul>
-</footer>
+{ANT_LINK if ant else ''}</footer>
 <script src="{r}assets/js/main.js?v={ASSET_V}" defer></script>
 </body>
 </html>
@@ -296,7 +306,7 @@ feat = PROJECTS[0]
 OG_DEFAULT = img_meta[feat["lead"]]["l"]
 
 # ---------------------------------------------------------------- clean generated files
-for f in ("index.html", "about.html", "404.html", "jewellery.html"):
+for f in ("index.html", "about.html", "404.html", "jewellery.html", "monitor.html"):
     if os.path.exists(os.path.join(OUT, f)):
         os.remove(os.path.join(OUT, f))
 shutil.rmtree(os.path.join(OUT, "work"), ignore_errors=True)
@@ -484,7 +494,7 @@ index_body = f"""<section class="hero">
 {chr(10).join(groups_html)}
 </div>"""
 with open(os.path.join(OUT, "index.html"), "w") as f:
-    f.write(page(ARTIST["name"], index_body, cls="is-home", path=""))
+    f.write(page(ARTIST["name"], index_body, cls="is-home", path="", ant=True))
 
 # ---------------------------------------------------------------- jewellery
 if JEWELLERY:
@@ -548,6 +558,66 @@ about_body = f"""<article class="about">
 with open(os.path.join(OUT, "about.html"), "w") as f:
     f.write(page("About", about_body, desc=f"About {ARTIST['name']}, interactive media artist based in {ARTIST['location']}.",
                  cls="is-about", path="about.html", image=portrait["l"]))
+
+
+# ---------------------------------------------------------------- studio machine monitor (reached only through the ant in the home footer)
+GIST_ID = "2c0137b06cd1d59b5ce603fed916861e"   # set after the PC monitor has made its gist (Documents\\TremorGlove_Project\\cnc_monitor\\gist_id.txt)
+mon_body = """<section class="monitor" aria-live="polite">
+  <h1>Studio machine</h1>
+  <p class="mon-lead">The CNC in the studio, as it reports itself. Updates about once a minute.</p>
+  <p><span class="mon-state" id="m-state" data-s="OFFLINE">waiting</span></p>
+  <dl class="mon-grid">
+    <div><dt>Job</dt><dd id="m-file">-</dd></div>
+    <div><dt>Progress</dt><dd id="m-prog">-</dd></div>
+    <div><dt>Time elapsed / left</dt><dd id="m-time">-</dd></div>
+    <div><dt>Work position (mm)</dt><dd id="m-work">-</dd></div>
+    <div><dt>Machine position (mm)</dt><dd id="m-mach">-</dd></div>
+    <div><dt>Last report</dt><dd id="m-upd">-</dd></div>
+  </dl>
+  <div class="mon-bar"><span id="m-bar"></span></div>
+  <h2 class="mon-h">Recent events</h2>
+  <ul class="mon-events" id="m-events"></ul>
+  <p class="mon-note" id="m-note"></p>
+</section>
+<script>
+(function () {
+  var GIST = (new URLSearchParams(location.search).get("g")) || "%GIST%";
+  var $ = function (id) { return document.getElementById(id); };
+  function pos(c) { return c ? "X " + c.x.toFixed(2) + "   Y " + c.y.toFixed(2) + "   Z " + c.z.toFixed(2) : "-"; }
+  function ago(t) { var s = Math.round((Date.now() - new Date(t)) / 1000); return s < 90 ? s + " s ago" : Math.round(s / 60) + " min ago"; }
+  function show(d) {
+    var stale = (Date.now() - new Date(d.updated)) > 5 * 60 * 1000;
+    var st = stale ? "OFFLINE" : (d.state || "UNKNOWN");
+    $("m-state").textContent = stale ? "offline" : st.toLowerCase();
+    $("m-state").setAttribute("data-s", st);
+    $("m-file").textContent = d.file || "-";
+    $("m-prog").textContent = d.rows ? d.done + " / " + d.rows + " lines (" + d.percent + " %)" : "-";
+    $("m-bar").style.width = (d.rows ? d.percent : 0) + "%";
+    $("m-time").textContent = d.elapsed ? d.elapsed + " / " + d.remaining : "-";
+    $("m-work").textContent = pos(d.work);
+    $("m-mach").textContent = pos(d.machine);
+    $("m-upd").textContent = new Date(d.updated).toLocaleString() + " (" + ago(d.updated) + ")";
+    var ul = $("m-events"); ul.innerHTML = "";
+    (d.events || []).slice().reverse().forEach(function (ev) {
+      var li = document.createElement("li"), tm = document.createElement("time"), sp = document.createElement("span");
+      tm.textContent = new Date(ev.t).toLocaleString(); sp.textContent = ev.text;
+      li.appendChild(tm); li.appendChild(sp); ul.appendChild(li);
+    });
+    $("m-note").textContent = stale ? "No report for more than 5 minutes: the studio computer is off, asleep, or the monitor is not running." : "";
+  }
+  function load() {
+    if (!GIST || GIST.charAt(0) === "%") { $("m-note").textContent = "The monitor is not connected yet."; return; }
+    fetch("https://api.github.com/gists/" + GIST, { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
+      .then(function (g) { show(JSON.parse(g.files["cnc_status.json"].content)); })
+      .catch(function () { $("m-note").textContent = "Could not reach the status feed right now; trying again in a minute."; });
+  }
+  load(); setInterval(load, 75000);
+})();
+</script>""".replace("%GIST%", GIST_ID)
+with open(os.path.join(OUT, "monitor.html"), "w") as f:
+    f.write(page("Studio machine", mon_body, desc="Live status of the CNC machine in the studio.", cls="is-monitor",
+                 path="monitor.html", extra_head="<meta name=\"robots\" content=\"noindex\">\n"))
 
 # ---------------------------------------------------------------- 404
 nf = """<section class="notfound"><h1>Page not found</h1><p>The page may have moved when the site was rebuilt.</p><p><a href="/index.html">Go to all work</a></p></section>"""

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio machine | Sorin Angeleanu</title>
+<meta name="description" content="Live status of the CNC machine in the studio.">
+<meta property="og:title" content="Studio machine | Sorin Angeleanu">
+<meta property="og:description" content="Live status of the CNC machine in the studio.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sorin-art.com/monitor.html">
+<meta property="og:image" content="https://sorin-art.com/assets/img/not-alone-20-l.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sorin-art.com/monitor.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css?v=7b9384b6">
+<meta name="robots" content="noindex">
+</head>
+<body class="is-monitor">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="site-name" href="index.html">Sorin Angeleanu</a>
+  <nav aria-label="Main">
+    <a href="index.html#work">Work</a>
+    <a href="jewellery.html">Jewellery</a>
+    <a href="about.html">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+<section class="monitor" aria-live="polite">
+  <h1>Studio machine</h1>
+  <p class="mon-lead">The CNC in the studio, as it reports itself. Updates about once a minute.</p>
+  <p><span class="mon-state" id="m-state" data-s="OFFLINE">waiting</span></p>
+  <dl class="mon-grid">
+    <div><dt>Job</dt><dd id="m-file">-</dd></div>
+    <div><dt>Progress</dt><dd id="m-prog">-</dd></div>
+    <div><dt>Time elapsed / left</dt><dd id="m-time">-</dd></div>
+    <div><dt>Work position (mm)</dt><dd id="m-work">-</dd></div>
+    <div><dt>Machine position (mm)</dt><dd id="m-mach">-</dd></div>
+    <div><dt>Last report</dt><dd id="m-upd">-</dd></div>
+  </dl>
+  <div class="mon-bar"><span id="m-bar"></span></div>
+  <h2 class="mon-h">Recent events</h2>
+  <ul class="mon-events" id="m-events"></ul>
+  <p class="mon-note" id="m-note"></p>
+</section>
+<script>
+(function () {
+  var GIST = (new URLSearchParams(location.search).get("g")) || "2c0137b06cd1d59b5ce603fed916861e";
+  var $ = function (id) { return document.getElementById(id); };
+  function pos(c) { return c ? "X " + c.x.toFixed(2) + "   Y " + c.y.toFixed(2) + "   Z " + c.z.toFixed(2) : "-"; }
+  function ago(t) { var s = Math.round((Date.now() - new Date(t)) / 1000); return s < 90 ? s + " s ago" : Math.round(s / 60) + " min ago"; }
+  function show(d) {
+    var stale = (Date.now() - new Date(d.updated)) > 5 * 60 * 1000;
+    var st = stale ? "OFFLINE" : (d.state || "UNKNOWN");
+    $("m-state").textContent = stale ? "offline" : st.toLowerCase();
+    $("m-state").setAttribute("data-s", st);
+    $("m-file").textContent = d.file || "-";
+    $("m-prog").textContent = d.rows ? d.done + " / " + d.rows + " lines (" + d.percent + " %)" : "-";
+    $("m-bar").style.width = (d.rows ? d.percent : 0) + "%";
+    $("m-time").textContent = d.elapsed ? d.elapsed + " / " + d.remaining : "-";
+    $("m-work").textContent = pos(d.work);
+    $("m-mach").textContent = pos(d.machine);
+    $("m-upd").textContent = new Date(d.updated).toLocaleString() + " (" + ago(d.updated) + ")";
+    var ul = $("m-events"); ul.innerHTML = "";
+    (d.events || []).slice().reverse().forEach(function (ev) {
+      var li = document.createElement("li"), tm = document.createElement("time"), sp = document.createElement("span");
+      tm.textContent = new Date(ev.t).toLocaleString(); sp.textContent = ev.text;
+      li.appendChild(tm); li.appendChild(sp); ul.appendChild(li);
+    });
+    $("m-note").textContent = stale ? "No report for more than 5 minutes: the studio computer is off, asleep, or the monitor is not running." : "";
+  }
+  function load() {
+    if (!GIST || GIST.charAt(0) === "%") { $("m-note").textContent = "The monitor is not connected yet."; return; }
+    fetch("https://api.github.com/gists/" + GIST, { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
+      .then(function (g) { show(JSON.parse(g.files["cnc_status.json"].content)); })
+      .catch(function () { $("m-note").textContent = "Could not reach the status feed right now; trying again in a minute."; });
+  }
+  load(); setInterval(load, 75000);
+})();
+</script>
+</main>
+<footer class="site-footer" id="contact">
+  <p class="footer-lead">Commissions, exhibitions and collaborations</p>
+  <p class="footer-mail"><a href="mailto:s.a.d_2026@outlook.com">s.a.d_2026@outlook.com</a></p>
+  <ul class="footer-links">
+    <li><a href="https://www.instagram.com/s.a.d.2026/" rel="noopener" target="_blank">Instagram</a></li>
+    <li>The Hague, the Netherlands</li>
+    <li>&copy; <span data-year>2026</span> Sorin Angeleanu</li>
+  </ul>
+</footer>
+<script src="assets/js/main.js?v=7b9384b6" defer></script>
+</body>
+</html>
