@@ -233,6 +233,39 @@ PROJECTS = [
         },
         "gallery": "",
     },
+    {
+        "slug": "from-pseudocode-to-working-code", "group": "writing",
+        "title": "From Pseudocode to Working Code",
+        "year": "2026",
+        "medium": "Free guide, PDF, 141 pages",
+        "summary": "A practical guide to algorithms for artists, makers and everyone who builds things that react.",
+        "cover": "media/pseudocode-guide/cover.png",
+        "meta": [
+            ("Languages", "Python, C++ (Arduino), Java, R"),
+            ("Inside", "32 chapters, 46 figures, exercises with answers, 46 references"),
+            ("Made with", "Researched and written with Claude (Anthropic)"),
+        ],
+        "links": [
+            ("Read the guide (PDF, 8.6 MB)", "../assets/docs/from-pseudocode-to-working-code.pdf"),
+            ("Download the example programs (ZIP)", "../assets/docs/pseudocode-examples.zip"),
+        ],
+        "body": [
+            ("p", "Before the code comes the plan. This guide is about writing that plan in plain, exact steps, and then turning it into something that runs: a lamp that breathes, a playlist that never repeats itself, an archive that sorts itself out."),
+            ("p", "I asked for it because I want to learn to build things on my own, also without an AI next to me. Every chapter follows the same rhythm: learn, repeat, apply, tell others."),
+            ("h", "What is inside"),
+            ("ul", [
+                "Foundations: how to think in steps, test with a pencil and translate to a real language",
+                "Core algorithms: searching, sorting, recursion, routes, planning, chance",
+                "Installations: calm sensors, timing, state machines, light, motion, OSC and DMX, safety",
+                "Generative art: noise, flocks, cellular automata, plants, dithering, palettes",
+                "Research and data mining: collecting politely, cleaning, reading many texts, finding patterns",
+                "The studio: small automations, working with AI, and one complete project from idea to tested code",
+            ]),
+            ("h", "Tested, with limits"),
+            ("p", "The core algorithms are written in four languages, and all four were run and give the same result. The Arduino sketches were tested on a simulated board, not yet on real hardware. The guide says so wherever something could not be tested."),
+        ],
+        "gallery": "media/pseudocode-guide/page-1.png media/pseudocode-guide/page-2.png media/pseudocode-guide/page-3.png media/pseudocode-guide/page-4.png media/pseudocode-guide/page-5.png media/pseudocode-guide/page-6.png media/pseudocode-guide/page-7.png",
+    },
     # ---------------- Film
     {
         "slug": "darkness",

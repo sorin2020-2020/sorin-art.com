@@ -1583,6 +1583,70 @@
   "mh": 506,
   "mw": 900
  },
+ "media/pseudocode-guide/cover.png": {
+  "l": "assets/img/from-pseudocode-to-working-code-08-l.jpg",
+  "lh": 1200,
+  "lw": 1800,
+  "m": "assets/img/from-pseudocode-to-working-code-08-m.jpg",
+  "mh": 600,
+  "mw": 900
+ },
+ "media/pseudocode-guide/page-1.png": {
+  "l": "assets/img/from-pseudocode-to-working-code-01-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/from-pseudocode-to-working-code-01-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/pseudocode-guide/page-2.png": {
+  "l": "assets/img/from-pseudocode-to-working-code-02-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/from-pseudocode-to-working-code-02-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/pseudocode-guide/page-3.png": {
+  "l": "assets/img/from-pseudocode-to-working-code-03-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/from-pseudocode-to-working-code-03-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/pseudocode-guide/page-4.png": {
+  "l": "assets/img/from-pseudocode-to-working-code-04-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/from-pseudocode-to-working-code-04-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/pseudocode-guide/page-5.png": {
+  "l": "assets/img/from-pseudocode-to-working-code-05-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/from-pseudocode-to-working-code-05-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/pseudocode-guide/page-6.png": {
+  "l": "assets/img/from-pseudocode-to-working-code-06-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/from-pseudocode-to-working-code-06-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/pseudocode-guide/page-7.png": {
+  "l": "assets/img/from-pseudocode-to-working-code-07-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/from-pseudocode-to-working-code-07-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
  "media/swirl-orbits/cover.jpg": {
   "l": "assets/img/swirl-orbits-01-l.jpg",
   "lh": 1080,
