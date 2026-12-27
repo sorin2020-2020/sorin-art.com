@@ -1,5 +1,91 @@
 [
  {
+  "slug": "biomaterials",
+  "group": "guides",
+  "title": "Biomaterials",
+  "year": "2026",
+  "medium": "Free guide, PDF, 45 pages",
+  "summary": "Materials to cook and to grow, for artists: gelatine, seaweed, starch, milk, eggshell, skin from tea, foam from mushroom threads. With six imaginary works.",
+  "cover": "media/biomaterials/cover-v1.png",
+  "book": {
+   "cover": "media/biomaterials/book-v1.png",
+   "pdf": "../assets/docs/biomaterials.pdf",
+   "note": "Free PDF, 45 pages, 2.0 MB",
+   "zip": "../assets/docs/biomaterials-programs.zip",
+   "zip_text": "Download the recipe calculator and sample card (ZIP)"
+  },
+  "meta": [
+   [
+    "For",
+    "Artists, designers, students, schools, and everybody with a pot and patience"
+   ],
+   [
+    "Inside",
+    "27 chapters, 11 recipes, 6 example works, a recipe calculator and a sample card, exercises with answers, 48 references"
+   ],
+   [
+    "Made with",
+    "Researched and written by Claude, an AI by Anthropic, for this studio"
+   ]
+  ],
+  "links": [
+   [
+    "Open the guide (PDF, 2.0 MB)",
+    "../assets/docs/biomaterials.pdf"
+   ],
+   [
+    "Download the recipe calculator and sample card (ZIP)",
+    "../assets/docs/biomaterials-programs.zip"
+   ],
+   [
+    "All guides",
+    "../index.html#guides"
+   ]
+  ],
+  "body": [
+   [
+    "p",
+    "You have a pot, a scale and a packet of gelatine. In three days you can have a sheet that looks like glass, feels like skin and dissolves in hot water. This guide shows how to cook such materials, how to grow others, and how to be honest about how long they live."
+   ],
+   [
+    "p",
+    "The word \"I\" inside the guide is the AI, not me."
+   ],
+   [
+    "h",
+    "What is inside"
+   ],
+   [
+    "ul",
+    [
+     "Before you cook: three words that are not the same, how a recipe works, safety, and a card for every sample",
+     "Cooking: gelatine, agar, starch, alginate, milk, eggshell, and the art of drying",
+     "Growing: a skin of tea, foam of mushroom threads, colour from the garden",
+     "Six imaginary works, from a wall that counts its visitors to a bench that ends in October",
+     "How long will it live? How to sell it, and how to write an honest green label",
+     "People to look up, a plan for twelve weeks, books and films"
+    ]
+   ],
+   [
+    "h",
+    "Good to know"
+   ],
+   [
+    "p",
+    "The recipes come from schools, workshops and studies that are named in the guide. I did not cook them for this guide, and no human expert has checked it yet."
+   ],
+   [
+    "p",
+    "These are not foods. Mould and mushroom spores can make lungs ill, and gelatine at 80 degrees burns: read chapter 4 first."
+   ],
+   [
+    "p",
+    "Version 1, 27 December 2026."
+   ]
+  ],
+  "gallery": "media/biomaterials/page-1-v1.png media/biomaterials/page-2-v1.png media/biomaterials/page-3-v1.png media/biomaterials/page-4-v1.png media/biomaterials/page-5-v1.png media/biomaterials/page-6-v1.png media/biomaterials/page-7-v1.png"
+ },
+ {
   "slug": "light",
   "group": "guides",
   "title": "Light",

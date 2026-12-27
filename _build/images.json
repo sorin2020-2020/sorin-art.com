@@ -1367,6 +1367,14 @@
   "mh": 900,
   "mw": 636
  },
+ "media/biomaterials/cover-v1.png": {
+  "l": "assets/img/biomaterials-13-l.jpg",
+  "lh": 1200,
+  "lw": 1800,
+  "m": "assets/img/biomaterials-13-m.jpg",
+  "mh": 600,
+  "mw": 900
+ },
  "media/black-holes/concept-image.png": {
   "l": "assets/img/merging-black-holes-01-l.jpg",
   "lh": 736,
