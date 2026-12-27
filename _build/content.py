@@ -12,6 +12,7 @@ ARTIST = {
 
 GROUPS = [
     ("installations", "Installations"),
+    ("guides", "Guides"),
     ("writing", "Writing"),
     ("film", "Film and video"),
     ("3d", "3D"),
@@ -234,7 +235,7 @@ PROJECTS = [
         "gallery": "",
     },
     {
-        "slug": "hands-on-ai", "group": "writing",
+        "slug": "hands-on-ai", "group": "guides",
         "title": "Hands on AI",
         "year": "2026",
         "medium": "Free guide, PDF, 81 pages",
@@ -271,7 +272,7 @@ PROJECTS = [
         "gallery": "media/ai-guide/page-1.png media/ai-guide/page-2.png media/ai-guide/page-3.png media/ai-guide/page-4.png media/ai-guide/page-5.png media/ai-guide/page-6.png media/ai-guide/page-7.png",
     },
     {
-        "slug": "from-pseudocode-to-working-code", "group": "writing",
+        "slug": "from-pseudocode-to-working-code", "group": "guides",
         "title": "From Pseudocode to Working Code",
         "year": "2026",
         "medium": "Free guide, PDF, 141 pages",
@@ -628,4 +629,15 @@ JEWELLERY = {
             "images": [f"media/jewellery/2026-10-27-{n:02d}.jpg" for n in range(1, 25)],
         },
     ],
+}
+
+# ---------------------------------------------------------------- the guide library
+# New guides are written to guides.json by the publishing script; newest first, before the two older ones.
+import json as _json, os as _os
+_g = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "guides.json")
+if _os.path.exists(_g):
+    _i = next(i for i, p in enumerate(PROJECTS) if p["group"] == "guides")
+    PROJECTS[_i:_i] = _json.load(open(_g, encoding="utf-8"))
+GROUP_NOTES = {
+    "guides": "I collect these guides for my own learning, to help me in the studio. If they are useful to you too, I am happy. They are free. They are written with an AI, so check what matters before you rely on it.",
 }

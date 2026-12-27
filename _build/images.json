@@ -1295,6 +1295,78 @@
   "mh": 900,
   "mw": 636
  },
+ "media/artistic-research/book-v1.png": {
+  "l": "assets/img/artistic-research-27-l.jpg",
+  "lh": 1521,
+  "lw": 1075,
+  "m": "assets/img/artistic-research-27-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/artistic-research/cover-v1.png": {
+  "l": "assets/img/artistic-research-26-l.jpg",
+  "lh": 1200,
+  "lw": 1800,
+  "m": "assets/img/artistic-research-26-m.jpg",
+  "mh": 600,
+  "mw": 900
+ },
+ "media/artistic-research/page-1-v1.png": {
+  "l": "assets/img/artistic-research-19-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/artistic-research-19-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/artistic-research/page-2-v1.png": {
+  "l": "assets/img/artistic-research-20-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/artistic-research-20-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/artistic-research/page-3-v1.png": {
+  "l": "assets/img/artistic-research-21-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/artistic-research-21-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/artistic-research/page-4-v1.png": {
+  "l": "assets/img/artistic-research-22-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/artistic-research-22-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/artistic-research/page-5-v1.png": {
+  "l": "assets/img/artistic-research-23-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/artistic-research-23-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/artistic-research/page-6-v1.png": {
+  "l": "assets/img/artistic-research-24-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/artistic-research-24-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/artistic-research/page-7-v1.png": {
+  "l": "assets/img/artistic-research-25-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/artistic-research-25-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
  "media/black-holes/concept-image.png": {
   "l": "assets/img/merging-black-holes-01-l.jpg",
   "lh": 736,

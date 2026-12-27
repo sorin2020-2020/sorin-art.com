@@ -1,0 +1,78 @@
+[
+ {
+  "slug": "artistic-research",
+  "group": "guides",
+  "title": "Artistic Research",
+  "year": "2026",
+  "medium": "Free guide, PDF, 55 pages",
+  "summary": "From a fascination to a question, from sources to references, and from making to knowing. With ten imaginary projects.",
+  "cover": "media/artistic-research/cover-v1.png",
+  "book": {
+   "cover": "media/artistic-research/book-v1.png",
+   "pdf": "../assets/docs/artistic-research.pdf",
+   "note": "Free PDF, 55 pages, 2.2 MB"
+  },
+  "meta": [
+   [
+    "For",
+    "Artists, makers, designers and students. No university needed"
+   ],
+   [
+    "Inside",
+    "26 chapters, 10 example projects, exercises with answers, 20 references"
+   ],
+   [
+    "Made with",
+    "Researched and written by Claude, an AI by Anthropic, for this studio"
+   ]
+  ],
+  "links": [
+   [
+    "Open the guide (PDF, 2.2 MB)",
+    "../assets/docs/artistic-research.pdf"
+   ],
+   [
+    "All guides",
+    "../index.html#guides"
+   ]
+  ],
+  "body": [
+   [
+    "p",
+    "How does making something become a way of finding something out? This guide goes from the first \"I want to do something with salt\" to a question, a method, a logbook, and a result that others can check and use."
+   ],
+   [
+    "p",
+    "The word \"I\" inside the guide is the AI, not me."
+   ],
+   [
+    "h",
+    "What is inside"
+   ],
+   [
+    "ul",
+    [
+     "Understand: what artistic research is, how to find a question, how to choose a method",
+     "Sources: where to look, how to judge them, how to take notes that connect",
+     "Credit: quoting, citations and references, with models to copy; images, permission and people",
+     "From making to knowing: the logbook, the step from what you saw to what you may claim, and how to share it",
+     "Ten imaginary projects of one page each, with what went wrong",
+     "A plan for twelve weeks, books, journals and films"
+    ]
+   ],
+   [
+    "h",
+    "Good to know"
+   ],
+   [
+    "p",
+    "The ten projects are invented, and the guide says so. No human expert has checked it yet. The part about image rights describes the Netherlands and is information, not legal advice."
+   ],
+   [
+    "p",
+    "Version 1, 27 December 2026."
+   ]
+  ],
+  "gallery": "media/artistic-research/page-1-v1.png media/artistic-research/page-2-v1.png media/artistic-research/page-3-v1.png media/artistic-research/page-4-v1.png media/artistic-research/page-5-v1.png media/artistic-research/page-6-v1.png media/artistic-research/page-7-v1.png"
+ }
+]

@@ -17,7 +17,7 @@ from PIL import Image, ImageOps
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(HERE)  # repository root = published site
 sys.path.insert(0, HERE)
-from content import ARTIST, GROUPS, PROJECTS, ABOUT  # noqa: E402
+from content import ARTIST, GROUPS, GROUP_NOTES, PROJECTS, ABOUT  # noqa: E402
 try:
     from content import JEWELLERY  # noqa: E402
 except ImportError:
@@ -265,7 +265,7 @@ def book_html(p):
     <img src="../{m['l']}" width="{m['lw']}" height="{m['lh']}" alt="Cover of the guide {e(p['title'])}" fetchpriority="high">
   </a>
   <p class="book-note">{e(b['note'])}</p>
-  <p class="book-note"><a href="{e(b['zip'])}">{e(b['zip_text'])}</a></p>
+  {'<p class="book-note"><a href="'+e(b['zip'])+'">'+e(b['zip_text'])+'</a></p>' if b.get('zip') else ''}
 </div>"""
 
 
@@ -453,6 +453,7 @@ for i, p in enumerate(order):
         if gal:
             parts.append(gallery_html(p, gal, "A look inside" if p.get("book") else "Images"))
         if p.get("book"):
+            parts.append(f'<p class="group-note group-note--after">{e(GROUP_NOTES["guides"])}</p>')
             parts.append(f'<p class="book-again"><a class="book-button" href="{e(p["book"]["pdf"])}">Open the whole guide <span aria-hidden="true">→</span></a></p>')
         parts.append(f"""<nav class="pager" aria-label="More work">
   <a class="pager-prev" href="{prev_p['slug']}.html"><span>Previous</span>{e(prev_p['title'])}</a>
@@ -477,7 +478,7 @@ for g, label in GROUPS:
     if not items:
         continue
     groups_html.append(f"""<section class="group" id="{g}" aria-labelledby="h-{g}">
-  <h2 id="h-{g}">{e(label)} <span class="count">{len(items)}</span></h2>
+  <h2 id="h-{g}">{e(label)} <span class="count">{len(items)}</span></h2>{f'<p class="group-note">{e(GROUP_NOTES[g])}</p>' if g in GROUP_NOTES else ''}
   <ul class="cards">
 {chr(10).join(card(p) for p in items)}
   </ul>

@@ -446,3 +446,6 @@ a.book-button:hover { color: var(--on-signal); }
 .book-again { margin: 32px 0 0; }
 .book-again .book-button { width: min(420px, 100%); }
 @media (max-width: 640px) { .is-project .book-open { width: min(300px, 78vw); } }
+
+.group-note { max-width: 62ch; margin: -12px 0 28px; line-height: 1.55; }
+.group-note--after { margin-top: 40px; }
