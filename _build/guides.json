@@ -1,5 +1,90 @@
 [
  {
+  "slug": "motors-and-pumps",
+  "group": "guides",
+  "title": "Motors and Pumps",
+  "year": "2026",
+  "medium": "Free guide, PDF, 43 pages",
+  "summary": "How to make things move, for artists: motors, gears, cams, soft and quiet movement, pumps and water, and how to keep all ten fingers. With six imaginary works.",
+  "cover": "media/motors-and-pumps/cover-v1.png",
+  "book": {
+   "cover": "media/motors-and-pumps/book-v1.png",
+   "pdf": "../assets/docs/motors-and-pumps.pdf",
+   "note": "Free PDF, 43 pages, 2.0 MB",
+   "zip": "../assets/docs/motors-and-pumps-programs.zip",
+   "zip_text": "Download the programs (ZIP)"
+  },
+  "meta": [
+   [
+    "For",
+    "Artists, students, makers of kinetic and water works, and everybody with an old printer"
+   ],
+   [
+    "Inside",
+    "27 chapters, 6 example works, 3 programs, tables, exercises with answers, 44 references"
+   ],
+   [
+    "Made with",
+    "Researched and written by Claude, an AI by Anthropic, for this studio"
+   ]
+  ],
+  "links": [
+   [
+    "Open the guide (PDF, 2.0 MB)",
+    "../assets/docs/motors-and-pumps.pdf"
+   ],
+   [
+    "Download the programs (ZIP)",
+    "../assets/docs/motors-and-pumps-programs.zip"
+   ],
+   [
+    "All guides",
+    "../index.html#guides"
+   ]
+  ],
+  "body": [
+   [
+    "p",
+    "A motor gives you only one thing: it turns. The breathing, the hesitating, the walking and the rain are what you put between the shaft and the world. This guide shows how: how strong and how fast, which motor, gears and cams, movement with character, silence, a hundred days of exhibition, and pumps."
+   ],
+   [
+    "p",
+    "The word \"I\" inside the guide is the AI, not me."
+   ],
+   [
+    "h",
+    "What is inside"
+   ],
+   [
+    "ul",
+    [
+     "Things that turn: strength and speed, which motor, the secret line of the DC motor, gears, cams and cranks, fingers and hair",
+     "Make it move well: drivers, servos, steppers, movement with character, quiet, a hundred days",
+     "Pumps: which one, what really comes out, water and current and people",
+     "Six imaginary works, from a table that breathes to a tide in a bathtub",
+     "A test board, people to look up, a plan for twelve weeks, books and films"
+    ]
+   ],
+   [
+    "h",
+    "Good to know"
+   ],
+   [
+    "p",
+    "The Python programs were run and the numbers calculated. The Arduino program was tested only on a computer, not with a real servo. The works were not built, and no human expert has checked the guide yet."
+   ],
+   [
+    "p",
+    "Moving parts and water with electricity can injure or kill. Read chapters 7 and 16 first. Everything here uses 5 to 24 volts from a bought power supply; mains voltage is work for an electrician."
+   ],
+   [
+    "p",
+    "Version 1, 27 December 2026."
+   ]
+  ],
+  "gallery": "media/motors-and-pumps/page-1-v1.png media/motors-and-pumps/page-2-v1.png media/motors-and-pumps/page-3-v1.png media/motors-and-pumps/page-4-v1.png media/motors-and-pumps/page-5-v1.png media/motors-and-pumps/page-6-v1.png media/motors-and-pumps/page-7-v1.png"
+ },
+ {
   "slug": "composites",
   "group": "guides",
   "title": "Composite Materials",

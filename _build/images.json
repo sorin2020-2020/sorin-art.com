@@ -2151,6 +2151,78 @@
   "mh": 900,
   "mw": 636
  },
+ "media/motors-and-pumps/book-v1.png": {
+  "l": "assets/img/motors-and-pumps-09-l.jpg",
+  "lh": 1521,
+  "lw": 1075,
+  "m": "assets/img/motors-and-pumps-09-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/motors-and-pumps/cover-v1.png": {
+  "l": "assets/img/motors-and-pumps-08-l.jpg",
+  "lh": 1200,
+  "lw": 1800,
+  "m": "assets/img/motors-and-pumps-08-m.jpg",
+  "mh": 600,
+  "mw": 900
+ },
+ "media/motors-and-pumps/page-1-v1.png": {
+  "l": "assets/img/motors-and-pumps-01-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/motors-and-pumps-01-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/motors-and-pumps/page-2-v1.png": {
+  "l": "assets/img/motors-and-pumps-02-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/motors-and-pumps-02-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/motors-and-pumps/page-3-v1.png": {
+  "l": "assets/img/motors-and-pumps-03-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/motors-and-pumps-03-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/motors-and-pumps/page-4-v1.png": {
+  "l": "assets/img/motors-and-pumps-04-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/motors-and-pumps-04-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/motors-and-pumps/page-5-v1.png": {
+  "l": "assets/img/motors-and-pumps-05-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/motors-and-pumps-05-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/motors-and-pumps/page-6-v1.png": {
+  "l": "assets/img/motors-and-pumps-06-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/motors-and-pumps-06-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/motors-and-pumps/page-7-v1.png": {
+  "l": "assets/img/motors-and-pumps-07-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/motors-and-pumps-07-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
  "media/not-alone/v2-poster.jpg": {
   "l": "assets/img/not-alone-37-l.jpg",
   "lh": 720,
