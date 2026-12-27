@@ -2030,5 +2030,77 @@
   "m": "assets/img/the-proposal-16-m.jpg",
   "mh": 900,
   "mw": 636
+ },
+ "media/vibration/book-v1.png": {
+  "l": "assets/img/vibration-09-l.jpg",
+  "lh": 1521,
+  "lw": 1075,
+  "m": "assets/img/vibration-09-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/vibration/cover-v1.png": {
+  "l": "assets/img/vibration-08-l.jpg",
+  "lh": 1200,
+  "lw": 1800,
+  "m": "assets/img/vibration-08-m.jpg",
+  "mh": 600,
+  "mw": 900
+ },
+ "media/vibration/page-1-v1.png": {
+  "l": "assets/img/vibration-01-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/vibration-01-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/vibration/page-2-v1.png": {
+  "l": "assets/img/vibration-02-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/vibration-02-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/vibration/page-3-v1.png": {
+  "l": "assets/img/vibration-03-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/vibration-03-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/vibration/page-4-v1.png": {
+  "l": "assets/img/vibration-04-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/vibration-04-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/vibration/page-5-v1.png": {
+  "l": "assets/img/vibration-05-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/vibration-05-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/vibration/page-6-v1.png": {
+  "l": "assets/img/vibration-06-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/vibration-06-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/vibration/page-7-v1.png": {
+  "l": "assets/img/vibration-07-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/vibration-07-m.jpg",
+  "mh": 900,
+  "mw": 636
  }
 }

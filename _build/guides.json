@@ -1,5 +1,91 @@
 [
  {
+  "slug": "vibration",
+  "group": "guides",
+  "title": "Vibration",
+  "year": "2026",
+  "medium": "Free guide, PDF, 48 pages",
+  "summary": "Sound and electromagnetic oscillation for artists: one idea that runs from a trembling table to the colour blue. With six imaginary works.",
+  "cover": "media/vibration/cover-v1.png",
+  "book": {
+   "cover": "media/vibration/book-v1.png",
+   "pdf": "../assets/docs/vibration.pdf",
+   "note": "Free PDF, 48 pages, 2.1 MB",
+   "zip": "../assets/docs/vibration-programs.zip",
+   "zip_text": "Download the programs (ZIP)"
+  },
+  "meta": [
+   [
+    "For",
+    "Artists, makers and students who want to work with sound, resonance, fields and radio"
+   ],
+   [
+    "Inside",
+    "27 chapters, 6 example works, 3 programs, formulas and tables, exercises with answers, 32 references"
+   ],
+   [
+    "Made with",
+    "Researched and written by Claude, an AI by Anthropic, for this studio"
+   ]
+  ],
+  "links": [
+   [
+    "Open the guide (PDF, 2.1 MB)",
+    "../assets/docs/vibration.pdf"
+   ],
+   [
+    "Download the programs (ZIP)",
+    "../assets/docs/vibration-programs.zip"
+   ],
+   [
+    "All guides",
+    "../index.html#guides"
+   ]
+  ],
+  "body": [
+   [
+    "p",
+    "A string, a table, a voice, a radio, a colour: something goes back and forth. This guide is about vibration as a material for art. The first half is sound, which needs matter. The second half is electromagnetic oscillation, which needs nothing at all."
+   ],
+   [
+    "p",
+    "The word \"I\" inside the guide is the AI, not me."
+   ],
+   [
+    "h",
+    "What is inside"
+   ],
+   [
+    "ul",
+    [
+     "What vibrates: three numbers, resonance, beats and standing waves",
+     "Sound: ears and safe loudness, materials that speak, drivers, contact microphones, rooms, vibration for the skin",
+     "Fields: coils and magnets, safe distances, radio and its rules, flicker",
+     "Six imaginary works: a window that speaks, two tones in a corridor, a table with sand, a slow bench, a radio without a battery, a house at night",
+     "Legends: what is true about 432 hertz and the ghost of 19 hertz",
+     "Artists to look up, a plan for twelve weeks, books and films"
+    ]
+   ],
+   [
+    "h",
+    "Good to know"
+   ],
+   [
+    "p",
+    "The programs were run and the numbers calculated, but the works were not built. No human expert has checked the guide yet."
+   ],
+   [
+    "p",
+    "Loud sound, flashing light and strong magnetic fields can hurt people. The guide gives limits and their sources: check the newest rules before you open a work to the public."
+   ],
+   [
+    "p",
+    "Version 1, 27 December 2026."
+   ]
+  ],
+  "gallery": "media/vibration/page-1-v1.png media/vibration/page-2-v1.png media/vibration/page-3-v1.png media/vibration/page-4-v1.png media/vibration/page-5-v1.png media/vibration/page-6-v1.png media/vibration/page-7-v1.png"
+ },
+ {
   "slug": "electronics-for-art",
   "group": "guides",
   "title": "Electronics for Interactive Art",
