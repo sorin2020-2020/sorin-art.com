@@ -1,5 +1,90 @@
 [
  {
+  "slug": "metal-and-bronze",
+  "group": "guides",
+  "title": "Metal and Bronze",
+  "year": "2026",
+  "medium": "Free guide, PDF, 43 pages",
+  "summary": "What metal is, and how a hollow bronze is cast, for artists: crystals, alloys, pewter on a table, wax, core, pour, chasing and patina. With six imaginary works.",
+  "cover": "media/metal-and-bronze/cover-v1.png",
+  "book": {
+   "cover": "media/metal-and-bronze/book-v1.png",
+   "pdf": "../assets/docs/metal-and-bronze.pdf",
+   "note": "Free PDF, 43 pages, 2.2 MB",
+   "zip": "../assets/docs/metal-and-bronze-programs.zip",
+   "zip_text": "Download the program and the foundry form (ZIP)"
+  },
+  "meta": [
+   [
+    "For",
+    "Artists, students, and everybody who has ever knocked on a statue"
+   ],
+   [
+    "Inside",
+    "27 chapters, 6 example works, 1 program, a form for the foundry day, tables, exercises with answers, 34 references"
+   ],
+   [
+    "Made with",
+    "Researched and written by Claude, an AI by Anthropic, for this studio"
+   ]
+  ],
+  "links": [
+   [
+    "Open the guide (PDF, 2.2 MB)",
+    "../assets/docs/metal-and-bronze.pdf"
+   ],
+   [
+    "Download the program and the foundry form (ZIP)",
+    "../assets/docs/metal-and-bronze-programs.zip"
+   ],
+   [
+    "All guides",
+    "../index.html#guides"
+   ]
+  ],
+  "body": [
+   [
+    "p",
+    "Six thousand years ago somebody rolled wax into a little wheel, covered it with clay, melted it out, and poured copper into the hole. Nothing important has changed. This guide explains why metal bends and why it stops, how to cast pewter on a table, and how a hollow bronze is made, step by step, from the wax to the patina."
+   ],
+   [
+    "p",
+    "The word \"I\" inside the guide is the AI, not me."
+   ],
+   [
+    "h",
+    "What is inside"
+   ],
+   [
+    "ul",
+    [
+     "Metal: crystals, alloys, hammer and fire, joints, dangers, the first pour in pewter",
+     "The empty place: shapes that can be cast, wax, the road of the metal, the coat and the fire",
+     "Hollow: why, the core and its pins, the pour, chasing, patina, working with a foundry",
+     "Six imaginary works, from a copper strip that is bent until it breaks to a door handle that needs ten years",
+     "A box of samples, people to look up, a plan for twelve weeks, books and films"
+    ]
+   ],
+   [
+    "h",
+    "Good to know"
+   ],
+   [
+    "p",
+    "The program was run and the numbers calculated, but nothing was cast. No human expert has checked the guide yet."
+   ],
+   [
+    "p",
+    "This guide does not teach you to pour bronze. Molten metal explodes when it meets water. Pour only in a foundry, with people who do it every week."
+   ],
+   [
+    "p",
+    "Version 1, 27 December 2026."
+   ]
+  ],
+  "gallery": "media/metal-and-bronze/page-1-v1.png media/metal-and-bronze/page-2-v1.png media/metal-and-bronze/page-3-v1.png media/metal-and-bronze/page-4-v1.png media/metal-and-bronze/page-5-v1.png media/metal-and-bronze/page-6-v1.png media/metal-and-bronze/page-7-v1.png"
+ },
+ {
   "slug": "plants-and-mushrooms",
   "group": "guides",
   "title": "Plants and Mushrooms",

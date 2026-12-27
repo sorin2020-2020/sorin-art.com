@@ -2079,6 +2079,78 @@
   "mh": 900,
   "mw": 636
  },
+ "media/metal-and-bronze/book-v1.png": {
+  "l": "assets/img/metal-and-bronze-09-l.jpg",
+  "lh": 1521,
+  "lw": 1075,
+  "m": "assets/img/metal-and-bronze-09-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/metal-and-bronze/cover-v1.png": {
+  "l": "assets/img/metal-and-bronze-08-l.jpg",
+  "lh": 1200,
+  "lw": 1800,
+  "m": "assets/img/metal-and-bronze-08-m.jpg",
+  "mh": 600,
+  "mw": 900
+ },
+ "media/metal-and-bronze/page-1-v1.png": {
+  "l": "assets/img/metal-and-bronze-01-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/metal-and-bronze-01-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/metal-and-bronze/page-2-v1.png": {
+  "l": "assets/img/metal-and-bronze-02-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/metal-and-bronze-02-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/metal-and-bronze/page-3-v1.png": {
+  "l": "assets/img/metal-and-bronze-03-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/metal-and-bronze-03-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/metal-and-bronze/page-4-v1.png": {
+  "l": "assets/img/metal-and-bronze-04-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/metal-and-bronze-04-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/metal-and-bronze/page-5-v1.png": {
+  "l": "assets/img/metal-and-bronze-05-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/metal-and-bronze-05-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/metal-and-bronze/page-6-v1.png": {
+  "l": "assets/img/metal-and-bronze-06-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/metal-and-bronze-06-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/metal-and-bronze/page-7-v1.png": {
+  "l": "assets/img/metal-and-bronze-07-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/metal-and-bronze-07-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
  "media/money-for-artists/book-v2.png": {
   "l": "assets/img/money-for-artists-18-l.jpg",
   "lh": 1521,
