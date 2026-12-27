@@ -1,5 +1,90 @@
 [
  {
+  "slug": "plants-and-mushrooms",
+  "group": "guides",
+  "title": "Plants and Mushrooms",
+  "year": "2026",
+  "medium": "Free guide, PDF, 43 pages",
+  "summary": "Growing living material, for artists: light, soil, seeds, cuttings, clean work and a flow hood, plants in jars, mushrooms on straw. With six imaginary works.",
+  "cover": "media/plants-and-mushrooms/cover-v1.png",
+  "book": {
+   "cover": "media/plants-and-mushrooms/book-v1.png",
+   "pdf": "../assets/docs/plants-and-mushrooms.pdf",
+   "note": "Free PDF, 43 pages, 2.1 MB",
+   "zip": "../assets/docs/plants-and-mushrooms-programs.zip",
+   "zip_text": "Download the program and the diary (ZIP)"
+  },
+  "meta": [
+   [
+    "For",
+    "Artists, students, exhibition makers, and everybody with a window sill or a cellar"
+   ],
+   [
+    "Inside",
+    "27 chapters, 6 example works, 1 program, a growing diary, tables, exercises with answers, 42 references"
+   ],
+   [
+    "Made with",
+    "Researched and written by Claude, an AI by Anthropic, for this studio"
+   ]
+  ],
+  "links": [
+   [
+    "Open the guide (PDF, 2.1 MB)",
+    "../assets/docs/plants-and-mushrooms.pdf"
+   ],
+   [
+    "Download the program and the diary (ZIP)",
+    "../assets/docs/plants-and-mushrooms-programs.zip"
+   ],
+   [
+    "All guides",
+    "../index.html#guides"
+   ]
+  ],
+  "body": [
+   [
+    "p",
+    "The tip of a young hop shoot draws a circle in the air, and needs two hours and eight minutes for one round. This guide is for artists who want to work with something that has plans of its own: how to give a plant enough light, mix a soil, wake up seeds, clone a plant, work in a clean way, and grow mushrooms on straw."
+   ],
+   [
+    "p",
+    "The word \"I\" inside the guide is the AI, not me."
+   ],
+   [
+    "h",
+    "What is inside"
+   ],
+   [
+    "ul",
+    [
+     "Green: what a plant wants, light with a number, soils, seeds, cuttings, dividing and grafting",
+     "Clean: the sterile field, heat, alcohol and bleach, a still air box, a laminar flow hood, a plant in a jar",
+     "White: what a mushroom is, a bag of straw, cloning, air and form, spores, and what goes wrong",
+     "Six imaginary works, from a clock made of hops to a library that is eaten",
+     "Care sheets for museums, people to look up, a plan for twelve weeks, books and films"
+    ]
+   ],
+   [
+    "h",
+    "Good to know"
+   ],
+   [
+    "p",
+    "The program was run and the numbers calculated, but the works were not built. No human expert has checked the guide yet."
+   ],
+   [
+    "p",
+    "Never eat a wild mushroom because of a book, an app or an AI. Spores and moulds can harm the lungs, and a pressure cooker can burn you: read chapters 9 and 15 first."
+   ],
+   [
+    "p",
+    "Version 1, 27 December 2026."
+   ]
+  ],
+  "gallery": "media/plants-and-mushrooms/page-1-v1.png media/plants-and-mushrooms/page-2-v1.png media/plants-and-mushrooms/page-3-v1.png media/plants-and-mushrooms/page-4-v1.png media/plants-and-mushrooms/page-5-v1.png media/plants-and-mushrooms/page-6-v1.png media/plants-and-mushrooms/page-7-v1.png"
+ },
+ {
   "slug": "motors-and-pumps",
   "group": "guides",
   "title": "Motors and Pumps",

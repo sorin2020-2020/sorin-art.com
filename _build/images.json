@@ -2231,6 +2231,78 @@
   "mh": 506,
   "mw": 900
  },
+ "media/plants-and-mushrooms/book-v1.png": {
+  "l": "assets/img/plants-and-mushrooms-09-l.jpg",
+  "lh": 1521,
+  "lw": 1075,
+  "m": "assets/img/plants-and-mushrooms-09-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/plants-and-mushrooms/cover-v1.png": {
+  "l": "assets/img/plants-and-mushrooms-08-l.jpg",
+  "lh": 1200,
+  "lw": 1800,
+  "m": "assets/img/plants-and-mushrooms-08-m.jpg",
+  "mh": 600,
+  "mw": 900
+ },
+ "media/plants-and-mushrooms/page-1-v1.png": {
+  "l": "assets/img/plants-and-mushrooms-01-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/plants-and-mushrooms-01-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/plants-and-mushrooms/page-2-v1.png": {
+  "l": "assets/img/plants-and-mushrooms-02-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/plants-and-mushrooms-02-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/plants-and-mushrooms/page-3-v1.png": {
+  "l": "assets/img/plants-and-mushrooms-03-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/plants-and-mushrooms-03-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/plants-and-mushrooms/page-4-v1.png": {
+  "l": "assets/img/plants-and-mushrooms-04-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/plants-and-mushrooms-04-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/plants-and-mushrooms/page-5-v1.png": {
+  "l": "assets/img/plants-and-mushrooms-05-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/plants-and-mushrooms-05-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/plants-and-mushrooms/page-6-v1.png": {
+  "l": "assets/img/plants-and-mushrooms-06-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/plants-and-mushrooms-06-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/plants-and-mushrooms/page-7-v1.png": {
+  "l": "assets/img/plants-and-mushrooms-07-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/plants-and-mushrooms-07-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
  "media/pseudocode-guide/book.png": {
   "l": "assets/img/from-pseudocode-to-working-code-09-l.jpg",
   "lh": 1521,
