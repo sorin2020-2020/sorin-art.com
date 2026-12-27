@@ -256,6 +256,19 @@ def facts_html(p):
     return "\n".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts)
 
 
+def book_html(p):
+    """The cover of a guide as one large link, with the button attached to it."""
+    b = p["book"]; m = img_meta[b["cover"]]
+    return f"""<div class="book">
+  <a class="book-open" href="{e(b['pdf'])}">
+    <span class="book-button">Open the guide <span aria-hidden="true">→</span></span>
+    <img src="../{m['l']}" width="{m['lw']}" height="{m['lh']}" alt="Cover of the guide {e(p['title'])}" fetchpriority="high">
+  </a>
+  <p class="book-note">{e(b['note'])}</p>
+  <p class="book-note"><a href="{e(b['zip'])}">{e(b['zip_text'])}</a></p>
+</div>"""
+
+
 def gallery_html(p, keys, title="Images"):
     items = []
     for n, h in enumerate(keys, 1):
@@ -304,7 +317,7 @@ def log_html(p):
 img_meta = {}
 for p in PROJECTS:
     keys = list(dict.fromkeys(p.get("gallery", "").split()))
-    for extra in (p.get("cover"), p.get("lead"), (p.get("clip") or {}).get("poster"), (p.get("next_version") or {}).get("poster")):
+    for extra in (p.get("cover"), (p.get("book") or {}).get("cover"), p.get("lead"), (p.get("clip") or {}).get("poster"), (p.get("next_version") or {}).get("poster")):
         if extra and extra not in keys:
             keys.append(extra)
     for i, k in enumerate(keys, 1):
@@ -414,6 +427,8 @@ for i, p in enumerate(order):
             parts.append(f'''<figure class="lead lead--clip"><video src="../{c['src']}" poster="../{pm['l']}" width="{pm['lw']}" height="{pm['lh']}" muted loop playsinline preload="metadata" data-autoplay-clip controls></video><figcaption>{e(c['caption'])}</figcaption></figure>''')
         elif p.get("video"):
             parts.append(video_html(p, 1))
+        elif p.get("book"):
+            parts.append(book_html(p))
         else:
             lead = p.get("lead") or p.get("cover")
             m = img_meta[lead]
@@ -436,7 +451,9 @@ for i, p in enumerate(order):
         parts.append(log_html(p))
         gal = p["_gallery"] if not (p.get("video") and p.get("cover") is None) else []
         if gal:
-            parts.append(gallery_html(p, gal))
+            parts.append(gallery_html(p, gal, "A look inside" if p.get("book") else "Images"))
+        if p.get("book"):
+            parts.append(f'<p class="book-again"><a class="book-button" href="{e(p["book"]["pdf"])}">Open the whole guide <span aria-hidden="true">→</span></a></p>')
         parts.append(f"""<nav class="pager" aria-label="More work">
   <a class="pager-prev" href="{prev_p['slug']}.html"><span>Previous</span>{e(prev_p['title'])}</a>
   <a class="pager-next" href="{next_p['slug']}.html"><span>Next</span>{e(next_p['title'])}</a>

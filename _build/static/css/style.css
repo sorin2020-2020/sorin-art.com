@@ -433,3 +433,16 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 .mon-events li { padding: 0.5em 0; border-bottom: 1px solid var(--line); display: flex; gap: 1.5em; }
 .mon-events time { color: var(--mute); min-width: 9em; font-variant-numeric: tabular-nums; }
 .mon-note { color: var(--mute); font-size: var(--step--1); margin-top: 2rem; }
+
+/* ---------- guides: the cover is the link */
+.book { margin-bottom: clamp(40px, 6vw, 72px); }
+.book-open { display: block; width: min(420px, 100%); text-decoration: none; }
+.book-open img { width: 100%; border: 1px solid var(--line); border-top: 0; }
+.book-button { display: flex; justify-content: space-between; gap: 1em; padding: 18px 20px; background: var(--signal); color: var(--on-signal); font-size: var(--step-1); font-weight: 700; font-stretch: 108%; line-height: 1.2; text-decoration: none; }
+@media (hover: hover) { .book-open:hover .book-button, a.book-button:hover { color: var(--on-signal); text-decoration: underline; text-underline-offset: 0.18em; } }
+a.book-button:hover { color: var(--on-signal); }
+.book-open:focus-visible, a.book-button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.book-note { margin: 12px 0 0; color: var(--mute); }
+.book-again { margin: 32px 0 0; }
+.book-again .book-button { width: min(420px, 100%); }
+@media (max-width: 640px) { .is-project .book-open { width: min(300px, 78vw); } }

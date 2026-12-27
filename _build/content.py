@@ -240,13 +240,15 @@ PROJECTS = [
         "medium": "Free guide, PDF, 81 pages",
         "summary": "A beginner's guide to vibe coding, agents, local and cloud models, and installations that react.",
         "cover": "media/ai-guide/cover.png",
+        "book": {"cover": "media/ai-guide/book.png", "pdf": "../assets/docs/hands-on-ai.pdf", "note": "Free PDF, 81 pages, 4.9 MB",
+                 "zip": "../assets/docs/hands-on-ai-code.zip", "zip_text": "Download the programs (ZIP)"},
         "meta": [
             ("For", "Artists, makers, designers and students. No programming needed to begin"),
             ("Inside", "27 chapters, 15 labs, exercises with answers, 54 references"),
             ("Made with", "Researched and written by Claude, an AI by Anthropic, for this studio"),
         ],
         "links": [
-            ("Read the guide (PDF, 4.9 MB)", "../assets/docs/hands-on-ai.pdf"),
+            ("Open the guide (PDF, 4.9 MB)", "../assets/docs/hands-on-ai.pdf"),
             ("Download the programs (ZIP)", "../assets/docs/hands-on-ai-code.zip"),
             ("First guide: From Pseudocode to Working Code", "from-pseudocode-to-working-code.html"),
         ],
@@ -275,13 +277,15 @@ PROJECTS = [
         "medium": "Free guide, PDF, 141 pages",
         "summary": "A practical guide to algorithms for artists, makers and everyone who builds things that react.",
         "cover": "media/pseudocode-guide/cover.png",
+        "book": {"cover": "media/pseudocode-guide/book.png", "pdf": "../assets/docs/from-pseudocode-to-working-code.pdf", "note": "Free PDF, 141 pages, 8.6 MB",
+                 "zip": "../assets/docs/pseudocode-examples.zip", "zip_text": "Download the example programs (ZIP)"},
         "meta": [
             ("Languages", "Python, C++ (Arduino), Java, R"),
             ("Inside", "32 chapters, 46 figures, exercises with answers, 46 references"),
             ("Made with", "Researched and written with Claude (Anthropic)"),
         ],
         "links": [
-            ("Read the guide (PDF, 8.6 MB)", "../assets/docs/from-pseudocode-to-working-code.pdf"),
+            ("Open the guide (PDF, 8.6 MB)", "../assets/docs/from-pseudocode-to-working-code.pdf"),
             ("Download the example programs (ZIP)", "../assets/docs/pseudocode-examples.zip"),
         ],
         "body": [

@@ -1223,6 +1223,14 @@
   "mh": 600,
   "mw": 900
  },
+ "media/ai-guide/book.png": {
+  "l": "assets/img/hands-on-ai-09-l.jpg",
+  "lh": 1521,
+  "lw": 1075,
+  "m": "assets/img/hands-on-ai-09-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
  "media/ai-guide/cover.png": {
   "l": "assets/img/hands-on-ai-08-l.jpg",
   "lh": 1200,
@@ -1646,6 +1654,14 @@
   "m": "assets/img/not-alone-37-m.jpg",
   "mh": 506,
   "mw": 900
+ },
+ "media/pseudocode-guide/book.png": {
+  "l": "assets/img/from-pseudocode-to-working-code-09-l.jpg",
+  "lh": 1521,
+  "lw": 1075,
+  "m": "assets/img/from-pseudocode-to-working-code-09-m.jpg",
+  "mh": 900,
+  "mw": 636
  },
  "media/pseudocode-guide/cover.png": {
   "l": "assets/img/from-pseudocode-to-working-code-08-l.jpg",
