@@ -1295,14 +1295,6 @@
   "mh": 900,
   "mw": 636
  },
- "media/artistic-research/book-v1.png": {
-  "l": "assets/img/artistic-research-27-l.jpg",
-  "lh": 1521,
-  "lw": 1075,
-  "m": "assets/img/artistic-research-27-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/artistic-research/book-v2.png": {
   "l": "assets/img/artistic-research-36-l.jpg",
   "lh": 1521,
@@ -1310,14 +1302,6 @@
   "m": "assets/img/artistic-research-36-m.jpg",
   "mh": 900,
   "mw": 636
- },
- "media/artistic-research/cover-v1.png": {
-  "l": "assets/img/artistic-research-26-l.jpg",
-  "lh": 1200,
-  "lw": 1800,
-  "m": "assets/img/artistic-research-26-m.jpg",
-  "mh": 600,
-  "mw": 900
  },
  "media/artistic-research/cover-v2.png": {
   "l": "assets/img/artistic-research-35-l.jpg",
@@ -1327,27 +1311,11 @@
   "mh": 600,
   "mw": 900
  },
- "media/artistic-research/page-1-v1.png": {
-  "l": "assets/img/artistic-research-19-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/artistic-research-19-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/artistic-research/page-1-v2.png": {
   "l": "assets/img/artistic-research-28-l.jpg",
   "lh": 1754,
   "lw": 1240,
   "m": "assets/img/artistic-research-28-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
- "media/artistic-research/page-2-v1.png": {
-  "l": "assets/img/artistic-research-20-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/artistic-research-20-m.jpg",
   "mh": 900,
   "mw": 636
  },
@@ -1359,27 +1327,11 @@
   "mh": 900,
   "mw": 636
  },
- "media/artistic-research/page-3-v1.png": {
-  "l": "assets/img/artistic-research-21-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/artistic-research-21-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/artistic-research/page-3-v2.png": {
   "l": "assets/img/artistic-research-30-l.jpg",
   "lh": 1754,
   "lw": 1240,
   "m": "assets/img/artistic-research-30-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
- "media/artistic-research/page-4-v1.png": {
-  "l": "assets/img/artistic-research-22-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/artistic-research-22-m.jpg",
   "mh": 900,
   "mw": 636
  },
@@ -1391,14 +1343,6 @@
   "mh": 900,
   "mw": 636
  },
- "media/artistic-research/page-5-v1.png": {
-  "l": "assets/img/artistic-research-23-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/artistic-research-23-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/artistic-research/page-5-v2.png": {
   "l": "assets/img/artistic-research-32-l.jpg",
   "lh": 1754,
@@ -1407,27 +1351,11 @@
   "mh": 900,
   "mw": 636
  },
- "media/artistic-research/page-6-v1.png": {
-  "l": "assets/img/artistic-research-24-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/artistic-research-24-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/artistic-research/page-6-v2.png": {
   "l": "assets/img/artistic-research-33-l.jpg",
   "lh": 1754,
   "lw": 1240,
   "m": "assets/img/artistic-research-33-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
- "media/artistic-research/page-7-v1.png": {
-  "l": "assets/img/artistic-research-25-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/artistic-research-25-m.jpg",
   "mh": 900,
   "mw": 636
  },
@@ -1791,14 +1719,6 @@
   "mh": 900,
   "mw": 405
  },
- "media/money-for-artists/book-v1.png": {
-  "l": "assets/img/money-for-artists-09-l.jpg",
-  "lh": 1521,
-  "lw": 1075,
-  "m": "assets/img/money-for-artists-09-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/money-for-artists/book-v2.png": {
   "l": "assets/img/money-for-artists-18-l.jpg",
   "lh": 1521,
@@ -1806,14 +1726,6 @@
   "m": "assets/img/money-for-artists-18-m.jpg",
   "mh": 900,
   "mw": 636
- },
- "media/money-for-artists/cover-v1.png": {
-  "l": "assets/img/money-for-artists-08-l.jpg",
-  "lh": 1200,
-  "lw": 1800,
-  "m": "assets/img/money-for-artists-08-m.jpg",
-  "mh": 600,
-  "mw": 900
  },
  "media/money-for-artists/cover-v2.png": {
   "l": "assets/img/money-for-artists-17-l.jpg",
@@ -1823,27 +1735,11 @@
   "mh": 600,
   "mw": 900
  },
- "media/money-for-artists/page-1-v1.png": {
-  "l": "assets/img/money-for-artists-01-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/money-for-artists-01-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/money-for-artists/page-1-v2.png": {
   "l": "assets/img/money-for-artists-10-l.jpg",
   "lh": 1754,
   "lw": 1240,
   "m": "assets/img/money-for-artists-10-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
- "media/money-for-artists/page-2-v1.png": {
-  "l": "assets/img/money-for-artists-02-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/money-for-artists-02-m.jpg",
   "mh": 900,
   "mw": 636
  },
@@ -1855,27 +1751,11 @@
   "mh": 900,
   "mw": 636
  },
- "media/money-for-artists/page-3-v1.png": {
-  "l": "assets/img/money-for-artists-03-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/money-for-artists-03-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/money-for-artists/page-3-v2.png": {
   "l": "assets/img/money-for-artists-12-l.jpg",
   "lh": 1754,
   "lw": 1240,
   "m": "assets/img/money-for-artists-12-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
- "media/money-for-artists/page-4-v1.png": {
-  "l": "assets/img/money-for-artists-04-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/money-for-artists-04-m.jpg",
   "mh": 900,
   "mw": 636
  },
@@ -1887,14 +1767,6 @@
   "mh": 900,
   "mw": 636
  },
- "media/money-for-artists/page-5-v1.png": {
-  "l": "assets/img/money-for-artists-05-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/money-for-artists-05-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/money-for-artists/page-5-v2.png": {
   "l": "assets/img/money-for-artists-14-l.jpg",
   "lh": 1754,
@@ -1903,27 +1775,11 @@
   "mh": 900,
   "mw": 636
  },
- "media/money-for-artists/page-6-v1.png": {
-  "l": "assets/img/money-for-artists-06-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/money-for-artists-06-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/money-for-artists/page-6-v2.png": {
   "l": "assets/img/money-for-artists-15-l.jpg",
   "lh": 1754,
   "lw": 1240,
   "m": "assets/img/money-for-artists-15-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
- "media/money-for-artists/page-7-v1.png": {
-  "l": "assets/img/money-for-artists-07-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/money-for-artists-07-m.jpg",
   "mh": 900,
   "mw": 636
  },
@@ -2031,14 +1887,6 @@
   "mh": 900,
   "mw": 900
  },
- "media/the-proposal/book-v1.png": {
-  "l": "assets/img/the-proposal-09-l.jpg",
-  "lh": 1521,
-  "lw": 1075,
-  "m": "assets/img/the-proposal-09-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/the-proposal/book-v2.png": {
   "l": "assets/img/the-proposal-18-l.jpg",
   "lh": 1521,
@@ -2046,14 +1894,6 @@
   "m": "assets/img/the-proposal-18-m.jpg",
   "mh": 900,
   "mw": 636
- },
- "media/the-proposal/cover-v1.png": {
-  "l": "assets/img/the-proposal-08-l.jpg",
-  "lh": 1200,
-  "lw": 1800,
-  "m": "assets/img/the-proposal-08-m.jpg",
-  "mh": 600,
-  "mw": 900
  },
  "media/the-proposal/cover-v2.png": {
   "l": "assets/img/the-proposal-17-l.jpg",
@@ -2063,27 +1903,11 @@
   "mh": 600,
   "mw": 900
  },
- "media/the-proposal/page-1-v1.png": {
-  "l": "assets/img/the-proposal-01-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/the-proposal-01-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/the-proposal/page-1-v2.png": {
   "l": "assets/img/the-proposal-10-l.jpg",
   "lh": 1754,
   "lw": 1240,
   "m": "assets/img/the-proposal-10-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
- "media/the-proposal/page-2-v1.png": {
-  "l": "assets/img/the-proposal-02-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/the-proposal-02-m.jpg",
   "mh": 900,
   "mw": 636
  },
@@ -2095,27 +1919,11 @@
   "mh": 900,
   "mw": 636
  },
- "media/the-proposal/page-3-v1.png": {
-  "l": "assets/img/the-proposal-03-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/the-proposal-03-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/the-proposal/page-3-v2.png": {
   "l": "assets/img/the-proposal-12-l.jpg",
   "lh": 1754,
   "lw": 1240,
   "m": "assets/img/the-proposal-12-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
- "media/the-proposal/page-4-v1.png": {
-  "l": "assets/img/the-proposal-04-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/the-proposal-04-m.jpg",
   "mh": 900,
   "mw": 636
  },
@@ -2127,14 +1935,6 @@
   "mh": 900,
   "mw": 636
  },
- "media/the-proposal/page-5-v1.png": {
-  "l": "assets/img/the-proposal-05-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/the-proposal-05-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/the-proposal/page-5-v2.png": {
   "l": "assets/img/the-proposal-14-l.jpg",
   "lh": 1754,
@@ -2143,27 +1943,11 @@
   "mh": 900,
   "mw": 636
  },
- "media/the-proposal/page-6-v1.png": {
-  "l": "assets/img/the-proposal-06-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/the-proposal-06-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
  "media/the-proposal/page-6-v2.png": {
   "l": "assets/img/the-proposal-15-l.jpg",
   "lh": 1754,
   "lw": 1240,
   "m": "assets/img/the-proposal-15-m.jpg",
-  "mh": 900,
-  "mw": 636
- },
- "media/the-proposal/page-7-v1.png": {
-  "l": "assets/img/the-proposal-07-l.jpg",
-  "lh": 1754,
-  "lw": 1240,
-  "m": "assets/img/the-proposal-07-m.jpg",
   "mh": 900,
   "mw": 636
  },
