@@ -240,8 +240,8 @@ PROJECTS = [
         "year": "2026",
         "medium": "Free guide, PDF, 81 pages",
         "summary": "A beginner's guide to vibe coding, agents, local and cloud models, and installations that react.",
-        "cover": "media/ai-guide/cover.png",
-        "book": {"cover": "media/ai-guide/book.png", "pdf": "../assets/docs/hands-on-ai.pdf", "note": "Free PDF, 81 pages, 4.9 MB",
+        "cover": "media/ai-guide/cover-v7.png",
+        "book": {"cover": "media/ai-guide/book-v7.png", "pdf": "../assets/docs/hands-on-ai.pdf", "note": "Free PDF, 81 pages, 4.9 MB",
                  "zip": "../assets/docs/hands-on-ai-code.zip", "zip_text": "Download the programs (ZIP)"},
         "meta": [
             ("For", "Artists, makers, designers and students. No programming needed to begin"),
@@ -267,7 +267,7 @@ PROJECTS = [
             ]),
             ("h", "Tested, with limits"),
             ("p", "Most programs were run, but with stand-ins for the language model, and the lamp only in a simulation, not yet with real electronics. Six AI reviewers read the guide in five rounds. No human expert has checked it yet. The chapter on law is information, not advice."),
-            ("p", "Models, prices and laws change fast. The information was collected on 27 December 2026."),
+            ("p", "Models, prices and laws change fast. The information was collected on 27 December 2026. This is version 7."),
         ],
         "gallery": "media/ai-guide/page-1.png media/ai-guide/page-2.png media/ai-guide/page-3.png media/ai-guide/page-4.png media/ai-guide/page-5.png media/ai-guide/page-6.png media/ai-guide/page-7.png",
     },
@@ -641,3 +641,35 @@ if _os.path.exists(_g):
 GROUP_NOTES = {
     "guides": "I collect these guides for my own learning, to help me in the studio. If they are useful to you too, I am happy. They are free. They are written with an AI, so check what matters before you rely on it.",
 }
+
+GUIDE_SETS = [
+    ("Plan and survive", ["artistic-research", "the-proposal", "money-for-artists"]),
+    ("Code and electricity", ["from-pseudocode-to-working-code", "hands-on-ai", "electronics-for-art", "motors-and-pumps"]),
+    ("Light and sound", ["light", "vibration"]),
+    ("Materials", ["carpentry", "composites", "metal-and-bronze", "biomaterials-guide", "plants-and-mushrooms"]),
+]
+GUIDE_LINES = {
+    "artistic-research": "Turn an idea into a question that you can test",
+    "the-proposal": "Write a plan that a jury understands",
+    "money-for-artists": "Prices, taxes and funds in the Netherlands",
+    "from-pseudocode-to-working-code": "Think in steps, then write programs",
+    "hands-on-ai": "Build things with AI, for beginners",
+    "electronics-for-art": "Circuits, sensors and soldering",
+    "motors-and-pumps": "Make things move, slowly and safely",
+    "light": "Shadow, colour, lenses and lamps",
+    "vibration": "Sound, resonance and electromagnetic waves",
+    "carpentry": "Wood that moves, joints that hold",
+    "composites": "Two materials that are better together",
+    "metal-and-bronze": "From a bent wire to a hollow bronze",
+    "biomaterials-guide": "Materials to cook and to grow",
+    "plants-and-mushrooms": "Grow living material, and keep it clean",
+}
+_g_all = {p["slug"]: p for p in PROJECTS if p["group"] == "guides"}
+_g_order = [s for _, l in GUIDE_SETS for s in l]
+_g_rest = [s for s in _g_all if s not in _g_order]          # a new guide without a subject comes last
+if _g_rest:
+    GUIDE_SETS.append(("New", _g_rest))
+_i = next(i for i, p in enumerate(PROJECTS) if p["group"] == "guides")
+PROJECTS[:] = [p for p in PROJECTS if p["group"] != "guides"]
+PROJECTS[_i:_i] = [_g_all[s] for s in _g_order + _g_rest if s in _g_all]
+GUIDE_START = [("Never made a program?", "hands-on-ai", "Hands on AI"), ("Hands before books?", "carpentry", "Carpentry"), ("Only an idea so far?", "artistic-research", "Artistic Research")]

@@ -449,3 +449,46 @@ a.book-button:hover { color: var(--on-signal); }
 
 .group-note { max-width: 62ch; margin: -12px 0 28px; line-height: 1.55; }
 .group-note--after { margin-top: 40px; }
+
+/* ---------- footer: the dancing plant (links to the board of the AI reviewers) */
+.site-footer { position: relative; }
+.plant { position: absolute; right: var(--gutter); bottom: 100%; color: var(--mute); line-height: 0; padding: 6px 0 0; z-index: 1; }
+.plant svg { display: block; overflow: visible; }
+.plant:hover, .plant:focus-visible { color: #2f8f4e; }
+.plant .p1, .plant .p2, .plant .p3 { animation: plant-sway 3.2s ease-in-out infinite alternate; }
+.plant .p1 { transform-origin: 30px 67px; }
+.plant .p2 { transform-origin: 30px 50px; animation-duration: 1.6s; }
+.plant .p3 { transform-origin: 30px 34px; animation-duration: 2.4s; animation-direction: alternate-reverse; }
+.plant:hover .p1, .plant:hover .p2, .plant:hover .p3 { animation-duration: 0.6s; }
+@keyframes plant-sway { from { transform: rotate(-9deg); } to { transform: rotate(9deg); } }
+@media (prefers-reduced-motion: reduce) { .plant .p1, .plant .p2, .plant .p3 { animation: none; } }
+
+/* ---------- review board */
+.board { margin: clamp(32px, 6vw, 72px) 0; }
+.board h1 { font-size: var(--step-3); font-weight: 700; font-stretch: 112%; line-height: 1; letter-spacing: -0.02em; margin: 0 0 0.5em; }
+.board-warn { max-width: var(--measure); border: 2px solid currentColor; padding: 0.9em 1.1em; margin: 0 0 1.5rem; }
+.board-fixes { max-width: var(--measure); margin: 0 0 clamp(40px, 6vw, 72px); padding-left: 1.2em; }
+.board-fixes li { margin: 0.4em 0; }
+.board-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; margin-bottom: 1rem; }
+.board-bar .gallery-title { margin: 0; }
+.board-bar select { font: inherit; color: inherit; background: var(--paper); border: 1px solid var(--ink); border-radius: 0; padding: 0.45em 0.5em; max-width: 100%; }
+.notes { list-style: none; margin: 0; padding: 0; columns: 300px; column-gap: 24px; }
+.note { break-inside: avoid; border-top: 1px solid var(--ink); padding: 14px 0 26px; }
+.note[hidden] { display: none; }
+.note h3 { margin: 0; font-size: var(--step-1); font-weight: 700; line-height: 1.2; }
+.note-leaves { margin: 6px 0 10px; line-height: 0; }
+.note-leaves span { margin-right: 3px; }
+.note-leaves .on { color: #2f8f4e; } .note-leaves .off { color: var(--line); }
+.note-leaves path { fill: currentColor; }
+.note-text { margin: 0 0 10px; }
+.note-wish { margin: 0 0 10px; color: var(--mute); }
+.note-wish span { font-weight: 700; color: var(--ink); }
+.note-guides { margin: 0; font-size: var(--step--1); }
+.board-back { margin-top: 2rem; }
+.note-done { margin: 0 0 10px; }
+.note-done span { font-weight: 700; color: #2f8f4e; }
+
+/* ---------- guides: four subjects */
+.guide-set { font-size: var(--step-1); font-weight: 700; line-height: 1.2; margin: 2.2rem 0 0.9rem; }
+.guide-start { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0 0 0.5rem; }
+.card-line { display: block; }

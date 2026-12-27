@@ -1,0 +1,510 @@
+{
+ "warning": "Every opinion on this page was written by an AI. Five AI agents shared the fourteen guides between them, read every page, and looked at them as ten different kinds of visitors each. No curator, nurse or bronze founder has said any of this.",
+ "intro": [
+  "I asked for this board because I want to improve the guides before real people lose time with a mistake. The leaves show how useful the guide would be for that kind of visitor, not how good it is.",
+  "The opinions are about the first versions. Where something was repaired afterwards, it says so. If you are a real curator, carpenter or cook, and you see an error that the machines did not see, please write to me."
+ ],
+ "changed": [
+  "The five agents listed 75 errors: wrong numbers, unclear sentences, mistakes in programs, and missing warnings. The serious ones were checked again, some of them against a source, before the text was changed.",
+  "All fourteen guides have a new version. The old versions are kept in the studio.",
+  "The most important corrections are about safety: no flame in a closed box with alcohol vapour, the right filter for patina fumes, smaller pots of epoxy, mushrooms from an outdoor bed, a printer that must be unplugged first, and machines that may not start by themselves after a power cut.",
+  "Still open: no human expert has checked the guides, and nobody has built the example works."
+ ],
+ "notes": [
+  {
+   "who": "Visual artist",
+   "guides": [
+    "money-for-artists",
+    "the-proposal"
+   ],
+   "stars": 4,
+   "opinion": "The table in chapter 3 hurt, in a useful way. One hour has to bring in €48.60, and my two hour workshop is really six hours. I also like that the sentence about the fee guideline is ready to say aloud. But the profit example stops before the tax credits, exactly where I wanted to see what I would really pay.",
+   "wish": "Finish the €24,000 example with the tax credits, so the reader sees one final amount to pay."
+  },
+  {
+   "who": "Electrical engineer",
+   "guides": [
+    "electronics-for-art"
+   ],
+   "stars": 3,
+   "opinion": "The power chapter is sound: fuse near the source, cable loss calculated, supply at 80 percent. But Work 1 suggests a bare 100 k knob at the base of a transistor. Turn it to zero and the base sits on the battery. In the Humming Bowl, 1 megohm at a touch pin is far too much. Good teaching, circuits that still need a bench.",
+   "wish": "Build all six circuits on a breadboard, and print the measured values next to the calculated ones.",
+   "done": "Both circuits are corrected on paper. They still have to be built."
+  },
+  {
+   "who": "Photographer",
+   "guides": [
+    "light"
+   ],
+   "stars": 4,
+   "opinion": "The pinhole table is worth the download alone: 0.45 millimetres for a ten centimetre tin, f/224, about two seconds in full sun. Chapter 7 says the one thing that matters in portraits, look at the size of the source. But the task with the lamp at 20 centimetres and then 2 metres is written so badly that I read it three times and still had to guess.",
+   "wish": "Rewrite the portrait task in chapter 3 and show the two resulting pictures side by side.",
+   "done": "The task is rewritten. The two pictures do not exist yet."
+  },
+  {
+   "who": "Carpenter",
+   "guides": [
+    "carpentry"
+   ],
+   "stars": 4,
+   "opinion": "The order is right: read the end of the board first, buy glue later. Figure 9 with the swimming panel explains in one look what beginners pay for with cracked doors. But chapter 13 gives the first mortise and tenon five lines, too thin for the measure of all others. I would send an apprentice here for the why, and to a bench for the how.",
+   "wish": "Draw the first mortise and tenon in six steps, with the shoulder line and the chisel positions."
+  },
+  {
+   "who": "Software developer",
+   "guides": [
+    "from-pseudocode-to-working-code",
+    "hands-on-ai"
+   ],
+   "stars": 4,
+   "opinion": "I ran the examples and the printed outputs match, which is rare. The history of the binary search bug in chapter 7 is a lovely warning. But rename.py promises never to overwrite and then forgets to check its temporary names, so a leftover file can destroy a photo. A chapter about safety habits should pass its own test.",
+   "wish": "Check the temporary names in rename.py, and add a test with a leftover moving_ file.",
+   "done": "The program now stops when it finds a leftover file."
+  },
+  {
+   "who": "Art student",
+   "guides": [
+    "artistic-research"
+   ],
+   "stars": 5,
+   "opinion": "I expected a lecture and got a wall of salt. The step from \"something with salt\" to a question you can test finally makes sense. The ten cases are short, and each one says what went wrong, which teachers rarely show. The exercise with the bad reference list is annoying in the best way. Appendix C goes above my desk.",
+   "wish": "Add one complete student text of 1,500 words, with notes in the margin that point to the chapters."
+  },
+  {
+   "who": "Sound artist",
+   "guides": [
+    "vibration"
+   ],
+   "stars": 5,
+   "opinion": "Two Tones is the page I would steal: 110 hertz against 110.2, and the silence walks down the corridor at 31 centimetres a second. The numbers hold when you check them. I also like that the guide credits Kubisch before it borrows from her. The chapter on exciters is short, honest about glue, and enough to start an afternoon.",
+   "wish": "Add short sound examples to the web page: beats, a slow sweep, and a piezo with and without a buffer."
+  },
+  {
+   "who": "Gardener",
+   "guides": [
+    "plants-and-mushrooms"
+   ],
+   "stars": 3,
+   "opinion": "More plants drown than die of thirst. Good, put that on the wall. The soil mixes in chapter 4 are short and sensible, and the barrel with uneven staves explains more than most labels. Then the oats: up after three to four days in the table, but under the lamp after two days in Work 5. Seeds cannot read, but I can.",
+   "wish": "Add a sowing calendar by month for a Dutch window sill and a small outdoor bed.",
+   "done": "The oats now get three to four days in the dark."
+  },
+  {
+   "who": "Bronze founder",
+   "guides": [
+    "metal-and-bronze"
+   ],
+   "stars": 4,
+   "opinion": "Finally a text that tells the artist to stand behind the line with hands in pockets. Chapter 10 is honest too: yes, we take away half of your sprues. I like the fault table and the empty crucible rehearsal. My complaint is the patina box. It asks for an acid gas mask where nitrate fumes need a different filter. In my trade that is no detail.",
+   "wish": "Correct the filter for nitrate patina and print it in the emergency table as well.",
+   "done": "The filter is corrected, and shortness of breath now means 112."
+  },
+  {
+   "who": "Graphic designer",
+   "guides": [
+    "from-pseudocode-to-working-code"
+   ],
+   "stars": 3,
+   "opinion": "The chapter openings are strong: a blue number, a heavy title, plenty of air. Figure 37 with its packed circles could be a poster. The long code pages are another story. Four languages follow each other in the same small grey type, page after page, and many pages end half empty. I lose the rhythm that the openings promise.",
+   "wish": "Give each language its own colour tab, so readers can skip three of the four at a glance."
+  },
+  {
+   "who": "Curator",
+   "guides": [
+    "the-proposal",
+    "artistic-research"
+   ],
+   "stars": 4,
+   "opinion": "The three columns certain, tested and open in chapter 5 are what I want to see in every plan. The Rain Organ is easy to imagine and easy to discuss. My problem is Figure 4: workshops and engineering begin before the grant is decided, while the box below warns against exactly that. A careful reader will stumble there.",
+   "wish": "Show in Figure 4 who pays for each step before the grant decision.",
+   "done": "The figure now has a text that says who pays for each step before the grant decision."
+  },
+  {
+   "who": "Musician",
+   "guides": [
+    "vibration"
+   ],
+   "stars": 4,
+   "opinion": "Finally a text that treats 432 hertz politely and still says no. The bottle and string sums in chapter 7 make me want to tune rubbish. The hearing chapter speaks about guards and visitors, though, and hardly about people who rehearse. How loud is a snare at my ear? The dose table is useful, but I must translate it myself.",
+   "wish": "Add a small table with typical levels of instruments at the player's ear, and the matching weekly time."
+  },
+  {
+   "who": "Biologist",
+   "guides": [
+    "plants-and-mushrooms",
+    "biomaterials-guide"
+   ],
+   "stars": 3,
+   "opinion": "Pasteurised, disinfected and sterile are kept properly apart, and the sum of ten clean jars is a lovely lesson in probability. My objection is serious: chapter 14 flames a blade in the 'box or hood'. A closed plastic box with alcohol vapour is no place for fire. The mouldy jar that goes into the cooker closed also contradicts the guide's own rule.",
+   "wish": "Forbid flames in the still air box and recommend sterile, single use blades.",
+   "done": "No flame in the box any more, and the lid of the jar is loosened first."
+  },
+  {
+   "who": "Sculptor",
+   "guides": [
+    "metal-and-bronze",
+    "composites"
+   ],
+   "stars": 5,
+   "opinion": "I opened Metal and Bronze for the riddle of the core and stayed for the wax that is gone while the bronze does not exist yet. The three questions before the bronze are the ones I avoid: must it be metal at all? Then the composites guide offers me paper, earth and cement before resin. Together they changed the question from which material to how long.",
+   "wish": "Add one table that compares the same head in paper, cement, resin and bronze: weight, price, weeks, lifetime."
+  },
+  {
+   "who": "Writer",
+   "guides": [
+    "hands-on-ai"
+   ],
+   "stars": 5,
+   "opinion": "Chapter 3 treats a prompt as an assignment for somebody clever who knows nothing about you. I will steal that sentence for every briefing I write. The two versions of the black cube prompt in chapter 19 show the difference between decoration and observation. Short sentences, hardly any hype, and a dry joke in the right places.",
+   "wish": "Add one weak paragraph and its edited version, with the reason for each change."
+  },
+  {
+   "who": "Gallery owner",
+   "guides": [
+    "money-for-artists"
+   ],
+   "stars": 3,
+   "opinion": "Chapter 9 is fair to galleries: half is not theft if we do our work. The advice of one price everywhere is right. Still, my side gets only a few lines. Consignment, the moment of payment, unsold work, and VAT when a gallery sells are the things we argue about, and the guide mostly leaves them out.",
+   "wish": "Add one page with a simple consignment agreement and a worked sale through a gallery, VAT included."
+  },
+  {
+   "who": "Media artist",
+   "guides": [
+    "electronics-for-art",
+    "vibration"
+   ],
+   "stars": 4,
+   "opinion": "The Long Wall convinced me: do not ask for a longer cable, ask who needs to know what. That is system design in one sentence. The Patient Lamp shows how a few lines of code can have manners. What I miss is the network side. OSC and MQTT get one table row, and then the guide goes back to resistors.",
+   "wish": "Give one complete example in which two boards exchange messages by OSC or MQTT, including what happens when Wi-Fi fails."
+  },
+  {
+   "who": "Fashion designer",
+   "guides": [
+    "biomaterials-guide",
+    "light"
+   ],
+   "stars": 4,
+   "opinion": "I came for the kombucha skin and stayed for the glycerine scale. One dial from biscuit to rubber, that I can use in a fitting room. Buttons from milk are charming, and the guide admits they soften when the coat gets wet. What I miss is wearing: sweat, seams, folding, body heat. Gelatine that melts from 30 degrees will not survive a dance floor.",
+   "wish": "Add a table for wearables: sweat, body heat, seams, washing, for each material."
+  },
+  {
+   "who": "Jeweller",
+   "guides": [
+    "metal-and-bronze"
+   ],
+   "stars": 2,
+   "opinion": "For my scale there is little here. Soldering gets half a page, with good rules about clean joints and heating the metal first, but nothing about pickling, silver, or which flux gives which fumes. The cuttlefish page is charming and usable, and the tempering colours are handy. After that everything grows to the size of a head. I would borrow chapter 4 and close the book.",
+   "wish": "Add two pages for small work: flux, pickle, solder grades, and casting a ring in cuttlefish."
+  },
+  {
+   "who": "Librarian",
+   "guides": [
+    "from-pseudocode-to-working-code",
+    "hands-on-ai"
+   ],
+   "stars": 3,
+   "opinion": "I respect that both guides say which sources were only read as extracts. The degree sign for unchecked knowledge is a clever habit. Still, the reference list of Hands on AI leans on comparison blogs that may vanish within a year. On the website, fourteen guides stand in one row without subjects, so I cannot send a reader to the right shelf.",
+   "wish": "Sort the guides on the website under four subjects, and store archived copies of the blog sources.",
+   "done": "The guides on the website now stand under four subjects."
+  },
+  {
+   "who": "Museum educator",
+   "guides": [
+    "artistic-research",
+    "the-proposal"
+   ],
+   "stars": 4,
+   "opinion": "The audience rings in chapter 7 of The Proposal are a gift: twenty four pupils for ten weeks can count for more than two thousand people walking past. The access paragraph is honest but too short, one line and €120 for chairs and large print. In Artistic Research, the consent text in plain words is something visitors would actually understand.",
+   "wish": "Give access its own table: barrier, solution, rough cost, and whom to ask for advice."
+  },
+  {
+   "who": "Exhibition technician",
+   "guides": [
+    "motors-and-pumps",
+    "electronics-for-art"
+   ],
+   "stars": 5,
+   "opinion": "The page in the lid should hang in every workshop. Plug, fuse, spare one taped here, whom to call: that is all I want at nine in the morning. The motor guide does the lifetime sum as well, 620 hours against a cheap brushed motor. And it asks what happens when the power returns at night. Somebody thought about my Sunday.",
+   "wish": "Offer the page in the lid and the checklist before visitors as one printable A4 sheet."
+  },
+  {
+   "who": "Cook",
+   "guides": [
+    "biomaterials-guide",
+    "plants-and-mushrooms"
+   ],
+   "stars": 3,
+   "opinion": "Soak gelatine cold, never boil it, dissolve agar near 95 degrees: correct, chef. Appendix A fits on one page, as a recipe list should. But the mushroom guide promises supper in week seven and never tells you to cook the oysters through. In my trade you do not leave that line out. The separate pots and the NOT FOOD label are exactly right.",
+   "wish": "Write clearly that home grown mushrooms are always cooked, never eaten raw, never from a mouldy bag.",
+   "done": "The guide now says it, exactly like this."
+  },
+  {
+   "who": "Boat builder",
+   "guides": [
+    "composites",
+    "carpentry"
+   ],
+   "stars": 3,
+   "opinion": "The peel ply, the second cup, trimming while the laminate is green: these habits are right and explained without fuss. Four millimetres of theory less and I would be happier. What is missing is water. Blisters get one line in a table, and timber sealed with epoxy is hardly mentioned. As for the boat in the stairwell, nineteen ribs and no planks. Pretty, and it will never leak.",
+   "wish": "Add a page on epoxy over wood outdoors: sealing end grain, moisture, and where rot begins."
+  },
+  {
+   "who": "Retired visitor",
+   "guides": [
+    "hands-on-ai"
+   ],
+   "stars": 3,
+   "opinion": "The breathing circle in chapter 5 looks like something I could try after lunch, and nobody makes me feel stupid. Then chapter 8 arrives with a virtual environment, activation and a black window, and I am lost. On my phone I also scrolled a long way past metal and carpentry before I found this guide at all.",
+   "wish": "Put a card with the words Start here above the guides, linking to chapter 5.",
+   "done": "There is now a line that says where to begin."
+  },
+  {
+   "who": "Art critic",
+   "guides": [
+    "the-proposal"
+   ],
+   "stars": 4,
+   "opinion": "A guide against fog that is mostly free of fog: rare. The refused Slow Lift, set beside its second version, teaches more than all the rules around it. Yet every good example ends up in the same short, charming, slightly folksy voice. If all applicants follow it, juries will soon drown in gutters, gloves and birthday cakes.",
+   "wish": "Add one accepted example that is abstract or difficult, and still clear, so clarity does not become a style."
+  },
+  {
+   "who": "Teacher at a secondary school",
+   "guides": [
+    "electronics-for-art"
+   ],
+   "stars": 3,
+   "opinion": "Repeat, apply, tell others works well for a class, and the answers are in the back. The Firefly Jar needs five parts, so I can afford thirty. But the lessons jump. The LED chapter compares pin currents of three boards before pupils have lit anything. And only artists seem to be addressed; my fourteen year olds would need more pictures of real parts.",
+   "wish": "Add photos of the real parts beside their symbols, and one page with timing for a lesson of 50 minutes."
+  },
+  {
+   "who": "Nurse",
+   "guides": [
+    "plants-and-mushrooms",
+    "biomaterials-guide",
+    "light"
+   ],
+   "stars": 4,
+   "opinion": "Finally somebody says the word MUSHROOMS must reach the doctor when a cough and fever come hours after work. The sterile field in chapter 8, with mistakes said aloud, is close to how we think. Biomaterials warns that hot gelatine sticks and burns, yet gives no first aid. Cold tap free is a hint, not an instruction.",
+   "wish": "Add a small first aid box: burns, splashes in the eye, breathing trouble, and when to call for help."
+  },
+  {
+   "who": "Architect",
+   "guides": [
+    "carpentry",
+    "composites"
+   ],
+   "stars": 3,
+   "opinion": "Sixteen times the sag for twice the length, shown with five smiling shelves: that is structure made visible. The sandwich figures are equally clear. Yet both sums compare stiffness only. Strength, buckling and the slip of a soft core are pushed into a sentence or an engineer's signature. Fine as a limit, but the reader should learn to see when a thing breaks instead of sagging.",
+   "wish": "Add one short worked example where breaking decides, not sagging, and say how to recognise such a case."
+  },
+  {
+   "who": "Journalist",
+   "guides": [
+    "hands-on-ai"
+   ],
+   "stars": 4,
+   "opinion": "Chapter 23 is the one I would pin above a newsroom desk. Find the first source, ask the file, then say confirmed, probable, unknown or fake. It also warns that detector websites accuse real photos. My complaint: that claim rests on a commercial site quoting an audit, not on the audit itself. The guide should follow its own first rule.",
+   "wish": "Link directly to the NewsGuard audit instead of a website that reports about it."
+  },
+  {
+   "who": "Grant adviser at a fund",
+   "guides": [
+    "the-proposal",
+    "money-for-artists"
+   ],
+   "stars": 4,
+   "opinion": "Turn the criteria into headings: I would print that and hang it by the door. The budgets add up, and the brick that falls out in chapter 11 of the money guide is a clever test. What I miss is what a formal refusal letter means. Objection, bezwaar, appears only in the small dictionary, with \"before a date\" and nothing more.",
+   "wish": "Explain in chapter 23 when a formal objection makes sense, and where the letter gives the last date."
+  },
+  {
+   "who": "Theatre lighting technician",
+   "guides": [
+    "electronics-for-art",
+    "vibration"
+   ],
+   "stars": 2,
+   "opinion": "I looked for DMX and found nothing, although RS485 is explained nicely in the Long Wall, and that is the same kind of wire. Dimming gets a few lines and one squared curve. The flicker chapter in Vibration is better: 3 to 30 flashes a second, a warning before the door. For stage work these guides stop one step too early.",
+   "wish": "Add two pages on DMX: how a small board listens to a lighting desk, and which driver chip it needs."
+  },
+  {
+   "who": "Interior architect",
+   "guides": [
+    "light",
+    "biomaterials-guide"
+   ],
+   "stars": 2,
+   "opinion": "The light plan in chapter 24 is something I could hand to a contractor. Elsewhere the building disappears. Velvet, gauze and a fabric ceiling over visitors, and not one word about fire class. In Biomaterials a slim water cylinder, 1.5 metres high on a 30 centimetre foot, stands free among people. I worked out the push that tips it, and it is small.",
+   "wish": "Add a page on fire class, stability, floor load and escape routes for works in public rooms.",
+   "done": "Flame retardant cloth and fixing the cylinder are now in the text. The full page is still missing."
+  },
+  {
+   "who": "Furniture restorer",
+   "guides": [
+    "carpentry"
+   ],
+   "stars": 3,
+   "opinion": "I respect that hide glue is praised for opening again with hot water, and that somebody warns about old lead paint. But Work 4 takes forty chair legs, cuts them to 42 centimetres and turns new tongues. Were any of those chairs worth saving? The guide never asks. The finish table is useful, especially its repair column, although shellac deserves more than one line.",
+   "wish": "Add a short test before cutting old furniture: age, maker, repairable or not, and whom to ask."
+  },
+  {
+   "who": "Filmmaker",
+   "guides": [
+    "hands-on-ai"
+   ],
+   "stars": 2,
+   "opinion": "One page for video is thin. The shot list and the advice to make stills first are sound, and the animatic without money is generous. But I miss continuity between shots, editing rhythm and sound design, and the model names will be stale by summer. The projection tips about grey blacks and visible seams are the best lines here.",
+   "wish": "Show the five shots of lab 12 as one worked example, from sentence to still to cut."
+  },
+  {
+   "who": "Accountant",
+   "guides": [
+    "money-for-artists"
+   ],
+   "stars": 3,
+   "opinion": "The VAT examples are correct, the starters' deduction warning is timely, and moving VAT on the day of payment is sound. But the sculptor in chapter 16 uses the small business scheme and still adds VAT to her new price. That confuses the very reader who needs help. The table for emergency capital shows only the gift, not the much larger loan.",
+   "wish": "Correct those two places, then let a Dutch tax adviser read chapters 4, 5, 6 and 14.",
+   "done": "Both places are corrected. No tax adviser has read the guide yet."
+  },
+  {
+   "who": "Bicycle repairer",
+   "guides": [
+    "motors-and-pumps"
+   ],
+   "stars": 4,
+   "opinion": "Gears, slipping belts, play, a drop of oil on the first Monday: I feel at home here. The chapter on fingers even sends people to a bicycle with a wooden stick, and names chain, spokes and brake lever. Good. But bearings get one line, and shaft fixing none. In my world, that is where things come loose first.",
+   "wish": "Write one page about bearings, set screws, keys and thread glue: how a wheel stays on its shaft."
+  },
+  {
+   "who": "Florist",
+   "guides": [
+    "plants-and-mushrooms"
+   ],
+   "stars": 5,
+   "opinion": "Four hundred cuttings from one mother, each with a number and a new address: I would queue for that. Work 2 also thinks about the plant health authority and about cats that chew leaves, which people often forget. Chapter 6 is clear enough to follow with wet hands: cut below the node, bag over it, no sun. The bean staircase made me quiet.",
+   "wish": "Add ten common shop plants with their toxicity for children, cats and dogs."
+  },
+  {
+   "who": "Safety officer",
+   "guides": [
+    "composites",
+    "metal-and-bronze",
+    "carpentry"
+   ],
+   "stars": 3,
+   "opinion": "Much is done well: the hazard card, the oily rags, one voice during the pour. Then I found the slips. An exercise answer splits the resin into pots of about 300 grams, the very amount that smokes in figure 5. The carpentry checklist lets people choose between a load test and an engineer. Warnings must agree with the exercises, because people copy the exercises.",
+   "wish": "Put all emergency steps of the three guides on one printable wall page, with identical wording.",
+   "done": "The pots are smaller, and the checklist asks for the engineer and the test."
+  },
+  {
+   "who": "Game designer",
+   "guides": [
+    "from-pseudocode-to-working-code"
+   ],
+   "stars": 5,
+   "opinion": "The state machine in chapter 18 is how characters should be explained: draw the states, fill in every cell of the grid, ask what happens on entering. Flocks, noise and weighted chance follow in the same calm voice. The pencil test in chapter 7 works as a game by itself. I would hand chapters 14 to 24 to a beginner.",
+   "wish": "Add one tiny playable example that joins the state machine, the flock and weighted chance."
+  },
+  {
+   "who": "PhD researcher in the arts",
+   "guides": [
+    "artistic-research"
+   ],
+   "stars": 3,
+   "opinion": "As an introduction it works: Frayling, Borgdorff and the Vienna Declaration in two pages, without fear. The words for how sure you are in chapter 12 are excellent. For academic work it is thin. Many sources were read only as extracts, the guide admits it, and the debate about what counts as knowledge in art gets one paragraph and a potter.",
+   "wish": "Add a page on the main disagreements in the field, with three texts that contradict each other."
+  },
+  {
+   "who": "Hobby maker",
+   "guides": [
+    "electronics-for-art",
+    "motors-and-pumps",
+    "vibration"
+   ],
+   "stars": 4,
+   "opinion": "I would begin with the hidden servo and the feather, because it costs almost nothing and gentle.ino is short. The shopping list with prices is a relief. Two things annoyed me. The motor guide tells me to open a printer and forgets to say that its power supply must stay shut. And the works have no wiring plan, only pretty sketches.",
+   "wish": "Give every work a parts list with quantities, a real wiring plan, and a guess of cost and hours.",
+   "done": "The guide now says: plug out, and leave the power supply closed."
+  },
+  {
+   "who": "Textile artist",
+   "guides": [
+    "light",
+    "biomaterials-guide"
+   ],
+   "stars": 4,
+   "opinion": "Curtain for a South Window understands cloth: strips of 40 centimetres, uneven coating allowed, no soda in the wash. A textile that rests in winter is a beautiful thought. The practical side is thin. Thirty millilitres for each strip is marked as a guess, and there is no coating method for fabric. The dye chapter mentions alum and then gives no quantity.",
+   "wish": "Give alum and dye amounts per 100 grams of fibre, and one tested way to coat cotton evenly."
+  },
+  {
+   "who": "Set builder",
+   "guides": [
+    "composites",
+    "carpentry"
+   ],
+   "stars": 4,
+   "opinion": "Paper sandwich, jute in plaster, an iron door that weighs eleven kilos: this is my daily vocabulary, and the door closer that fakes the weight is a proper stage trick. The crate list with the bit taped inside the lid is gold on a tour. What I miss is speed. Fifty two weeks for a chair is poetry. We open on Friday.",
+   "wish": "Give drying and hardening times for every technique in one table, with the fastest safe option marked."
+  },
+  {
+   "who": "Translator",
+   "guides": [
+    "from-pseudocode-to-working-code",
+    "hands-on-ai"
+   ],
+   "stars": 4,
+   "opinion": "Appendix B is a phrase book: one thought, six grammars, side by side. The seven traps in chapter 8 are false friends, and the author knows it. In Hands on AI the vocabulary list is just as kind. One disappointment: English only, although the studio is in The Hague and the sign for visitors would be needed in Dutch too.",
+   "wish": "Offer the visitor sign and the handover sheet of Hands on AI in Dutch as well."
+  },
+  {
+   "who": "Art collector",
+   "guides": [
+    "money-for-artists"
+   ],
+   "stars": 2,
+   "opinion": "I opened this to understand why a work costs what it costs, and the small calculation in chapter 9 does explain that: material, hours, and half for the gallery. After that there is little for me. Nothing on certificates, on editions beyond the VAT limits, or on what paperwork a buyer may expect. It is written for the other side of the table.",
+   "wish": "Add a short checklist of what to give a buyer: invoice, certificate, edition number, care instructions, copyright note."
+  },
+  {
+   "who": "Physics teacher",
+   "guides": [
+    "vibration",
+    "motors-and-pumps"
+   ],
+   "stars": 4,
+   "opinion": "Coil field, room modes, walking interference: I recalculated the examples and most agree. The swing as one picture for resonance, radio and rooms is elegant teaching. Small sins remain. The caption of figure 8 puts the 6 metre modes between the wrong walls, and room.py forgets higher modes in long corridors. A sharp class would find both, which is almost a feature.",
+   "wish": "Add the derivation of one formula, for example the lowest room mode, in four simple steps with a drawing.",
+   "done": "The caption and the program are corrected."
+  },
+  {
+   "who": "Parent with young children",
+   "guides": [
+    "light",
+    "plants-and-mushrooms",
+    "biomaterials-guide"
+   ],
+   "stars": 4,
+   "opinion": "The shadow theatre in a cardboard box is our next rainy Sunday, and a word written in cress will be the one after. I like that the guides say when children must stay away from the stove and that raw beans are poisonous. But the tasks are not sorted. I must read every warning to learn which experiment suits a child of five.",
+   "wish": "Mark every task with an age, and say whether an adult must help."
+  },
+  {
+   "who": "Ceramicist",
+   "guides": [
+    "metal-and-bronze",
+    "composites"
+   ],
+   "stars": 4,
+   "opinion": "I read these guides through clay. The five test tiles with rising sand are exactly how a body should be tested, and the plaster that loses hidden water in the oven explains many ruined kilns. Good that wax burnout is forbidden in a cellar pottery kiln. Less good: grog and shell mixture for the core appear without a recipe, so the most interesting ceramic part stays a secret.",
+   "wish": "Print one tested core recipe with proportions, grain sizes and a drying schedule, checked by a foundry."
+  },
+  {
+   "who": "Philosopher",
+   "guides": [
+    "hands-on-ai",
+    "from-pseudocode-to-working-code"
+   ],
+   "stars": 4,
+   "opinion": "The machine writes I and admits that no human expert has checked it. That candour is worth more than a promise. The slogan that AI proposes, the program decides and the board protects is a small ethics of responsibility. Yet it hides the person who chose the limits. Chapter 13 of the other guide says it better: the values are yours.",
+   "wish": "Add a short passage on who answers for a harm when AI, program and board all worked as designed."
+  }
+ ]
+}

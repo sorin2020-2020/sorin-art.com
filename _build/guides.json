@@ -6,9 +6,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 43 pages",
   "summary": "What metal is, and how a hollow bronze is cast, for artists: crystals, alloys, pewter on a table, wax, core, pour, chasing and patina. With six imaginary works.",
-  "cover": "media/metal-and-bronze/cover-v1.png",
+  "cover": "media/metal-and-bronze/cover-v2.png",
   "book": {
-   "cover": "media/metal-and-bronze/book-v1.png",
+   "cover": "media/metal-and-bronze/book-v2.png",
    "pdf": "../assets/docs/metal-and-bronze.pdf",
    "note": "Free PDF, 43 pages, 2.2 MB",
    "zip": "../assets/docs/metal-and-bronze-programs.zip",
@@ -21,7 +21,7 @@
    ],
    [
     "Inside",
-    "27 chapters, 6 example works, 1 program, a form for the foundry day, tables, exercises with answers, 34 references"
+    "27 chapters, 6 example works, 1 program, a form for the foundry day, tables, exercises with answers, 35 references"
    ],
    [
     "Made with",
@@ -79,10 +79,10 @@
    ],
    [
     "p",
-    "Version 1, 27 December 2026."
+    "Version 2, 27 December 2026."
    ]
   ],
-  "gallery": "media/metal-and-bronze/page-1-v1.png media/metal-and-bronze/page-2-v1.png media/metal-and-bronze/page-3-v1.png media/metal-and-bronze/page-4-v1.png media/metal-and-bronze/page-5-v1.png media/metal-and-bronze/page-6-v1.png media/metal-and-bronze/page-7-v1.png"
+  "gallery": "media/metal-and-bronze/page-1-v2.png media/metal-and-bronze/page-2-v2.png media/metal-and-bronze/page-3-v2.png media/metal-and-bronze/page-4-v2.png media/metal-and-bronze/page-5-v2.png media/metal-and-bronze/page-6-v2.png media/metal-and-bronze/page-7-v2.png"
  },
  {
   "slug": "plants-and-mushrooms",
@@ -91,9 +91,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 43 pages",
   "summary": "Growing living material, for artists: light, soil, seeds, cuttings, clean work and a flow hood, plants in jars, mushrooms on straw. With six imaginary works.",
-  "cover": "media/plants-and-mushrooms/cover-v1.png",
+  "cover": "media/plants-and-mushrooms/cover-v2.png",
   "book": {
-   "cover": "media/plants-and-mushrooms/book-v1.png",
+   "cover": "media/plants-and-mushrooms/book-v2.png",
    "pdf": "../assets/docs/plants-and-mushrooms.pdf",
    "note": "Free PDF, 43 pages, 2.1 MB",
    "zip": "../assets/docs/plants-and-mushrooms-programs.zip",
@@ -106,7 +106,7 @@
    ],
    [
     "Inside",
-    "27 chapters, 6 example works, 1 program, a growing diary, tables, exercises with answers, 42 references"
+    "27 chapters, 6 example works, 1 program, a growing diary, tables, exercises with answers, 43 references"
    ],
    [
     "Made with",
@@ -164,10 +164,10 @@
    ],
    [
     "p",
-    "Version 1, 27 December 2026."
+    "Version 2, 27 December 2026."
    ]
   ],
-  "gallery": "media/plants-and-mushrooms/page-1-v1.png media/plants-and-mushrooms/page-2-v1.png media/plants-and-mushrooms/page-3-v1.png media/plants-and-mushrooms/page-4-v1.png media/plants-and-mushrooms/page-5-v1.png media/plants-and-mushrooms/page-6-v1.png media/plants-and-mushrooms/page-7-v1.png"
+  "gallery": "media/plants-and-mushrooms/page-1-v2.png media/plants-and-mushrooms/page-2-v2.png media/plants-and-mushrooms/page-3-v2.png media/plants-and-mushrooms/page-4-v2.png media/plants-and-mushrooms/page-5-v2.png media/plants-and-mushrooms/page-6-v2.png media/plants-and-mushrooms/page-7-v2.png"
  },
  {
   "slug": "motors-and-pumps",
@@ -176,9 +176,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 43 pages",
   "summary": "How to make things move, for artists: motors, gears, cams, soft and quiet movement, pumps and water, and how to keep all ten fingers. With six imaginary works.",
-  "cover": "media/motors-and-pumps/cover-v1.png",
+  "cover": "media/motors-and-pumps/cover-v2.png",
   "book": {
-   "cover": "media/motors-and-pumps/book-v1.png",
+   "cover": "media/motors-and-pumps/book-v2.png",
    "pdf": "../assets/docs/motors-and-pumps.pdf",
    "note": "Free PDF, 43 pages, 2.0 MB",
    "zip": "../assets/docs/motors-and-pumps-programs.zip",
@@ -249,10 +249,10 @@
    ],
    [
     "p",
-    "Version 1, 27 December 2026."
+    "Version 2, 27 December 2026."
    ]
   ],
-  "gallery": "media/motors-and-pumps/page-1-v1.png media/motors-and-pumps/page-2-v1.png media/motors-and-pumps/page-3-v1.png media/motors-and-pumps/page-4-v1.png media/motors-and-pumps/page-5-v1.png media/motors-and-pumps/page-6-v1.png media/motors-and-pumps/page-7-v1.png"
+  "gallery": "media/motors-and-pumps/page-1-v2.png media/motors-and-pumps/page-2-v2.png media/motors-and-pumps/page-3-v2.png media/motors-and-pumps/page-4-v2.png media/motors-and-pumps/page-5-v2.png media/motors-and-pumps/page-6-v2.png media/motors-and-pumps/page-7-v2.png"
  },
  {
   "slug": "composites",
@@ -261,9 +261,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 45 pages",
   "summary": "Composite materials for artists: paper, earth, gypsum and cement first, then cloth and resin, with a serious part about skin and lungs. With six imaginary works.",
-  "cover": "media/composites/cover-v1.png",
+  "cover": "media/composites/cover-v2.png",
   "book": {
-   "cover": "media/composites/book-v1.png",
+   "cover": "media/composites/book-v2.png",
    "pdf": "../assets/docs/composites.pdf",
    "note": "Free PDF, 45 pages, 2.2 MB",
    "zip": "../assets/docs/composites-programs.zip",
@@ -335,10 +335,10 @@
    ],
    [
     "p",
-    "Version 1, 27 December 2026."
+    "Version 2, 27 December 2026."
    ]
   ],
-  "gallery": "media/composites/page-1-v1.png media/composites/page-2-v1.png media/composites/page-3-v1.png media/composites/page-4-v1.png media/composites/page-5-v1.png media/composites/page-6-v1.png media/composites/page-7-v1.png"
+  "gallery": "media/composites/page-1-v2.png media/composites/page-2-v2.png media/composites/page-3-v2.png media/composites/page-4-v2.png media/composites/page-5-v2.png media/composites/page-6-v2.png media/composites/page-7-v2.png"
  },
  {
   "slug": "carpentry",
@@ -347,9 +347,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 45 pages",
   "summary": "Working with wood, for artists: from the first straight cut to plinths, crates, joints and bent ribs. With six imaginary works.",
-  "cover": "media/carpentry/cover-v1.png",
+  "cover": "media/carpentry/cover-v2.png",
   "book": {
-   "cover": "media/carpentry/book-v1.png",
+   "cover": "media/carpentry/book-v2.png",
    "pdf": "../assets/docs/carpentry.pdf",
    "note": "Free PDF, 45 pages, 2.0 MB",
    "zip": "../assets/docs/carpentry-programs.zip",
@@ -421,10 +421,10 @@
    ],
    [
     "p",
-    "Version 1, 27 December 2026."
+    "Version 2, 27 December 2026."
    ]
   ],
-  "gallery": "media/carpentry/page-1-v1.png media/carpentry/page-2-v1.png media/carpentry/page-3-v1.png media/carpentry/page-4-v1.png media/carpentry/page-5-v1.png media/carpentry/page-6-v1.png media/carpentry/page-7-v1.png"
+  "gallery": "media/carpentry/page-1-v2.png media/carpentry/page-2-v2.png media/carpentry/page-3-v2.png media/carpentry/page-4-v2.png media/carpentry/page-5-v2.png media/carpentry/page-6-v2.png media/carpentry/page-7-v2.png"
  },
  {
   "slug": "biomaterials-guide",
@@ -433,9 +433,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 45 pages",
   "summary": "Materials to cook and to grow, for artists: gelatine, seaweed, starch, milk, eggshell, skin from tea, foam from mushroom threads. With six imaginary works.",
-  "cover": "media/biomaterials-guide/cover-v1.png",
+  "cover": "media/biomaterials-guide/cover-v2.png",
   "book": {
-   "cover": "media/biomaterials-guide/book-v1.png",
+   "cover": "media/biomaterials-guide/book-v2.png",
    "pdf": "../assets/docs/biomaterials-guide.pdf",
    "note": "Free PDF, 45 pages, 2.0 MB",
    "zip": "../assets/docs/biomaterials-programs.zip",
@@ -507,10 +507,10 @@
    ],
    [
     "p",
-    "Version 1, 27 December 2026."
+    "Version 2, 27 December 2026."
    ]
   ],
-  "gallery": "media/biomaterials-guide/page-1-v1.png media/biomaterials-guide/page-2-v1.png media/biomaterials-guide/page-3-v1.png media/biomaterials-guide/page-4-v1.png media/biomaterials-guide/page-5-v1.png media/biomaterials-guide/page-6-v1.png media/biomaterials-guide/page-7-v1.png"
+  "gallery": "media/biomaterials-guide/page-1-v2.png media/biomaterials-guide/page-2-v2.png media/biomaterials-guide/page-3-v2.png media/biomaterials-guide/page-4-v2.png media/biomaterials-guide/page-5-v2.png media/biomaterials-guide/page-6-v2.png media/biomaterials-guide/page-7-v2.png"
  },
  {
   "slug": "light",
@@ -519,9 +519,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 50 pages",
   "summary": "How to bend light, colour it, slow it down and leave it out. For artists, from a candle to a projector, with six imaginary works.",
-  "cover": "media/light/cover-v1.png",
+  "cover": "media/light/cover-v2.png",
   "book": {
-   "cover": "media/light/book-v1.png",
+   "cover": "media/light/book-v2.png",
    "pdf": "../assets/docs/light.pdf",
    "note": "Free PDF, 50 pages, 2.5 MB",
    "zip": "../assets/docs/light-programs.zip",
@@ -593,10 +593,10 @@
    ],
    [
     "p",
-    "Version 1, 27 December 2026."
+    "Version 2, 27 December 2026."
    ]
   ],
-  "gallery": "media/light/page-1-v1.png media/light/page-2-v1.png media/light/page-3-v1.png media/light/page-4-v1.png media/light/page-5-v1.png media/light/page-6-v1.png media/light/page-7-v1.png"
+  "gallery": "media/light/page-1-v2.png media/light/page-2-v2.png media/light/page-3-v2.png media/light/page-4-v2.png media/light/page-5-v2.png media/light/page-6-v2.png media/light/page-7-v2.png"
  },
  {
   "slug": "vibration",
@@ -605,9 +605,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 48 pages",
   "summary": "Sound and electromagnetic oscillation for artists: one idea that runs from a trembling table to the colour blue. With six imaginary works.",
-  "cover": "media/vibration/cover-v1.png",
+  "cover": "media/vibration/cover-v2.png",
   "book": {
-   "cover": "media/vibration/book-v1.png",
+   "cover": "media/vibration/book-v2.png",
    "pdf": "../assets/docs/vibration.pdf",
    "note": "Free PDF, 48 pages, 2.1 MB",
    "zip": "../assets/docs/vibration-programs.zip",
@@ -679,10 +679,10 @@
    ],
    [
     "p",
-    "Version 1, 27 December 2026."
+    "Version 2, 27 December 2026."
    ]
   ],
-  "gallery": "media/vibration/page-1-v1.png media/vibration/page-2-v1.png media/vibration/page-3-v1.png media/vibration/page-4-v1.png media/vibration/page-5-v1.png media/vibration/page-6-v1.png media/vibration/page-7-v1.png"
+  "gallery": "media/vibration/page-1-v2.png media/vibration/page-2-v2.png media/vibration/page-3-v2.png media/vibration/page-4-v2.png media/vibration/page-5-v2.png media/vibration/page-6-v2.png media/vibration/page-7-v2.png"
  },
  {
   "slug": "electronics-for-art",
@@ -691,9 +691,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 53 pages",
   "summary": "From one lamp and one battery to a work that runs for three months in a museum. With soldering and six imaginary works.",
-  "cover": "media/electronics-for-art/cover-v1.png",
+  "cover": "media/electronics-for-art/cover-v2.png",
   "book": {
-   "cover": "media/electronics-for-art/book-v1.png",
+   "cover": "media/electronics-for-art/book-v2.png",
    "pdf": "../assets/docs/electronics-for-art.pdf",
    "note": "Free PDF, 53 pages, 2.2 MB",
    "zip": "../assets/docs/electronics-programs.zip",
@@ -706,7 +706,7 @@
    ],
    [
     "Inside",
-    "27 chapters, 6 example works, 3 programs, tables, exercises with answers, 32 references"
+    "27 chapters, 6 example works, 3 programs, tables, exercises with answers, 33 references"
    ],
    [
     "Made with",
@@ -765,10 +765,10 @@
    ],
    [
     "p",
-    "Version 1, 27 December 2026."
+    "Version 2, 27 December 2026."
    ]
   ],
-  "gallery": "media/electronics-for-art/page-1-v1.png media/electronics-for-art/page-2-v1.png media/electronics-for-art/page-3-v1.png media/electronics-for-art/page-4-v1.png media/electronics-for-art/page-5-v1.png media/electronics-for-art/page-6-v1.png media/electronics-for-art/page-7-v1.png"
+  "gallery": "media/electronics-for-art/page-1-v2.png media/electronics-for-art/page-2-v2.png media/electronics-for-art/page-3-v2.png media/electronics-for-art/page-4-v2.png media/electronics-for-art/page-5-v2.png media/electronics-for-art/page-6-v2.png media/electronics-for-art/page-7-v2.png"
  },
  {
   "slug": "the-proposal",
@@ -777,9 +777,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 48 pages",
   "summary": "From an idea in your head to a page that a stranger believes: words, pictures, time and money. With six imaginary projects.",
-  "cover": "media/the-proposal/cover-v2.png",
+  "cover": "media/the-proposal/cover-v3.png",
   "book": {
-   "cover": "media/the-proposal/book-v2.png",
+   "cover": "media/the-proposal/book-v3.png",
    "pdf": "../assets/docs/the-proposal.pdf",
    "note": "Free PDF, 48 pages, 2.0 MB"
   },
@@ -841,10 +841,10 @@
    ],
    [
     "p",
-    "Version 2, 27 December 2026."
+    "Version 3, 27 December 2026."
    ]
   ],
-  "gallery": "media/the-proposal/page-1-v2.png media/the-proposal/page-2-v2.png media/the-proposal/page-3-v2.png media/the-proposal/page-4-v2.png media/the-proposal/page-5-v2.png media/the-proposal/page-6-v2.png media/the-proposal/page-7-v2.png"
+  "gallery": "media/the-proposal/page-1-v3.png media/the-proposal/page-2-v3.png media/the-proposal/page-3-v3.png media/the-proposal/page-4-v3.png media/the-proposal/page-5-v3.png media/the-proposal/page-6-v3.png media/the-proposal/page-7-v3.png"
  },
  {
   "slug": "money-for-artists",
@@ -853,9 +853,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 50 pages",
   "summary": "Bookkeeping, taxes, prices, funds and sponsors in the Netherlands, and what to do when the money is gone.",
-  "cover": "media/money-for-artists/cover-v2.png",
+  "cover": "media/money-for-artists/cover-v3.png",
   "book": {
-   "cover": "media/money-for-artists/book-v2.png",
+   "cover": "media/money-for-artists/book-v3.png",
    "pdf": "../assets/docs/money-for-artists.pdf",
    "note": "Free PDF, 50 pages, 2.2 MB",
    "zip": "../assets/docs/studio-books.xlsx",
@@ -923,10 +923,10 @@
    ],
    [
     "p",
-    "Version 2, 27 December 2026."
+    "Version 3, 27 December 2026."
    ]
   ],
-  "gallery": "media/money-for-artists/page-1-v2.png media/money-for-artists/page-2-v2.png media/money-for-artists/page-3-v2.png media/money-for-artists/page-4-v2.png media/money-for-artists/page-5-v2.png media/money-for-artists/page-6-v2.png media/money-for-artists/page-7-v2.png"
+  "gallery": "media/money-for-artists/page-1-v3.png media/money-for-artists/page-2-v3.png media/money-for-artists/page-3-v3.png media/money-for-artists/page-4-v3.png media/money-for-artists/page-5-v3.png media/money-for-artists/page-6-v3.png media/money-for-artists/page-7-v3.png"
  },
  {
   "slug": "artistic-research",
@@ -935,9 +935,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 55 pages",
   "summary": "From a fascination to a question, from sources to references, and from making to knowing. With ten imaginary projects.",
-  "cover": "media/artistic-research/cover-v2.png",
+  "cover": "media/artistic-research/cover-v3.png",
   "book": {
-   "cover": "media/artistic-research/book-v2.png",
+   "cover": "media/artistic-research/book-v3.png",
    "pdf": "../assets/docs/artistic-research.pdf",
    "note": "Free PDF, 55 pages, 2.2 MB"
   },
@@ -999,9 +999,9 @@
    ],
    [
     "p",
-    "Version 2, 27 December 2026."
+    "Version 3, 27 December 2026."
    ]
   ],
-  "gallery": "media/artistic-research/page-1-v2.png media/artistic-research/page-2-v2.png media/artistic-research/page-3-v2.png media/artistic-research/page-4-v2.png media/artistic-research/page-5-v2.png media/artistic-research/page-6-v2.png media/artistic-research/page-7-v2.png"
+  "gallery": "media/artistic-research/page-1-v3.png media/artistic-research/page-2-v3.png media/artistic-research/page-3-v3.png media/artistic-research/page-4-v3.png media/artistic-research/page-5-v3.png media/artistic-research/page-6-v3.png media/artistic-research/page-7-v3.png"
  }
 ]

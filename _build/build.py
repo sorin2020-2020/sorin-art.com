@@ -17,7 +17,7 @@ from PIL import Image, ImageOps
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(HERE)  # repository root = published site
 sys.path.insert(0, HERE)
-from content import ARTIST, GROUPS, GROUP_NOTES, PROJECTS, ABOUT  # noqa: E402
+from content import ARTIST, GROUPS, GROUP_NOTES, PROJECTS, ABOUT, GUIDE_SETS, GUIDE_LINES, GUIDE_START  # noqa: E402
 try:
     from content import JEWELLERY  # noqa: E402
 except ImportError:
@@ -96,6 +96,19 @@ ANT_LINK = """<div class="ant-track"><a class="ant" href="monitor.html" aria-lab
 <rect class="crumb" x="25" y="3" width="5" height="3" rx="1"/></g></svg></a></div>
 """
 
+
+# ---------------------------------------------------------------- the dancing plant (link to the board of the AI reviewers)
+PLANT_LINK = """<a class="plant" href="{r}board.html" aria-label="Review board: what fifty AI visitors think of the guides" title="what do the AI visitors say?">
+<svg viewBox="0 0 60 84" width="60" height="84" aria-hidden="true"><path d="M20 66 H40 L37 82 H23 Z" fill="currentColor"/>
+<g class="p1"><path d="M30 67 C28 60 28 56 30 50" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<path class="leaf" d="M29 58 C20 60 13 55 10 47 C20 46 27 50 29 58 Z" fill="currentColor"/>
+<g class="p2"><path d="M30 50 C32 44 32 40 30 34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<path class="leaf" d="M31 43 C40 45 47 40 50 32 C40 31 33 35 31 43 Z" fill="currentColor"/>
+<g class="p3"><path d="M30 34 C28 29 28 25 30 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<path class="leaf" d="M29 28 C22 29 16 25 14 18 C22 17 28 21 29 28 Z" fill="currentColor"/>
+<path d="M30 20 C24 14 25 7 30 2 C35 7 36 14 30 20 Z" fill="currentColor"/></g></g></g></svg></a>
+"""
+
 # ---------------------------------------------------------------- html helpers
 # ---------------------------------------------------------------- Google Analytics (GA4) tag, first thing in every <head>
 GA_ID = "G-TPZ19922R6"
@@ -115,7 +128,7 @@ GA_TAG = f"""<!-- Google tag (gtag.js), loaded only after cookie consent (see as
 </script>
 """
 
-def page(title, body, depth=0, desc=None, cls="", path="", image=None, extra_head="", ant=False):
+def page(title, body, depth=0, desc=None, cls="", path="", image=None, extra_head="", ant=False, plant=False):
     r = "../" * depth
     desc = desc or f"{ARTIST['name']}, {ARTIST['tagline'][0].lower()}{ARTIST['tagline'][1:]}"
     full = title if title == ARTIST["name"] else f"{title} | {ARTIST['name']}"
@@ -160,7 +173,7 @@ def page(title, body, depth=0, desc=None, cls="", path="", image=None, extra_hea
     <li>&copy; <span data-year>2026</span> {e(ARTIST['name'])}</li>
     <li><button type="button" data-consent-open>Cookie settings</button></li>
   </ul>
-{ANT_LINK if ant else ''}</footer>
+{PLANT_LINK.replace('{r}', r) if plant else ''}{ANT_LINK if ant else ''}</footer>
 <script src="{r}assets/js/main.js?v={ASSET_V}" defer></script>
 <script src="{r}assets/js/consent.js?v={ASSET_V}" defer></script>
 </body>
@@ -205,7 +218,7 @@ def card(p, depth=0):
   <a href="{r}work/{p['slug']}.html">
     <span class="card-media">{cover_html(p, depth)}</span>
     <span class="card-title">{e(p['title'])}</span>
-    <span class="card-meta">{e(meta_line(p))}</span>
+    {f'<span class="card-line">{e(GUIDE_LINES[p["slug"]])}</span>' if p["slug"] in GUIDE_LINES else ''}<span class="card-meta">{e(meta_line(p))}</span>
   </a>
 </li>"""
 
@@ -339,7 +352,7 @@ feat = PROJECTS[0]
 OG_DEFAULT = img_meta[feat["lead"]]["l"]
 
 # ---------------------------------------------------------------- clean generated files
-for f in ("index.html", "about.html", "404.html", "jewellery.html", "monitor.html"):
+for f in ("index.html", "about.html", "404.html", "jewellery.html", "monitor.html", "board.html"):
     if os.path.exists(os.path.join(OUT, f)):
         os.remove(os.path.join(OUT, f))
 shutil.rmtree(os.path.join(OUT, "work"), ignore_errors=True)
@@ -465,7 +478,7 @@ for i, p in enumerate(order):
     with open(os.path.join(OUT, "work", p["slug"] + ".html"), "w") as f:
         f.write(page(p["title"], html_out, depth=1, desc=f"{p['title']}: {p['summary']}",
                      cls="is-project" + (" is-thesis" if p.get("template") == "thesis" else ""),
-                     path=f"work/{p['slug']}.html", image=ogimg))
+                     path=f"work/{p['slug']}.html", image=ogimg, plant=bool(p.get("book"))))
 
 # ---------------------------------------------------------------- index
 fm = img_meta[feat["lead"]]
@@ -476,6 +489,19 @@ for g, label in GROUPS:
     if g == "in-progress":
         items.sort(key=lambda p: last_update(p) or "", reverse=True)
     if not items:
+        continue
+    if g == "guides":
+        by = {p["slug"]: p for p in items}
+        start = " ".join(f'<span>{e(q)} <a href="work/{s}.html">{e(n)}</a></span>' for q, s, n in GUIDE_START)
+        sets = "".join(f"""<h3 class="guide-set">{e(n)}</h3>
+  <ul class="cards">
+{chr(10).join(card(by[s]) for s in l if s in by)}
+  </ul>
+""" for n, l in GUIDE_SETS)
+        groups_html.append(f"""<section class="group" id="guides" aria-labelledby="h-guides">
+  <h2 id="h-guides">{e(label)} <span class="count">{len(items)}</span></h2><p class="group-note">{e(GROUP_NOTES[g])}</p>
+  <p class="guide-start"><strong>Where to begin?</strong> {start}</p>
+  {sets}</section>""")
         continue
     groups_html.append(f"""<section class="group" id="{g}" aria-labelledby="h-{g}">
   <h2 id="h-{g}">{e(label)} <span class="count">{len(items)}</span></h2>{f'<p class="group-note">{e(GROUP_NOTES[g])}</p>' if g in GROUP_NOTES else ''}
@@ -532,7 +558,7 @@ index_body = f"""<section class="hero">
 {chr(10).join(groups_html)}
 </div>"""
 with open(os.path.join(OUT, "index.html"), "w") as f:
-    f.write(page(ARTIST["name"], index_body, cls="is-home", path="", ant=True))
+    f.write(page(ARTIST["name"], index_body, cls="is-home", path="", ant=True, plant=True))
 
 # ---------------------------------------------------------------- jewellery
 if JEWELLERY:
@@ -597,6 +623,48 @@ with open(os.path.join(OUT, "about.html"), "w") as f:
     f.write(page("About", about_body, desc=f"About {ARTIST['name']}, interactive media artist based in {ARTIST['location']}.",
                  cls="is-about", path="about.html", image=portrait["l"]))
 
+
+# ---------------------------------------------------------------- review board (reached only through the dancing plant)
+REV = json.load(open(os.path.join(HERE, "reviews.json")))
+rev_titles = {p["slug"]: p["title"] for p in PROJECTS if p.get("book")}
+rev_leaf = '<svg viewBox="0 0 12 12" width="13" height="13"><path d="M1 11 C0 4 5 1 11 1 C11 7 8 12 1 11 Z"/></svg>'
+def rev_card(v):
+    leaves = "".join(f'<span class="{"on" if i < v["stars"] else "off"}">{rev_leaf}</span>' for i in range(5))
+    links = ", ".join(f'<a href="work/{g}.html">{e(rev_titles[g])}</a>' for g in v["guides"])
+    return f"""<li class="note" data-guides="{' '.join(v['guides'])}">
+  <h3>{e(v['who'])}</h3>
+  <p class="note-leaves" role="img" aria-label="{v['stars']} of 5 leaves">{leaves}</p>
+  <p class="note-text">{e(v['opinion'])}</p>
+  <p class="note-wish"><span>Wish</span> {e(v['wish'])}</p>
+  {f'<p class="note-done"><span>Repaired</span> {e(v["done"])}</p>' if v.get("done") else ''}<p class="note-guides">{links}</p>
+</li>"""
+rev_opts = "".join(f'<option value="{s}">{e(n)}</option>' for s, n in rev_titles.items())
+board_body = f"""<section class="board">
+  <h1>The review board</h1>
+  <p class="board-warn"><strong>These visitors do not exist.</strong> {e(REV['warning'])}</p>
+  <div class="prose">{''.join(f'<p>{e(t)}</p>' for t in REV['intro'])}</div>
+  <h2 class="gallery-title">What they changed</h2>
+  <ul class="board-fixes">{''.join(f'<li>{e(t)}</li>' for t in REV['changed'])}</ul>
+  <div class="board-bar"><h2 class="gallery-title">Fifty opinions <span id="b-count">{len(REV['notes'])}</span></h2>
+  <label>About <select id="b-pick"><option value="">all guides</option>{rev_opts}</select></label></div>
+  <ul class="notes" id="b-notes">
+{chr(10).join(rev_card(v) for v in REV['notes'])}
+  </ul>
+  <p class="board-back"><a href="index.html#guides">Back to the guides</a></p>
+</section>
+<script>
+(function () {{
+  var s = document.getElementById('b-pick'), c = document.getElementById('b-count'), n = document.querySelectorAll('#b-notes .note');
+  s.addEventListener('change', function () {{
+    var k = 0;
+    n.forEach(function (x) {{ var ok = !s.value || x.dataset.guides.split(' ').indexOf(s.value) > -1; x.hidden = !ok; if (ok) k++; }});
+    c.textContent = k;
+  }});
+}})();
+</script>"""
+with open(os.path.join(OUT, "board.html"), "w") as f:
+    f.write(page("Review board", board_body, desc="Fifty opinions about the guides, written by AI agents.", cls="is-board",
+                 path="board.html", extra_head="<meta name=\"robots\" content=\"noindex\">\n"))
 
 # ---------------------------------------------------------------- studio machine monitor (reached only through the ant in the home footer)
 GIST_ID = "2c0137b06cd1d59b5ce603fed916861e"   # set after the PC monitor has made its gist (Documents\\TremorGlove_Project\\cnc_monitor\\gist_id.txt)
