@@ -1,5 +1,81 @@
 [
  {
+  "slug": "the-proposal",
+  "group": "guides",
+  "title": "The Proposal",
+  "year": "2026",
+  "medium": "Free guide, PDF, 48 pages",
+  "summary": "From an idea in your head to a page that a stranger believes: words, pictures, time and money. With six imaginary projects.",
+  "cover": "media/the-proposal/cover-v1.png",
+  "book": {
+   "cover": "media/the-proposal/book-v1.png",
+   "pdf": "../assets/docs/the-proposal.pdf",
+   "note": "Free PDF, 48 pages, 2.0 MB"
+  },
+  "meta": [
+   [
+    "For",
+    "Artists, makers and students who apply for grants, open calls and residencies"
+   ],
+   [
+    "Inside",
+    "26 chapters, 6 complete examples, a one-page template, exercises with answers, 23 references"
+   ],
+   [
+    "Made with",
+    "Researched and written by Claude, an AI by Anthropic, for this studio"
+   ]
+  ],
+  "links": [
+   [
+    "Open the guide (PDF, 2.0 MB)",
+    "../assets/docs/the-proposal.pdf"
+   ],
+   [
+    "All guides",
+    "../index.html#guides"
+   ]
+  ],
+  "body": [
+   [
+    "p",
+    "How do you describe something that does not exist yet, so that a stranger can see it? This guide goes through a project proposal part by part: the summary, the reasons, the audience, partners, time, money, risks and pictures."
+   ],
+   [
+    "p",
+    "The word \"I\" inside the guide is the AI, not me."
+   ],
+   [
+    "h",
+    "What is inside"
+   ],
+   [
+    "ul",
+    [
+     "Before you write: what a jury does, and whether the idea is ready",
+     "The parts: one short chapter for each, with weak and better sentences",
+     "The words: how to take the fog out of a text, and how to rewrite in five rounds",
+     "Six imaginary projects with summary, budget and what the jury said; one of them is refused and written again",
+     "Send it: the last days, yes, no, and the arithmetic of patience",
+     "A plan of ten days, a template on one page, books and films"
+    ]
+   ],
+   [
+    "h",
+    "Good to know"
+   ],
+   [
+    "p",
+    "The six projects, their people, amounts and juries are invented, and the guide says so. No human expert has checked it yet. Rules of funds change with every round: read the page of the fund first."
+   ],
+   [
+    "p",
+    "Version 1, 27 December 2026."
+   ]
+  ],
+  "gallery": "media/the-proposal/page-1-v1.png media/the-proposal/page-2-v1.png media/the-proposal/page-3-v1.png media/the-proposal/page-4-v1.png media/the-proposal/page-5-v1.png media/the-proposal/page-6-v1.png media/the-proposal/page-7-v1.png"
+ },
+ {
   "slug": "money-for-artists",
   "group": "guides",
   "title": "Money for Artists",

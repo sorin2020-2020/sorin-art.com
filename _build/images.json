@@ -1886,5 +1886,77 @@
   "m": "assets/img/swirl-orbits-02-m.jpg",
   "mh": 900,
   "mw": 900
+ },
+ "media/the-proposal/book-v1.png": {
+  "l": "assets/img/the-proposal-09-l.jpg",
+  "lh": 1521,
+  "lw": 1075,
+  "m": "assets/img/the-proposal-09-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/the-proposal/cover-v1.png": {
+  "l": "assets/img/the-proposal-08-l.jpg",
+  "lh": 1200,
+  "lw": 1800,
+  "m": "assets/img/the-proposal-08-m.jpg",
+  "mh": 600,
+  "mw": 900
+ },
+ "media/the-proposal/page-1-v1.png": {
+  "l": "assets/img/the-proposal-01-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/the-proposal-01-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/the-proposal/page-2-v1.png": {
+  "l": "assets/img/the-proposal-02-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/the-proposal-02-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/the-proposal/page-3-v1.png": {
+  "l": "assets/img/the-proposal-03-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/the-proposal-03-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/the-proposal/page-4-v1.png": {
+  "l": "assets/img/the-proposal-04-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/the-proposal-04-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/the-proposal/page-5-v1.png": {
+  "l": "assets/img/the-proposal-05-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/the-proposal-05-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/the-proposal/page-6-v1.png": {
+  "l": "assets/img/the-proposal-06-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/the-proposal-06-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/the-proposal/page-7-v1.png": {
+  "l": "assets/img/the-proposal-07-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/the-proposal-07-m.jpg",
+  "mh": 900,
+  "mw": 636
  }
 }
