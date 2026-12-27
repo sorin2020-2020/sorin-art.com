@@ -6,9 +6,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 48 pages",
   "summary": "From an idea in your head to a page that a stranger believes: words, pictures, time and money. With six imaginary projects.",
-  "cover": "media/the-proposal/cover-v1.png",
+  "cover": "media/the-proposal/cover-v2.png",
   "book": {
-   "cover": "media/the-proposal/book-v1.png",
+   "cover": "media/the-proposal/book-v2.png",
    "pdf": "../assets/docs/the-proposal.pdf",
    "note": "Free PDF, 48 pages, 2.0 MB"
   },
@@ -70,10 +70,10 @@
    ],
    [
     "p",
-    "Version 1, 27 December 2026."
+    "Version 2, 27 December 2026."
    ]
   ],
-  "gallery": "media/the-proposal/page-1-v1.png media/the-proposal/page-2-v1.png media/the-proposal/page-3-v1.png media/the-proposal/page-4-v1.png media/the-proposal/page-5-v1.png media/the-proposal/page-6-v1.png media/the-proposal/page-7-v1.png"
+  "gallery": "media/the-proposal/page-1-v2.png media/the-proposal/page-2-v2.png media/the-proposal/page-3-v2.png media/the-proposal/page-4-v2.png media/the-proposal/page-5-v2.png media/the-proposal/page-6-v2.png media/the-proposal/page-7-v2.png"
  },
  {
   "slug": "money-for-artists",
@@ -82,9 +82,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 50 pages",
   "summary": "Bookkeeping, taxes, prices, funds and sponsors in the Netherlands, and what to do when the money is gone.",
-  "cover": "media/money-for-artists/cover-v1.png",
+  "cover": "media/money-for-artists/cover-v2.png",
   "book": {
-   "cover": "media/money-for-artists/book-v1.png",
+   "cover": "media/money-for-artists/book-v2.png",
    "pdf": "../assets/docs/money-for-artists.pdf",
    "note": "Free PDF, 50 pages, 2.2 MB",
    "zip": "../assets/docs/studio-books.xlsx",
@@ -152,10 +152,10 @@
    ],
    [
     "p",
-    "Version 1, 27 December 2026."
+    "Version 2, 27 December 2026."
    ]
   ],
-  "gallery": "media/money-for-artists/page-1-v1.png media/money-for-artists/page-2-v1.png media/money-for-artists/page-3-v1.png media/money-for-artists/page-4-v1.png media/money-for-artists/page-5-v1.png media/money-for-artists/page-6-v1.png media/money-for-artists/page-7-v1.png"
+  "gallery": "media/money-for-artists/page-1-v2.png media/money-for-artists/page-2-v2.png media/money-for-artists/page-3-v2.png media/money-for-artists/page-4-v2.png media/money-for-artists/page-5-v2.png media/money-for-artists/page-6-v2.png media/money-for-artists/page-7-v2.png"
  },
  {
   "slug": "artistic-research",
@@ -164,9 +164,9 @@
   "year": "2026",
   "medium": "Free guide, PDF, 55 pages",
   "summary": "From a fascination to a question, from sources to references, and from making to knowing. With ten imaginary projects.",
-  "cover": "media/artistic-research/cover-v1.png",
+  "cover": "media/artistic-research/cover-v2.png",
   "book": {
-   "cover": "media/artistic-research/book-v1.png",
+   "cover": "media/artistic-research/book-v2.png",
    "pdf": "../assets/docs/artistic-research.pdf",
    "note": "Free PDF, 55 pages, 2.2 MB"
   },
@@ -228,9 +228,9 @@
    ],
    [
     "p",
-    "Version 1, 27 December 2026."
+    "Version 2, 27 December 2026."
    ]
   ],
-  "gallery": "media/artistic-research/page-1-v1.png media/artistic-research/page-2-v1.png media/artistic-research/page-3-v1.png media/artistic-research/page-4-v1.png media/artistic-research/page-5-v1.png media/artistic-research/page-6-v1.png media/artistic-research/page-7-v1.png"
+  "gallery": "media/artistic-research/page-1-v2.png media/artistic-research/page-2-v2.png media/artistic-research/page-3-v2.png media/artistic-research/page-4-v2.png media/artistic-research/page-5-v2.png media/artistic-research/page-6-v2.png media/artistic-research/page-7-v2.png"
  }
 ]
