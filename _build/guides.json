@@ -1,5 +1,91 @@
 [
  {
+  "slug": "carpentry",
+  "group": "guides",
+  "title": "Carpentry",
+  "year": "2026",
+  "medium": "Free guide, PDF, 45 pages",
+  "summary": "Working with wood, for artists: from the first straight cut to plinths, crates, joints and bent ribs. With six imaginary works.",
+  "cover": "media/carpentry/cover-v1.png",
+  "book": {
+   "cover": "media/carpentry/book-v1.png",
+   "pdf": "../assets/docs/carpentry.pdf",
+   "note": "Free PDF, 45 pages, 2.0 MB",
+   "zip": "../assets/docs/carpentry-programs.zip",
+   "zip_text": "Download the programs (ZIP)"
+  },
+  "meta": [
+   [
+    "For",
+    "Artists, students, exhibition makers, and everybody who has once put a plinth together with too many screws"
+   ],
+   [
+    "Inside",
+    "27 chapters, 6 example works, 2 programs, tables, exercises with answers, 35 references"
+   ],
+   [
+    "Made with",
+    "Researched and written by Claude, an AI by Anthropic, for this studio"
+   ]
+  ],
+  "links": [
+   [
+    "Open the guide (PDF, 2.0 MB)",
+    "../assets/docs/carpentry.pdf"
+   ],
+   [
+    "Download the programs (ZIP)",
+    "../assets/docs/carpentry-programs.zip"
+   ],
+   [
+    "All guides",
+    "../index.html#guides"
+   ]
+  ],
+  "body": [
+   [
+    "p",
+    "Wood was alive, and it has not quite stopped. It drinks when the air is damp and shrinks when you light the stove. This guide shows how to read a board, choose it, cut it, join it and let it move. Not for houses or perfect kitchens, but for plinths, frames, crates, furniture that means something, and objects that did not exist before."
+   ],
+   [
+    "p",
+    "The word \"I\" inside the guide is the AI, not me."
+   ],
+   [
+    "h",
+    "What is inside"
+   ],
+   [
+    "ul",
+    [
+     "Wood: the tree in the board, how much it moves, where to buy it, when a shelf sags",
+     "The workshop: fingers, dust and ears first, then twelve tools, a sharp edge, a straight cut, a flat surface",
+     "Joining: glue, screws, six joints, frames and panels, bending with steam, finishes",
+     "Six imaginary works, from a table that shows the month to a boat in a stairwell",
+     "Plinths, walls and crates that come back",
+     "People to look up, a plan for twelve weeks, books and films"
+    ]
+   ],
+   [
+    "h",
+    "Good to know"
+   ],
+   [
+    "p",
+    "The programs were run and the numbers calculated, but the works were not built. No human expert has checked the guide yet."
+   ],
+   [
+    "p",
+    "A book cannot teach you a machine. Learn saws, planers and routers from a person who stands next to you. Rags with linseed oil can set themselves on fire: read chapter 16."
+   ],
+   [
+    "p",
+    "Version 1, 27 December 2026."
+   ]
+  ],
+  "gallery": "media/carpentry/page-1-v1.png media/carpentry/page-2-v1.png media/carpentry/page-3-v1.png media/carpentry/page-4-v1.png media/carpentry/page-5-v1.png media/carpentry/page-6-v1.png media/carpentry/page-7-v1.png"
+ },
+ {
   "slug": "biomaterials-guide",
   "group": "guides",
   "title": "Biomaterials",

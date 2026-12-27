@@ -1471,6 +1471,78 @@
   "mh": 506,
   "mw": 900
  },
+ "media/carpentry/book-v1.png": {
+  "l": "assets/img/carpentry-09-l.jpg",
+  "lh": 1521,
+  "lw": 1075,
+  "m": "assets/img/carpentry-09-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/carpentry/cover-v1.png": {
+  "l": "assets/img/carpentry-08-l.jpg",
+  "lh": 1200,
+  "lw": 1800,
+  "m": "assets/img/carpentry-08-m.jpg",
+  "mh": 600,
+  "mw": 900
+ },
+ "media/carpentry/page-1-v1.png": {
+  "l": "assets/img/carpentry-01-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/carpentry-01-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/carpentry/page-2-v1.png": {
+  "l": "assets/img/carpentry-02-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/carpentry-02-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/carpentry/page-3-v1.png": {
+  "l": "assets/img/carpentry-03-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/carpentry-03-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/carpentry/page-4-v1.png": {
+  "l": "assets/img/carpentry-04-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/carpentry-04-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/carpentry/page-5-v1.png": {
+  "l": "assets/img/carpentry-05-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/carpentry-05-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/carpentry/page-6-v1.png": {
+  "l": "assets/img/carpentry-06-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/carpentry-06-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/carpentry/page-7-v1.png": {
+  "l": "assets/img/carpentry-07-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/carpentry-07-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
  "media/cnc-touch/cover_gear.jpg": {
   "l": "assets/img/teaching-a-cnc-to-touch-13-l.jpg",
   "lh": 720,
