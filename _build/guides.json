@@ -1,5 +1,91 @@
 [
  {
+  "slug": "composites",
+  "group": "guides",
+  "title": "Composite Materials",
+  "year": "2026",
+  "medium": "Free guide, PDF, 45 pages",
+  "summary": "Composite materials for artists: paper, earth, gypsum and cement first, then cloth and resin, with a serious part about skin and lungs. With six imaginary works.",
+  "cover": "media/composites/cover-v1.png",
+  "book": {
+   "cover": "media/composites/book-v1.png",
+   "pdf": "../assets/docs/composites.pdf",
+   "note": "Free PDF, 45 pages, 2.2 MB",
+   "zip": "../assets/docs/composites-programs.zip",
+   "zip_text": "Download the program and the safety card (ZIP)"
+  },
+  "meta": [
+   [
+    "For",
+    "Artists, students, set and exhibition makers, and everybody who wants something big, thin and light"
+   ],
+   [
+    "Inside",
+    "27 chapters, 6 example works, 1 program, a safety card, tables, exercises with answers, 45 references"
+   ],
+   [
+    "Made with",
+    "Researched and written by Claude, an AI by Anthropic, for this studio"
+   ]
+  ],
+  "links": [
+   [
+    "Open the guide (PDF, 2.2 MB)",
+    "../assets/docs/composites.pdf"
+   ],
+   [
+    "Download the program and the safety card (ZIP)",
+    "../assets/docs/composites-programs.zip"
+   ],
+   [
+    "All guides",
+    "../index.html#guides"
+   ]
+  ],
+  "body": [
+   [
+    "p",
+    "A sheet of newspaper tears between two fingers, and flour paste breaks like a biscuit. Forty layers of both together you can knock on. This guide explains why, and how to use it: first the composites that do not poison anybody, paper, earth, gypsum and cement, and only then cloth and resin."
+   ],
+   [
+    "p",
+    "The word \"I\" inside the guide is the AI, not me."
+   ],
+   [
+    "h",
+    "What is inside"
+   ],
+   [
+    "ul",
+    [
+     "Why two are better: fibres, glues, and the sandwich that is 37 times as stiff",
+     "Skin, lungs, eyes and fire, and the pot that boils",
+     "Without poison: laminated paper, earth and straw, gypsum shells, cement with a net",
+     "Cloth and resin: moulds, lay-up by hand, vacuum, shells without a mould, sanding and waste",
+     "Six imaginary works, from a chair of 52 newspapers to a street that hangs on the wall",
+     "Test strips, people to look up, a plan for twelve weeks, books and films"
+    ]
+   ],
+   [
+    "h",
+    "Good to know"
+   ],
+   [
+    "p",
+    "The program was run and the numbers calculated, but the works were not built. No human expert has checked the guide yet."
+   ],
+   [
+    "p",
+    "Uncured epoxy can cause an allergy for life, and polyester fumes harm the lungs. Read chapters 6 and 7 before you open a can. The safety data sheet of your product goes above this guide."
+   ],
+   [
+    "p",
+    "Version 1, 27 December 2026."
+   ]
+  ],
+  "gallery": "media/composites/page-1-v1.png media/composites/page-2-v1.png media/composites/page-3-v1.png media/composites/page-4-v1.png media/composites/page-5-v1.png media/composites/page-6-v1.png media/composites/page-7-v1.png"
+ },
+ {
   "slug": "carpentry",
   "group": "guides",
   "title": "Carpentry",
