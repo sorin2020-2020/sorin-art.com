@@ -1527,6 +1527,78 @@
   "mh": 900,
   "mw": 867
  },
+ "media/electronics-for-art/book-v1.png": {
+  "l": "assets/img/electronics-for-art-09-l.jpg",
+  "lh": 1521,
+  "lw": 1075,
+  "m": "assets/img/electronics-for-art-09-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/electronics-for-art/cover-v1.png": {
+  "l": "assets/img/electronics-for-art-08-l.jpg",
+  "lh": 1200,
+  "lw": 1800,
+  "m": "assets/img/electronics-for-art-08-m.jpg",
+  "mh": 600,
+  "mw": 900
+ },
+ "media/electronics-for-art/page-1-v1.png": {
+  "l": "assets/img/electronics-for-art-01-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/electronics-for-art-01-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/electronics-for-art/page-2-v1.png": {
+  "l": "assets/img/electronics-for-art-02-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/electronics-for-art-02-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/electronics-for-art/page-3-v1.png": {
+  "l": "assets/img/electronics-for-art-03-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/electronics-for-art-03-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/electronics-for-art/page-4-v1.png": {
+  "l": "assets/img/electronics-for-art-04-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/electronics-for-art-04-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/electronics-for-art/page-5-v1.png": {
+  "l": "assets/img/electronics-for-art-05-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/electronics-for-art-05-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/electronics-for-art/page-6-v1.png": {
+  "l": "assets/img/electronics-for-art-06-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/electronics-for-art-06-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/electronics-for-art/page-7-v1.png": {
+  "l": "assets/img/electronics-for-art-07-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/electronics-for-art-07-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
  "media/jewellery/2026-10-27-01.jpg": {
   "l": "assets/img/jewellery-2026-10-27-01-l.jpg",
   "lh": 1800,

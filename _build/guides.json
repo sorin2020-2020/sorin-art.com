@@ -1,5 +1,91 @@
 [
  {
+  "slug": "electronics-for-art",
+  "group": "guides",
+  "title": "Electronics for Interactive Art",
+  "year": "2026",
+  "medium": "Free guide, PDF, 53 pages",
+  "summary": "From one lamp and one battery to a work that runs for three months in a museum. With soldering and six imaginary works.",
+  "cover": "media/electronics-for-art/cover-v1.png",
+  "book": {
+   "cover": "media/electronics-for-art/book-v1.png",
+   "pdf": "../assets/docs/electronics-for-art.pdf",
+   "note": "Free PDF, 53 pages, 2.2 MB",
+   "zip": "../assets/docs/electronics-programs.zip",
+   "zip_text": "Download the programs (ZIP)"
+  },
+  "meta": [
+   [
+    "For",
+    "Artists, makers and students who want to build things that react. No knowledge needed to begin"
+   ],
+   [
+    "Inside",
+    "27 chapters, 6 example works, 3 programs, tables, exercises with answers, 32 references"
+   ],
+   [
+    "Made with",
+    "Researched and written by Claude, an AI by Anthropic, for this studio"
+   ]
+  ],
+  "links": [
+   [
+    "Open the guide (PDF, 2.2 MB)",
+    "../assets/docs/electronics-for-art.pdf"
+   ],
+   [
+    "Download the programs (ZIP)",
+    "../assets/docs/electronics-programs.zip"
+   ],
+   [
+    "All guides",
+    "../index.html#guides"
+   ]
+  ],
+  "body": [
+   [
+    "p",
+    "An interactive work has a sense, a brain and a muscle. Between them runs electricity, and most of the trouble. This guide teaches the electronics that you really need for such works, and stays at 24 volts or lower."
+   ],
+   [
+    "p",
+    "The word \"I\" inside the guide is the AI, not me."
+   ],
+   [
+    "h",
+    "What is inside"
+   ],
+   [
+    "ul",
+    [
+     "The basics: what can hurt, voltage, current, resistance, the meter, reading a diagram",
+     "The parts: LEDs, capacitors, diodes, transistors, sensors, strips, boards and power supplies",
+     "Soldering: the smoke, the tools, the joint, wires and plugs, from breadboard to board",
+     "Six imaginary works: a jar that glows in the dark, a patient lamp, a humming bowl, umbrellas of light, a long wall, letterboxes that sleep",
+     "The real world: finding mistakes, surviving an exhibition",
+     "A plan for twelve weeks, a first shopping list, books and channels"
+    ]
+   ],
+   [
+    "h",
+    "Good to know"
+   ],
+   [
+    "p",
+    "The circuits were calculated and the logic of two programs was tested in a simulation, but nothing was built with real parts. No human expert has checked the guide yet. Build each circuit on a breadboard first, and measure."
+   ],
+   [
+    "p",
+    "Do not open anything that is connected to the wall socket. For mains voltage, ask a qualified electrician."
+   ],
+   [
+    "p",
+    "Version 1, 27 December 2026."
+   ]
+  ],
+  "gallery": "media/electronics-for-art/page-1-v1.png media/electronics-for-art/page-2-v1.png media/electronics-for-art/page-3-v1.png media/electronics-for-art/page-4-v1.png media/electronics-for-art/page-5-v1.png media/electronics-for-art/page-6-v1.png media/electronics-for-art/page-7-v1.png"
+ },
+ {
   "slug": "the-proposal",
   "group": "guides",
   "title": "The Proposal",
