@@ -1367,6 +1367,78 @@
   "mh": 900,
   "mw": 636
  },
+ "media/biomaterials-guide/book-v1.png": {
+  "l": "assets/img/biomaterials-guide-09-l.jpg",
+  "lh": 1521,
+  "lw": 1075,
+  "m": "assets/img/biomaterials-guide-09-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/biomaterials-guide/cover-v1.png": {
+  "l": "assets/img/biomaterials-guide-08-l.jpg",
+  "lh": 1200,
+  "lw": 1800,
+  "m": "assets/img/biomaterials-guide-08-m.jpg",
+  "mh": 600,
+  "mw": 900
+ },
+ "media/biomaterials-guide/page-1-v1.png": {
+  "l": "assets/img/biomaterials-guide-01-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/biomaterials-guide-01-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/biomaterials-guide/page-2-v1.png": {
+  "l": "assets/img/biomaterials-guide-02-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/biomaterials-guide-02-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/biomaterials-guide/page-3-v1.png": {
+  "l": "assets/img/biomaterials-guide-03-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/biomaterials-guide-03-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/biomaterials-guide/page-4-v1.png": {
+  "l": "assets/img/biomaterials-guide-04-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/biomaterials-guide-04-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/biomaterials-guide/page-5-v1.png": {
+  "l": "assets/img/biomaterials-guide-05-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/biomaterials-guide-05-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/biomaterials-guide/page-6-v1.png": {
+  "l": "assets/img/biomaterials-guide-06-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/biomaterials-guide-06-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/biomaterials-guide/page-7-v1.png": {
+  "l": "assets/img/biomaterials-guide-07-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/biomaterials-guide-07-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
  "media/black-holes/concept-image.png": {
   "l": "assets/img/merging-black-holes-01-l.jpg",
   "lh": 736,
