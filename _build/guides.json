@@ -1,5 +1,91 @@
 [
  {
+  "slug": "light",
+  "group": "guides",
+  "title": "Light",
+  "year": "2026",
+  "medium": "Free guide, PDF, 50 pages",
+  "summary": "How to bend light, colour it, slow it down and leave it out. For artists, from a candle to a projector, with six imaginary works.",
+  "cover": "media/light/cover-v1.png",
+  "book": {
+   "cover": "media/light/book-v1.png",
+   "pdf": "../assets/docs/light.pdf",
+   "note": "Free PDF, 50 pages, 2.5 MB",
+   "zip": "../assets/docs/light-programs.zip",
+   "zip_text": "Download the programs (ZIP)"
+  },
+  "meta": [
+   [
+    "For",
+    "Artists, makers, students, and everybody who lights an exhibition"
+   ],
+   [
+    "Inside",
+    "27 chapters, 6 example works, 3 programs, formulas and tables, exercises with answers, 48 references"
+   ],
+   [
+    "Made with",
+    "Researched and written by Claude, an AI by Anthropic, for this studio"
+   ]
+  ],
+  "links": [
+   [
+    "Open the guide (PDF, 2.5 MB)",
+    "../assets/docs/light.pdf"
+   ],
+   [
+    "Download the programs (ZIP)",
+    "../assets/docs/light-programs.zip"
+   ],
+   [
+    "All guides",
+    "../index.html#guides"
+   ]
+  ],
+  "body": [
+   [
+    "p",
+    "You never see light travel. You see what it hits. This guide is about shadow, mirrors, glass, pinholes, polarised light, cyanotype, LEDs and projection, and about darkness, which is the most important material of all."
+   ],
+   [
+    "p",
+    "The word \"I\" inside the guide is the AI, not me."
+   ],
+   [
+    "h",
+    "What is inside"
+   ],
+   [
+    "ul",
+    [
+     "What light does: four habits, lumen and lux, colour, and an eye that never tells the whole truth",
+     "Safety first: lasers, sun, ultraviolet, flicker, fire",
+     "Lamps and LEDs: how much electricity, how to fade evenly, how to hide the dots",
+     "Bending light: shadow, the ghost of 1862, caustics, a room as a camera, colours from sticky tape, blue prints, projection, haze",
+     "Six imaginary works, from a launderette that sees the street to a river on a ceiling",
+     "Lighting other people's work without destroying it, artists, a plan for twelve weeks, books and films"
+    ]
+   ],
+   [
+    "h",
+    "Good to know"
+   ],
+   [
+    "p",
+    "The programs were run and the numbers calculated, but the works were not built. No human expert has checked the guide yet."
+   ],
+   [
+    "p",
+    "Lasers, the sun and ultraviolet can damage eyes for ever. The guide gives rules and their sources: check the newest ones before you show a work to the public."
+   ],
+   [
+    "p",
+    "Version 1, 27 December 2026."
+   ]
+  ],
+  "gallery": "media/light/page-1-v1.png media/light/page-2-v1.png media/light/page-3-v1.png media/light/page-4-v1.png media/light/page-5-v1.png media/light/page-6-v1.png media/light/page-7-v1.png"
+ },
+ {
   "slug": "vibration",
   "group": "guides",
   "title": "Vibration",
