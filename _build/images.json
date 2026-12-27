@@ -1719,6 +1719,78 @@
   "mh": 900,
   "mw": 405
  },
+ "media/money-for-artists/book-v1.png": {
+  "l": "assets/img/money-for-artists-09-l.jpg",
+  "lh": 1521,
+  "lw": 1075,
+  "m": "assets/img/money-for-artists-09-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/money-for-artists/cover-v1.png": {
+  "l": "assets/img/money-for-artists-08-l.jpg",
+  "lh": 1200,
+  "lw": 1800,
+  "m": "assets/img/money-for-artists-08-m.jpg",
+  "mh": 600,
+  "mw": 900
+ },
+ "media/money-for-artists/page-1-v1.png": {
+  "l": "assets/img/money-for-artists-01-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/money-for-artists-01-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/money-for-artists/page-2-v1.png": {
+  "l": "assets/img/money-for-artists-02-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/money-for-artists-02-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/money-for-artists/page-3-v1.png": {
+  "l": "assets/img/money-for-artists-03-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/money-for-artists-03-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/money-for-artists/page-4-v1.png": {
+  "l": "assets/img/money-for-artists-04-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/money-for-artists-04-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/money-for-artists/page-5-v1.png": {
+  "l": "assets/img/money-for-artists-05-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/money-for-artists-05-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/money-for-artists/page-6-v1.png": {
+  "l": "assets/img/money-for-artists-06-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/money-for-artists-06-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/money-for-artists/page-7-v1.png": {
+  "l": "assets/img/money-for-artists-07-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/money-for-artists-07-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
  "media/not-alone/v2-poster.jpg": {
   "l": "assets/img/not-alone-37-l.jpg",
   "lh": 720,

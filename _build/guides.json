@@ -1,5 +1,87 @@
 [
  {
+  "slug": "money-for-artists",
+  "group": "guides",
+  "title": "Money for Artists",
+  "year": "2026",
+  "medium": "Free guide, PDF, 50 pages",
+  "summary": "Bookkeeping, taxes, prices, funds and sponsors in the Netherlands, and what to do when the money is gone.",
+  "cover": "media/money-for-artists/cover-v1.png",
+  "book": {
+   "cover": "media/money-for-artists/book-v1.png",
+   "pdf": "../assets/docs/money-for-artists.pdf",
+   "note": "Free PDF, 50 pages, 2.2 MB",
+   "zip": "../assets/docs/studio-books.xlsx",
+   "zip_text": "Download the workbook (Excel file)"
+  },
+  "meta": [
+   [
+    "For",
+    "Artists and makers who work in the Netherlands and are afraid of envelopes"
+   ],
+   [
+    "Inside",
+    "18 chapters, a workbook with formulas, letters to copy, a Dutch-English word list, 39 references"
+   ],
+   [
+    "Made with",
+    "Researched and written by Claude, an AI by Anthropic, for this studio"
+   ]
+  ],
+  "links": [
+   [
+    "Open the guide (PDF, 2.2 MB)",
+    "../assets/docs/money-for-artists.pdf"
+   ],
+   [
+    "Download the workbook (Excel file)",
+    "../assets/docs/studio-books.xlsx"
+   ],
+   [
+    "All guides",
+    "../index.html#guides"
+   ]
+  ],
+  "body": [
+   [
+    "p",
+    "How does money move through an art practice in the Netherlands? This guide explains it in plain English, with the Dutch words next to it, because the letters come in Dutch."
+   ],
+   [
+    "p",
+    "The word \"I\" inside the guide is the AI, not me."
+   ],
+   [
+    "h",
+    "What is inside"
+   ],
+   [
+    "ul",
+    [
+     "See it: your five streams of income, what a month costs, what an hour must bring in",
+     "The rules: when you are a business, VAT of 9% or 21%, the small business scheme, income tax in 2027",
+     "One hour a week: a bookkeeping system, a model invoice, reminders, the 2026 guideline for artists' fees",
+     "Money from others: a map of funds, a budget that adds up, loans, crowdfunding, sponsors",
+     "Bad weather: the first two days without money, who can help, a cash calendar, insurance",
+     "Practice: three imaginary artists, a money year on one page, and a plan of twelve Fridays"
+    ]
+   ],
+   [
+    "h",
+    "Good to know"
+   ],
+   [
+    "p",
+    "This is information, not financial, tax or legal advice, and no human expert has checked it yet. The artists in it are invented. The figures were collected on 27 December 2026 and change every January: check the page of the tax office or the fund before you act."
+   ],
+   [
+    "p",
+    "Version 1, 27 December 2026."
+   ]
+  ],
+  "gallery": "media/money-for-artists/page-1-v1.png media/money-for-artists/page-2-v1.png media/money-for-artists/page-3-v1.png media/money-for-artists/page-4-v1.png media/money-for-artists/page-5-v1.png media/money-for-artists/page-6-v1.png media/money-for-artists/page-7-v1.png"
+ },
+ {
   "slug": "artistic-research",
   "group": "guides",
   "title": "Artistic Research",
