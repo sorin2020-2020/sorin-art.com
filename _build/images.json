@@ -2023,75 +2023,75 @@
   "mh": 900,
   "mw": 405
  },
- "media/light/book-v2.png": {
-  "l": "assets/img/light-72-l.jpg",
+ "media/light/book-v3.png": {
+  "l": "assets/img/light-09-l.jpg",
   "lh": 1521,
   "lw": 1075,
-  "m": "assets/img/light-72-m.jpg",
+  "m": "assets/img/light-09-m.jpg",
   "mh": 900,
   "mw": 636
  },
- "media/light/cover-v2.png": {
-  "l": "assets/img/light-71-l.jpg",
+ "media/light/cover-v3.png": {
+  "l": "assets/img/light-08-l.jpg",
   "lh": 1200,
   "lw": 1800,
-  "m": "assets/img/light-71-m.jpg",
+  "m": "assets/img/light-08-m.jpg",
   "mh": 600,
   "mw": 900
  },
- "media/light/page-1-v2.png": {
-  "l": "assets/img/light-64-l.jpg",
+ "media/light/page-1-v3.png": {
+  "l": "assets/img/light-01-l.jpg",
   "lh": 1754,
   "lw": 1240,
-  "m": "assets/img/light-64-m.jpg",
+  "m": "assets/img/light-01-m.jpg",
   "mh": 900,
   "mw": 636
  },
- "media/light/page-2-v2.png": {
-  "l": "assets/img/light-65-l.jpg",
+ "media/light/page-2-v3.png": {
+  "l": "assets/img/light-02-l.jpg",
   "lh": 1754,
   "lw": 1240,
-  "m": "assets/img/light-65-m.jpg",
+  "m": "assets/img/light-02-m.jpg",
   "mh": 900,
   "mw": 636
  },
- "media/light/page-3-v2.png": {
-  "l": "assets/img/light-66-l.jpg",
+ "media/light/page-3-v3.png": {
+  "l": "assets/img/light-03-l.jpg",
   "lh": 1754,
   "lw": 1240,
-  "m": "assets/img/light-66-m.jpg",
+  "m": "assets/img/light-03-m.jpg",
   "mh": 900,
   "mw": 636
  },
- "media/light/page-4-v2.png": {
-  "l": "assets/img/light-67-l.jpg",
+ "media/light/page-4-v3.png": {
+  "l": "assets/img/light-04-l.jpg",
   "lh": 1754,
   "lw": 1240,
-  "m": "assets/img/light-67-m.jpg",
+  "m": "assets/img/light-04-m.jpg",
   "mh": 900,
   "mw": 636
  },
- "media/light/page-5-v2.png": {
-  "l": "assets/img/light-68-l.jpg",
+ "media/light/page-5-v3.png": {
+  "l": "assets/img/light-05-l.jpg",
   "lh": 1754,
   "lw": 1240,
-  "m": "assets/img/light-68-m.jpg",
+  "m": "assets/img/light-05-m.jpg",
   "mh": 900,
   "mw": 636
  },
- "media/light/page-6-v2.png": {
-  "l": "assets/img/light-69-l.jpg",
+ "media/light/page-6-v3.png": {
+  "l": "assets/img/light-06-l.jpg",
   "lh": 1754,
   "lw": 1240,
-  "m": "assets/img/light-69-m.jpg",
+  "m": "assets/img/light-06-m.jpg",
   "mh": 900,
   "mw": 636
  },
- "media/light/page-7-v2.png": {
-  "l": "assets/img/light-70-l.jpg",
+ "media/light/page-7-v3.png": {
+  "l": "assets/img/light-07-l.jpg",
   "lh": 1754,
   "lw": 1240,
-  "m": "assets/img/light-70-m.jpg",
+  "m": "assets/img/light-07-m.jpg",
   "mh": 900,
   "mw": 636
  },

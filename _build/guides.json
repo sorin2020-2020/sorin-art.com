@@ -517,13 +517,13 @@
   "group": "guides",
   "title": "Light",
   "year": "2026",
-  "medium": "Free guide, PDF, 50 pages",
+  "medium": "Free guide, PDF, 62 pages",
   "summary": "How to bend light, colour it, slow it down and leave it out. For artists, from a candle to a projector, with six imaginary works.",
-  "cover": "media/light/cover-v2.png",
+  "cover": "media/light/cover-v3.png",
   "book": {
-   "cover": "media/light/book-v2.png",
+   "cover": "media/light/book-v3.png",
    "pdf": "../assets/docs/light.pdf",
-   "note": "Free PDF, 50 pages, 2.5 MB",
+   "note": "Free PDF, 62 pages, 4.0 MB",
    "zip": "../assets/docs/light-programs.zip",
    "zip_text": "Download the programs (ZIP)"
   },
@@ -534,7 +534,7 @@
    ],
    [
     "Inside",
-    "27 chapters, 6 example works, 3 programs, formulas and tables, exercises with answers, 48 references"
+    "34 chapters, 6 example works, 5 programs, formulas and tables, exercises with answers, 61 references"
    ],
    [
     "Made with",
@@ -543,7 +543,7 @@
   ],
   "links": [
    [
-    "Open the guide (PDF, 2.5 MB)",
+    "Open the guide (PDF, 4.0 MB)",
     "../assets/docs/light.pdf"
    ],
    [
@@ -575,6 +575,7 @@
      "Safety first: lasers, sun, ultraviolet, flicker, fire",
      "Lamps and LEDs: how much electricity, how to fade evenly, how to hide the dots",
      "Bending light: shadow, the ghost of 1862, caustics, a room as a camera, colours from sticky tape, blue prints, projection, haze",
+     "The strange side: interference, seeing the air with schlieren, syrup that turns colours, photons, green from infrared, inside a projector, lasers that nobody asked for",
      "Six imaginary works, from a launderette that sees the street to a river on a ceiling",
      "Lighting other people's work without destroying it, artists, a plan for twelve weeks, books and films"
     ]
@@ -593,10 +594,10 @@
    ],
    [
     "p",
-    "Version 2, 27 December 2026."
+    "Version 3, 28 December 2026."
    ]
   ],
-  "gallery": "media/light/page-1-v2.png media/light/page-2-v2.png media/light/page-3-v2.png media/light/page-4-v2.png media/light/page-5-v2.png media/light/page-6-v2.png media/light/page-7-v2.png"
+  "gallery": "media/light/page-1-v3.png media/light/page-2-v3.png media/light/page-3-v3.png media/light/page-4-v3.png media/light/page-5-v3.png media/light/page-6-v3.png media/light/page-7-v3.png"
  },
  {
   "slug": "vibration",
