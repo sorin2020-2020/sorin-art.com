@@ -1487,6 +1487,78 @@
   "mh": 506,
   "mw": 900
  },
+ "media/borrowed-machines/book-v1.png": {
+  "l": "assets/img/borrowed-machines-09-l.jpg",
+  "lh": 1521,
+  "lw": 1075,
+  "m": "assets/img/borrowed-machines-09-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/borrowed-machines/cover-v1.png": {
+  "l": "assets/img/borrowed-machines-08-l.jpg",
+  "lh": 1200,
+  "lw": 1800,
+  "m": "assets/img/borrowed-machines-08-m.jpg",
+  "mh": 600,
+  "mw": 900
+ },
+ "media/borrowed-machines/page-1-v1.png": {
+  "l": "assets/img/borrowed-machines-01-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/borrowed-machines-01-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/borrowed-machines/page-2-v1.png": {
+  "l": "assets/img/borrowed-machines-02-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/borrowed-machines-02-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/borrowed-machines/page-3-v1.png": {
+  "l": "assets/img/borrowed-machines-03-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/borrowed-machines-03-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/borrowed-machines/page-4-v1.png": {
+  "l": "assets/img/borrowed-machines-04-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/borrowed-machines-04-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/borrowed-machines/page-5-v1.png": {
+  "l": "assets/img/borrowed-machines-05-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/borrowed-machines-05-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/borrowed-machines/page-6-v1.png": {
+  "l": "assets/img/borrowed-machines-06-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/borrowed-machines-06-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
+ "media/borrowed-machines/page-7-v1.png": {
+  "l": "assets/img/borrowed-machines-07-l.jpg",
+  "lh": 1754,
+  "lw": 1240,
+  "m": "assets/img/borrowed-machines-07-m.jpg",
+  "mh": 900,
+  "mw": 636
+ },
  "media/carpentry/book-v2.png": {
   "l": "assets/img/carpentry-90-l.jpg",
   "lh": 1521,

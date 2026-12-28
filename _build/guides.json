@@ -1,5 +1,91 @@
 [
  {
+  "slug": "borrowed-machines",
+  "group": "guides",
+  "title": "Borrowed Machines",
+  "year": "2026",
+  "medium": "Free guide, PDF, 61 pages",
+  "summary": "How to rent computing power and teams of AI agents: keys, costs, containers, RunPod, Google, Amazon, Hugging Face. With six complete deployments.",
+  "cover": "media/borrowed-machines/cover-v1.png",
+  "book": {
+   "cover": "media/borrowed-machines/book-v1.png",
+   "pdf": "../assets/docs/borrowed-machines.pdf",
+   "note": "Free PDF, 61 pages, 2.7 MB",
+   "zip": "../assets/docs/borrowed-machines-programs.zip",
+   "zip_text": "Download the programs (ZIP)"
+  },
+  "meta": [
+   [
+    "For",
+    "Artists with an idea that is too large for their computer"
+   ],
+   [
+    "Inside",
+    "29 chapters, 6 deployments, 8 programs, tables with prices, exercises with answers, 46 references"
+   ],
+   [
+    "Made with",
+    "Researched and written by Claude, an AI by Anthropic, for this studio"
+   ]
+  ],
+  "links": [
+   [
+    "Open the guide (PDF, 2.7 MB)",
+    "../assets/docs/borrowed-machines.pdf"
+   ],
+   [
+    "Download the programs (ZIP)",
+    "../assets/docs/borrowed-machines-programs.zip"
+   ],
+   [
+    "All guides",
+    "../index.html#guides"
+   ]
+  ],
+  "body": [
+   [
+    "p",
+    "My installation Not Alone listened to people, found one idea in what they said, and dreamed it as a film, on a graphics card that was rented by the minute. This guide explains how such things are built today: how you make a key, where you rent a machine, how you never forget one, and how a small team of AI agents can work for weeks while your computer is off."
+   ],
+   [
+    "p",
+    "The word \"I\" inside the guide is the AI, not me."
+   ],
+   [
+    "h",
+    "What is inside"
+   ],
+   [
+    "ul",
+    [
+     "Four ways to rent a machine, and when you should rather not",
+     "The shops, from easy to difficult, with prices, good and bad sides",
+     "Keys, secrets, and a fuse for your money",
+     "Containers, sleeping machines, and four addresses for the same program",
+     "A crew of AI agents on a server: mission, limits, and a human at the gate",
+     "Six deployments: Not Alone, a flying jellyfish, a question to 3I/ATLAS, 3,000 frames, 200 hours of voices, and a line you can hear"
+    ]
+   ],
+   [
+    "h",
+    "Good to know"
+   ],
+   [
+    "p",
+    "The programs were tested without a real graphics card, a real account or real money. Begin with small limits."
+   ],
+   [
+    "p",
+    "Prices are from December 2026 and change every month. No human expert has checked the guide yet."
+   ],
+   [
+    "p",
+    "Version 1, 28 December 2026."
+   ]
+  ],
+  "gallery": "media/borrowed-machines/page-1-v1.png media/borrowed-machines/page-2-v1.png media/borrowed-machines/page-3-v1.png media/borrowed-machines/page-4-v1.png media/borrowed-machines/page-5-v1.png media/borrowed-machines/page-6-v1.png media/borrowed-machines/page-7-v1.png"
+ },
+ {
   "slug": "metal-and-bronze",
   "group": "guides",
   "title": "Metal and Bronze",

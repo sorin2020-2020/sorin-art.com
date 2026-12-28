@@ -644,7 +644,7 @@ GROUP_NOTES = {
 
 GUIDE_SETS = [
     ("Plan and survive", ["artistic-research", "the-proposal", "money-for-artists"]),
-    ("Code and electricity", ["from-pseudocode-to-working-code", "hands-on-ai", "electronics-for-art", "motors-and-pumps"]),
+    ("Code and electricity", ["from-pseudocode-to-working-code", "hands-on-ai", "electronics-for-art", "motors-and-pumps", "borrowed-machines"]),
     ("Light and sound", ["light", "vibration"]),
     ("Materials", ["carpentry", "composites", "metal-and-bronze", "biomaterials-guide", "plants-and-mushrooms"]),
 ]
@@ -656,6 +656,7 @@ GUIDE_LINES = {
     "hands-on-ai": "Build things with AI, for beginners",
     "electronics-for-art": "Circuits, sensors and soldering",
     "motors-and-pumps": "Make things move, slowly and safely",
+    "borrowed-machines": "Rent a large computer, or a team of AI agents",
     "light": "Shadow, colour, lenses and lamps",
     "vibration": "Sound, resonance and electromagnetic waves",
     "carpentry": "Wood that moves, joints that hold",
