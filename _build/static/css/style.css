@@ -494,3 +494,16 @@ a.book-button:hover { color: var(--on-signal); }
 .guide-set { font-size: var(--step-1); font-weight: 700; line-height: 1.2; margin: 2.2rem 0 0.9rem; }
 .guide-start { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0 0 0.5rem; }
 .card-line { display: block; }
+
+/* ---------- contact form ---------- */
+.contact-form { max-width: 640px; }
+.contact-form label { display: block; font-weight: 600; margin: 22px 0 6px; }
+.contact-form input[type="text"], .contact-form input[type="email"], .contact-form textarea { display: block; width: 100%; box-sizing: border-box; font: inherit; color: var(--ink); background: #fff; border: 1px solid var(--ink); border-radius: 0; padding: 12px 14px; }
+.contact-form textarea { resize: vertical; min-height: 9rem; line-height: 1.5; }
+.contact-form :is(input, textarea):focus-visible { outline: 3px solid var(--signal); outline-offset: 1px; }
+.contact-form .contact-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.contact-form .book-button { margin-top: 26px; width: min(320px, 100%); border: 0; font-family: inherit; cursor: pointer; }
+.contact-form .book-button:disabled { opacity: 0.6; cursor: default; }
+.contact-form .book-button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.contact-status { min-height: 1.5em; margin: 16px 0 0; font-weight: 600; }
+.contact-note { color: var(--mute); font-size: var(--step--1); line-height: 1.5; margin-top: 18px; }

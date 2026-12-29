@@ -166,7 +166,7 @@ def page(title, body, depth=0, desc=None, cls="", path="", image=None, extra_hea
 </main>
 <footer class="site-footer" id="contact">
   <p class="footer-lead">Commissions, exhibitions and collaborations</p>
-  <p class="footer-mail"><a href="mailto:{e(ARTIST['email'])}">{e(ARTIST['email'])}</a></p>
+  <p class="footer-mail"><a href="{r}contact.html">Send a message</a></p>
   <ul class="footer-links">
     <li><a href="{e(ARTIST['instagram'])}" rel="noopener" target="_blank">Instagram</a></li>
     <li>{e(ARTIST['location'])}</li>
@@ -360,7 +360,7 @@ feat = PROJECTS[0]
 OG_DEFAULT = img_meta[feat["lead"]]["l"]
 
 # ---------------------------------------------------------------- clean generated files
-for f in ("index.html", "about.html", "404.html", "jewellery.html", "monitor.html", "board.html"):
+for f in ("index.html", "about.html", "404.html", "jewellery.html", "monitor.html", "board.html", "contact.html"):
     if os.path.exists(os.path.join(OUT, f)):
         os.remove(os.path.join(OUT, f))
 shutil.rmtree(os.path.join(OUT, "work"), ignore_errors=True)
@@ -597,7 +597,7 @@ if JEWELLERY:
 <ul class="jewel-hero">{hero}</ul>
 <div class="project-body">
   <div class="prose">{''.join(f'<p>{e(t)}</p>' for t in J['intro'])}
-    <p><a class="button" href="mailto:{e(ARTIST['email'])}?subject=Technopunk%20jewellery">Ask about a piece</a></p>
+    <p><a class="button" href="contact.html?about=Technopunk%20jewellery">Ask about a piece</a></p>
   </div>
   <dl class="facts">{mats}</dl>
 </div>
@@ -609,6 +609,33 @@ if JEWELLERY:
     with open(os.path.join(OUT, "jewellery.html"), "w") as f:
         f.write(page(J["title"], jbody, desc=f"{J['title']} by {ARTIST['name']}: {J['standfirst']}",
                      cls="is-jewellery", path="jewellery.html", image=img_meta[J["hero"][0]]["l"]))
+
+# ---------------------------------------------------------------- contact
+if not ARTIST.get("form_key"):
+    print("WARNING: ARTIST['form_key'] is empty, so the contact form cannot send. Do not publish.")
+contact_body = f"""<article class="contact">
+<div class="project-head">
+  <h1>Send a message</h1>
+  <p class="standfirst">For commissions, exhibitions, a piece of jewellery, or a question about a guide or a video.</p>
+</div>
+<form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="{e(ARTIST.get('form_key', ''))}">
+  <input type="hidden" name="subject" value="Message from sorin-art.com">
+  <input type="hidden" name="from_name" value="sorin-art.com">
+  <input type="checkbox" name="botcheck" class="contact-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <label for="c-name">Your name</label>
+  <input id="c-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+  <label for="c-email">Your email address</label>
+  <input id="c-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+  <label for="c-message">Your message</label>
+  <textarea id="c-message" name="message" rows="8" maxlength="4000" required></textarea>
+  <button class="book-button" type="submit"><span data-label>Send</span> <span aria-hidden="true">→</span></button>
+  <p class="contact-status" role="status" aria-live="polite"></p>
+  <p class="contact-note">Your name, email address and message are sent to me by email through Web3Forms, and are used only to answer you. <a href="https://web3forms.com/privacy" rel="noopener" target="_blank">Privacy policy of Web3Forms</a></p>
+</form>
+</article>"""
+with open(os.path.join(OUT, "contact.html"), "w") as f:
+    f.write(page("Send a message", contact_body, desc=f"Send a message to {ARTIST['name']}.", cls="is-contact", path="contact.html"))
 
 # ---------------------------------------------------------------- about
 rows = lambda lst: "\n".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in lst)

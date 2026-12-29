@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js), loaded only after cookie consent (see assets/js/consent.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.loadGA = function () {
+    if (window.gaLoaded) return; window.gaLoaded = true;
+    var s = document.createElement('script'); s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-TPZ19922R6';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-TPZ19922R6');
+  };
+  try { if (localStorage.getItem('sa-consent') === 'granted') window.loadGA(); } catch (e) {}
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send a message | Sorin Angeleanu</title>
+<meta name="description" content="Send a message to Sorin Angeleanu.">
+<meta property="og:title" content="Send a message | Sorin Angeleanu">
+<meta property="og:description" content="Send a message to Sorin Angeleanu.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sorin-art.com/contact.html">
+<meta property="og:image" content="https://sorin-art.com/assets/img/not-alone-20-l.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sorin-art.com/contact.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css?v=fdf9c173">
+</head>
+<body class="is-contact">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="site-name" href="index.html">Sorin Angeleanu</a>
+  <nav aria-label="Main">
+    <a href="index.html#work">Work</a>
+    <a href="jewellery.html">Jewellery</a>
+    <a href="about.html">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+<article class="contact">
+<div class="project-head">
+  <h1>Send a message</h1>
+  <p class="standfirst">For commissions, exhibitions, a piece of jewellery, or a question about a guide or a video.</p>
+</div>
+<form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="">
+  <input type="hidden" name="subject" value="Message from sorin-art.com">
+  <input type="hidden" name="from_name" value="sorin-art.com">
+  <input type="checkbox" name="botcheck" class="contact-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <label for="c-name">Your name</label>
+  <input id="c-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+  <label for="c-email">Your email address</label>
+  <input id="c-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+  <label for="c-message">Your message</label>
+  <textarea id="c-message" name="message" rows="8" maxlength="4000" required></textarea>
+  <button class="book-button" type="submit"><span data-label>Send</span> <span aria-hidden="true">→</span></button>
+  <p class="contact-status" role="status" aria-live="polite"></p>
+  <p class="contact-note">Your name, email address and message are sent to me by email through Web3Forms, and are used only to answer you. <a href="https://web3forms.com/privacy" rel="noopener" target="_blank">Privacy policy of Web3Forms</a></p>
+</form>
+</article>
+</main>
+<footer class="site-footer" id="contact">
+  <p class="footer-lead">Commissions, exhibitions and collaborations</p>
+  <p class="footer-mail"><a href="contact.html">Send a message</a></p>
+  <ul class="footer-links">
+    <li><a href="https://www.instagram.com/s.a.d.2026/" rel="noopener" target="_blank">Instagram</a></li>
+    <li>The Hague, the Netherlands</li>
+    <li>&copy; <span data-year>2026</span> Sorin Angeleanu</li>
+    <li><button type="button" data-consent-open>Cookie settings</button></li>
+  </ul>
+</footer>
+<script src="assets/js/main.js?v=fdf9c173" defer></script>
+<script src="assets/js/consent.js?v=fdf9c173" defer></script>
+</body>
+</html>

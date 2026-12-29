@@ -214,3 +214,22 @@
   }, { threshold: 0.3 });
   clips.forEach(function (v) { io.observe(v); });
 })();
+
+// Contact form: sends in the background and says what happened. Without JavaScript the form still posts normally.
+(function () {
+  "use strict";
+  var form = document.getElementById("contact-form");
+  if (!form || !window.fetch) return;
+  var status = form.querySelector(".contact-status"), button = form.querySelector("button"), label = form.querySelector("[data-label]");
+  var about = new URLSearchParams(location.search).get("about");
+  if (about) form.elements.subject.value = "sorin-art.com: " + about.slice(0, 80);
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    button.disabled = true; label.textContent = "Sending"; status.textContent = "";
+    fetch(form.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) })
+      .then(function (r) { return r.json().then(function (d) { if (!r.ok || !d.success) throw new Error("refused"); }); })
+      .then(function () { form.reset(); status.textContent = "Thank you. Your message is on its way."; })
+      .catch(function () { status.textContent = "The message was not sent. Your text is still here, so please try again in a minute."; })
+      .then(function () { button.disabled = false; label.textContent = "Send"; });
+  });
+})();
