@@ -13,6 +13,7 @@ ARTIST = {
 GROUPS = [
     ("installations", "Installations"),
     ("guides", "Guides"),
+    ("videos", "Videos"),
     ("writing", "Writing"),
     ("film", "Film and video"),
     ("3d", "3D"),
@@ -307,6 +308,37 @@ PROJECTS = [
         "gallery": "media/pseudocode-guide/page-1.png media/pseudocode-guide/page-2.png media/pseudocode-guide/page-3.png media/pseudocode-guide/page-4.png media/pseudocode-guide/page-5.png media/pseudocode-guide/page-6.png media/pseudocode-guide/page-7.png",
     },
     # ---------------- Film
+    {
+        "slug": "ten-skills-before-art-school",
+        "group": "videos",
+        "title": "10 Skills to Sharpen Before Art School",
+        "year": "2026",
+        "medium": "Cartoon, 5 minutes",
+        "summary": "Gigi Artistzan wakes up inside the Blank Page and trains for the final fight. The cat is the coach.",
+        "cover": "media/gigi/episode-2.png",
+        "film": {"src": "assets/video/gigi-episode-2.mp4", "poster": "media/gigi/episode-2.png",
+                 "download": "Download the video", "note": "MP4, 5 min 14 s, 1920 x 1080, 41 MB. English voice and captions.",
+                 "srt": "assets/video/gigi-episode-2.srt"},
+        "meta": [
+            ("Series", "Gigi Artistzan, episode 2"),
+            ("For", "Beginners, and anyone afraid of an empty page"),
+            ("Characters", "Gigi and the boy come from a sketch by Sorin Angeleanu"),
+            ("Made with", "Drawn and animated with code by Claude, an AI by Anthropic. The voice is an AI voice (Kokoro)."),
+        ],
+        "body": [
+            ("p", "Ten skills you can train today, for free, each with one small exercise. You do not need all ten tomorrow. Choose one, train it for seven days, then choose the next."),
+            ("ol", ["Look: draw your hand for two minutes without looking at the paper.",
+                    "Be curious: ask a spoon five silly questions.",
+                    "Keep a sketchbook: one page a day. The stain stays.",
+                    "Use your hands: build something with cardboard, wire and tape in twenty minutes.",
+                    "Research: find three artists who had the same question as you.",
+                    "Experiment: make the same thing ten times, and change one thing each time.",
+                    "Trust your hand: nobody has a magic hand, so show yours.",
+                    "Talk about your work: thirty seconds, simple words.",
+                    "Take critique: say thank you, write it down, decide tomorrow.",
+                    "Do it, and finish it: choose a date, and stop when it comes."]),
+        ],
+    },
     {
         "slug": "darkness",
         "group": "film",
@@ -639,6 +671,7 @@ if _os.path.exists(_g):
     _i = next(i for i, p in enumerate(PROJECTS) if p["group"] == "guides")
     PROJECTS[_i:_i] = _json.load(open(_g, encoding="utf-8"))
 GROUP_NOTES = {
+    "videos": "Short, funny cartoons for young people who want to go to art school. Watch them here, or download them and keep them. They are free.",
     "guides": "I collect these guides for my own learning, to help me in the studio. If they are useful to you too, I am happy. They are free. They are written with an AI, so check what matters before you rely on it.",
 }
 

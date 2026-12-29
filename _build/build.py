@@ -269,6 +269,14 @@ def facts_html(p):
     return "\n".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts)
 
 
+def film_html(p):
+    """A film that is kept on this site: a player, and a button to download it."""
+    f = p["film"]; m = img_meta[f["poster"]]
+    return f"""<figure class="lead lead--clip"><video src="../{f['src']}" poster="../{m['l']}" width="{m['lw']}" height="{m['lh']}" controls playsinline preload="none"></video></figure>
+<p class="film-get"><a class="book-button" href="../{f['src']}" download>{e(f['download'])} <span aria-hidden="true">↓</span></a></p>
+<p class="book-note">{e(f['note'])}{' <a href="../' + e(f['srt']) + '" download>Download the subtitles (SRT)</a>' if f.get('srt') else ''}</p>"""
+
+
 def book_html(p):
     """The cover of a guide as one large link, with the button attached to it."""
     b = p["book"]; m = img_meta[b["cover"]]
@@ -440,6 +448,8 @@ for i, p in enumerate(order):
             parts.append(f'''<figure class="lead lead--clip"><video src="../{c['src']}" poster="../{pm['l']}" width="{pm['lw']}" height="{pm['lh']}" muted loop playsinline preload="metadata" data-autoplay-clip controls></video><figcaption>{e(c['caption'])}</figcaption></figure>''')
         elif p.get("video"):
             parts.append(video_html(p, 1))
+        elif p.get("film"):
+            parts.append(film_html(p))
         elif p.get("book"):
             parts.append(book_html(p))
         else:

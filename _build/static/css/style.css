@@ -444,6 +444,8 @@ a.book-button:hover { color: var(--on-signal); }
 .book-open:focus-visible, a.book-button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 .book-note { margin: 12px 0 0; color: var(--mute); }
 .book-again { margin: 32px 0 0; }
+.film-get { margin: 20px 0 0; }
+.film-get .book-button { width: min(420px, 100%); }
 .book-again .book-button { width: min(420px, 100%); }
 @media (max-width: 640px) { .is-project .book-open { width: min(300px, 78vw); } }
 

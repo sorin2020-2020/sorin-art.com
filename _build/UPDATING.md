@@ -42,3 +42,10 @@ Python 3 with Pillow (`pip install pillow`).
    ```
 3. Optionally change `JEWELLERY["strip"]` (the five photos on the home page) and `JEWELLERY["hero"]` (the three large photos at the top of the jewellery page).
 4. Run `python3 _build/build.py`, commit and push.
+
+## Add a video to the Videos section
+
+1. Put the film in `assets/video/` (MP4, H.264, "faststart"). Keep it under 50 MB: GitHub refuses files over 100 MB.
+2. Put a cover picture (16:9) in `_build/media/gigi/`.
+3. In `content.py`, copy the entry `ten-skills-before-art-school`, give it a new `slug`, and change the text and the `"film"` lines.
+4. Run `python3 _build/build.py`, commit and push.
