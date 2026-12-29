@@ -21,6 +21,7 @@
 :root {
   --paper: #ecedef;   /* gallery wall, cool */
   --ink: #000;
+  --field: #fff;
   --mute: #585d65;
   --line: #c6c9ce;
   --plate: #dcdee2;   /* image placeholder */
@@ -45,14 +46,14 @@
     --ink: #eceef1;
     --mute: #9aa0a9;
     --line: #2b2e34;
-    --plate: #17191c;
+    --plate: #17191c; --field: #17191c;
     --signal: #8a93ff;
     --on-signal: #000;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --paper: #000; --ink: #eceef1; --mute: #9aa0a9; --line: #2b2e34; --plate: #17191c; --signal: #8a93ff; --on-signal: #000;
+  --paper: #000; --ink: #eceef1; --mute: #9aa0a9; --line: #2b2e34; --plate: #17191c; --field: #17191c; --signal: #8a93ff; --on-signal: #000;
   color-scheme: dark;
 }
 
@@ -498,7 +499,7 @@ a.book-button:hover { color: var(--on-signal); }
 /* ---------- contact form ---------- */
 .contact-form { max-width: 640px; }
 .contact-form label { display: block; font-weight: 600; margin: 22px 0 6px; }
-.contact-form input[type="text"], .contact-form input[type="email"], .contact-form textarea { display: block; width: 100%; box-sizing: border-box; font: inherit; color: var(--ink); background: #fff; border: 1px solid var(--ink); border-radius: 0; padding: 12px 14px; }
+.contact-form input[type="text"], .contact-form input[type="email"], .contact-form textarea { display: block; width: 100%; box-sizing: border-box; font: inherit; color: var(--ink); background: var(--field); border: 1px solid var(--ink); border-radius: 0; padding: 12px 14px; }
 .contact-form textarea { resize: vertical; min-height: 9rem; line-height: 1.5; }
 .contact-form :is(input, textarea):focus-visible { outline: 3px solid var(--signal); outline-offset: 1px; }
 .contact-form .contact-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
