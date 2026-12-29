@@ -528,6 +528,37 @@ PROJECTS = [
         ],
     },
     {
+        "slug": "your-classmates-are-not-like-you",
+        "group": "videos",
+        "title": "Your Classmates Are Not Like You (Good)",
+        "year": "2026",
+        "medium": "Cartoon, 5 minutes",
+        "summary": "Gigi Artistzan thinks that everybody in her class is strange. At the end of the day, she finds a list about herself.",
+        "cover": "media/gigi/episode-10.png",
+        "film": {"src": "assets/video/gigi-episode-10.mp4", "poster": "media/gigi/episode-10.png",
+                 "download": "Download the video", "note": "MP4, 4 min 56 s, 1920 x 1080, 38 MB. English voice and captions.",
+                 "srt": "assets/video/gigi-episode-10.srt"},
+        "links": [("113, Netherlands: call or chat", "https://www.113.nl/english"), ("Find A Helpline, other countries", "https://findahelpline.com")],
+        "meta": [
+            ("Series", "Gigi Artistzan, episode 10"),
+            ("For", "Anyone who starts in a new class"),
+            ("Characters", "Gigi and the boy come from a sketch by Sorin Angeleanu"),
+            ("Made with", "Drawn and animated with code by Claude, an AI by Anthropic. The voice is an AI voice (Kokoro)."),
+        ],
+        "body": [
+            ("p", "How to be with people who are not like you, in five steps:"),
+            ("ol", ["Ask, do not guess: some people want to talk, some want a message first, some want to sit next to you in silence.",
+                    "Wait for week six: do not decide on the first day. Look at what people do.",
+                    "Be clear and kind: talk about the work, never about the person.",
+                    "Disagree well: ask what brought them there, and listen until the end of the sentence.",
+                    "Your limits count: you can care about somebody without carrying everything."]),
+            ("h", "If you or a friend needs help"),
+            ("p", "If somebody is not safe, or does not want to live, do not keep it a secret and do not carry it alone. Stay with them, and tell an adult, a teacher or a helpline straight away. In immediate danger, call the emergency number: 112 in Europe."),
+            ("p", "In the Netherlands you can call 113, or 0800-0113, or chat at 113.nl. Ask for English if you need it. In other countries, findahelpline.com shows you a helpline near you."),
+            ("p", "Homework: take one sheet of paper, two pens, and somebody you never talk to. One draws a line, the other answers with a line. Ten minutes, no words."),
+        ],
+    },
+    {
         "slug": "darkness",
         "group": "film",
         "title": "Darkness",
@@ -895,3 +926,19 @@ _i = next(i for i, p in enumerate(PROJECTS) if p["group"] == "guides")
 PROJECTS[:] = [p for p in PROJECTS if p["group"] != "guides"]
 PROJECTS[_i:_i] = [_g_all[s] for s in _g_order + _g_rest if s in _g_all]
 GUIDE_START = [("Never made a program?", "hands-on-ai", "Hands on AI"), ("Hands before books?", "carpentry", "Carpentry"), ("Only an idea so far?", "artistic-research", "Artistic Research")]
+
+# ---------------- Guides that are not public yet
+# Everything in this list lives only at sorin-art.com/guides/handson (no link, no sitemap, not for search engines).
+# To make a guide public again: delete its line here, run build.py, commit and push.
+HANDS_ON = [
+    "electronics-for-art",
+    "motors-and-pumps",
+    "light",
+    "vibration",
+    "carpentry",
+    "composites",
+    "metal-and-bronze",
+    "biomaterials-guide",
+    "plants-and-mushrooms",
+]
+GUIDE_START = [g for g in GUIDE_START if g[1] not in HANDS_ON]

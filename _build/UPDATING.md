@@ -49,3 +49,8 @@ Python 3 with Pillow (`pip install pillow`).
 2. Put a cover picture (16:9) in `_build/media/gigi/`.
 3. In `content.py`, copy the entry `ten-skills-before-art-school`, give it a new `slug`, and change the text and the `"film"` lines.
 4. Run `python3 _build/build.py`, commit and push.
+
+## The hidden shelf for hands-on guides
+
+Guides in the list `HANDS_ON` (at the end of `content.py`) are only at `sorin-art.com/guides/handson`. No page links to them, they are not in the sitemap, and search engines are asked not to show them.
+To make one public again: delete its line in `HANDS_ON`, run `python3 _build/build.py`, commit and push. Its page and its files move back by themselves.

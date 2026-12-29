@@ -11,13 +11,14 @@ Images
   reference them in content.py as "media/<project-slug>/<file>". The first build
   resizes them into assets/img/ and records them in images.json.
 """
+import glob
 import datetime, html, json, os, shutil, sys
 from PIL import Image, ImageOps
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(HERE)  # repository root = published site
 sys.path.insert(0, HERE)
-from content import ARTIST, GROUPS, GROUP_NOTES, PROJECTS, ABOUT, GUIDE_SETS, GUIDE_LINES, GUIDE_START  # noqa: E402
+from content import ARTIST, GROUPS, GROUP_NOTES, PROJECTS, ABOUT, GUIDE_SETS, GUIDE_LINES, GUIDE_START, HANDS_ON  # noqa: E402
 try:
     from content import JEWELLERY  # noqa: E402
 except ImportError:
@@ -371,7 +372,32 @@ for sub in ("css", "js", "fonts"):
 shutil.copy(os.path.join(HERE, "static", "favicon.svg"), os.path.join(OUT, "assets", "favicon.svg"))
 
 group_names = dict(GROUPS)
-order = [p for g, _ in GROUPS for p in PROJECTS if p["group"] == g]
+hands = [p for p in PROJECTS if p["slug"] in HANDS_ON]              # guides that are not public yet, see content.py
+PUBLIC = [p for p in PROJECTS if p["slug"] not in HANDS_ON]
+order = [p for g, _ in GROUPS for p in PUBLIC if p["group"] == g]
+
+# the hidden shelf: sorin-art.com/guides/handson
+HAND_DIR = "guides/handson"
+NOINDEX = '<meta name="robots" content="noindex, nofollow">\n'
+for f in glob.glob(os.path.join(OUT, HAND_DIR, "*.html")):
+    os.remove(f)
+os.makedirs(os.path.join(OUT, HAND_DIR, "files"), exist_ok=True)
+for p in PROJECTS:                                                  # the PDFs and ZIPs move together with their guide
+    for k in ("pdf", "zip"):
+        if p.get("book", {}).get(k):
+            n = os.path.basename(p["book"][k])
+            a, b_ = os.path.join(OUT, "assets/docs", n), os.path.join(OUT, HAND_DIR, "files", n)
+            if p in hands and os.path.exists(a):
+                shutil.move(a, b_)
+            if p not in hands and os.path.exists(b_):
+                shutil.move(b_, a)
+
+
+def to_hands(html):
+    """Move a page that was written for /work/ one folder deeper, to /guides/handson/."""
+    html = html.replace("../index.html#guides", "@SHELF@").replace("../assets/docs/", "@FILES@").replace("../board.html", "@BOARD@")
+    html = html.replace("../", "../../")
+    return html.replace("@SHELF@", "index.html").replace("@FILES@", "files/").replace("@BOARD@", "board.html")
 
 
 # ---------------------------------------------------------------- thesis page
@@ -430,19 +456,25 @@ def thesis_page(p, prev_p, next_p):
 </article>"""
 
 
+HAND_NOTE = "I have not read this guide completely, and no expert has checked it. Please do not use it for real work with electricity, fire, chemicals, machines or things you eat."
 # ---------------------------------------------------------------- project pages
-for i, p in enumerate(order):
-    prev_p, next_p = order[i - 1], order[(i + 1) % len(order)]
+for i, p in enumerate(order + hands):
+    hidden = p in hands
+    ring = hands if hidden else order
+    i = ring.index(p)
+    prev_p, next_p = ring[i - 1], ring[(i + 1) % len(ring)]
     if p.get("template") == "thesis":
         html_out = thesis_page(p, prev_p, next_p)
         ogimg = "assets/thesis/f001.jpg"
     else:
         parts = [f"""<article class="project">
 <div class="project-head">
-  <p class="crumb"><a href="../index.html#{p['group']}">{e(group_names[p['group']])}</a></p>
+  <p class="crumb"><a href="../index.html#{p['group']}">{'Hands-on guides' if hidden else e(group_names[p['group']])}</a></p>
   <h1>{e(p['title'])}</h1>
   <p class="standfirst">{e(p['summary'])}</p>
 </div>"""]
+        if hidden:
+            parts.append(f'<p class="group-note"><strong>Not public yet.</strong> {e(HAND_NOTE)}</p>')
         if p.get("clip"):
             c = p["clip"]; pm = img_meta[c["poster"]]
             parts.append(f'''<figure class="lead lead--clip"><video src="../{c['src']}" poster="../{pm['l']}" width="{pm['lw']}" height="{pm['lh']}" muted loop playsinline preload="metadata" data-autoplay-clip controls></video><figcaption>{e(c['caption'])}</figcaption></figure>''')
@@ -485,17 +517,19 @@ for i, p in enumerate(order):
 </article>""")
         html_out = "\n".join(x for x in parts if x)
         ogimg = img_meta[p.get("cover") or feat["lead"]]["l"]
-    with open(os.path.join(OUT, "work", p["slug"] + ".html"), "w") as f:
-        f.write(page(p["title"], html_out, depth=1, desc=f"{p['title']}: {p['summary']}",
-                     cls="is-project" + (" is-thesis" if p.get("template") == "thesis" else ""),
-                     path=f"work/{p['slug']}.html", image=ogimg, plant=bool(p.get("book"))))
+    where = HAND_DIR if hidden else "work"
+    doc = page(p["title"], html_out, depth=1, desc=f"{p['title']}: {p['summary']}",
+               cls="is-project" + (" is-thesis" if p.get("template") == "thesis" else ""),
+               path=f"{where}/{p['slug']}.html", image=ogimg, plant=hidden, extra_head=NOINDEX if hidden else "")
+    with open(os.path.join(OUT, where, p["slug"] + ".html"), "w") as f:
+        f.write(to_hands(doc) if hidden else doc)
 
 # ---------------------------------------------------------------- index
 fm = img_meta[feat["lead"]]
 thesis = next((p for p in PROJECTS if p.get("template") == "thesis"), None)
 groups_html = []
 for g, label in GROUPS:
-    items = [p for p in PROJECTS if p["group"] == g]
+    items = [p for p in PUBLIC if p["group"] == g]
     if g == "in-progress":
         items.sort(key=lambda p: last_update(p) or "", reverse=True)
     if not items:
@@ -507,7 +541,7 @@ for g, label in GROUPS:
   <ul class="cards">
 {chr(10).join(card(by[s]) for s in l if s in by)}
   </ul>
-""" for n, l in GUIDE_SETS)
+""" for n, l in GUIDE_SETS if any(s in by for s in l))
         groups_html.append(f"""<section class="group" id="guides" aria-labelledby="h-guides">
   <h2 id="h-guides">{e(label)} <span class="count">{len(items)}</span></h2><p class="group-note">{e(GROUP_NOTES[g])}</p>
   <p class="guide-start"><strong>Where to begin?</strong> {start}</p>
@@ -519,7 +553,7 @@ for g, label in GROUPS:
 {chr(10).join(card(p) for p in items)}
   </ul>
 </section>""")
-jump = "\n".join(f'<li><a href="#{g}">{e(l)}</a></li>' for g, l in GROUPS if any(p["group"] == g for p in PROJECTS))
+jump = "\n".join(f'<li><a href="#{g}">{e(l)}</a></li>' for g, l in GROUPS if any(p["group"] == g for p in PUBLIC))
 thesis_band = ""
 if thesis:
     thesis_band = f"""<a class="thesis-band" href="work/{thesis['slug']}.html">
@@ -568,7 +602,7 @@ index_body = f"""<section class="hero">
 {chr(10).join(groups_html)}
 </div>"""
 with open(os.path.join(OUT, "index.html"), "w") as f:
-    f.write(page(ARTIST["name"], index_body, cls="is-home", path="", ant=True, plant=True))
+    f.write(page(ARTIST["name"], index_body, cls="is-home", path="", ant=True))
 
 # ---------------------------------------------------------------- jewellery
 if JEWELLERY:
@@ -667,7 +701,7 @@ rev_titles = {p["slug"]: p["title"] for p in PROJECTS if p.get("book")}
 rev_leaf = '<svg viewBox="0 0 12 12" width="13" height="13"><path d="M1 11 C0 4 5 1 11 1 C11 7 8 12 1 11 Z"/></svg>'
 def rev_card(v):
     leaves = "".join(f'<span class="{"on" if i < v["stars"] else "off"}">{rev_leaf}</span>' for i in range(5))
-    links = ", ".join(f'<a href="work/{g}.html">{e(rev_titles[g])}</a>' for g in v["guides"])
+    links = ", ".join(f'<a href="{g if g in HANDS_ON else "../../work/" + g}.html">{e(rev_titles[g])}</a>' for g in v["guides"])
     return f"""<li class="note" data-guides="{' '.join(v['guides'])}">
   <h3>{e(v['who'])}</h3>
   <p class="note-leaves" role="img" aria-label="{v['stars']} of 5 leaves">{leaves}</p>
@@ -687,7 +721,7 @@ board_body = f"""<section class="board">
   <ul class="notes" id="b-notes">
 {chr(10).join(rev_card(v) for v in REV['notes'])}
   </ul>
-  <p class="board-back"><a href="index.html#guides">Back to the guides</a></p>
+  <p class="board-back"><a href="index.html">Back to the guides</a></p>
 </section>
 <script>
 (function () {{
@@ -699,9 +733,23 @@ board_body = f"""<section class="board">
   }});
 }})();
 </script>"""
-with open(os.path.join(OUT, "board.html"), "w") as f:
-    f.write(page("Review board", board_body, desc="Fifty opinions about the guides, written by AI agents.", cls="is-board",
-                 path="board.html", extra_head="<meta name=\"robots\" content=\"noindex\">\n"))
+with open(os.path.join(OUT, HAND_DIR, "board.html"), "w") as f:
+    f.write(page("Review board", board_body, depth=2, desc="Fifty opinions about the guides, written by AI agents.", cls="is-board",
+                 path=f"{HAND_DIR}/board.html", extra_head=NOINDEX))
+
+# ---------------------------------------------------------------- the hidden shelf (no page links to it)
+hand_by = {p["slug"]: p for p in hands}
+shelf = "".join(f"""<h2 class="guide-set">{e(n)}</h2>
+  <ul class="cards">
+{chr(10).join(card(hand_by[s]) for s in l if s in hand_by)}
+  </ul>
+""" for n, l in GUIDE_SETS if any(s in hand_by for s in l))
+shelf = shelf.replace('href="work/', 'href="').replace("assets/", "../../assets/")
+with open(os.path.join(OUT, HAND_DIR, "index.html"), "w") as f:
+    f.write(page("Hands-on guides", f"""<section class="group" id="guides"><h1 style="margin:0 0 18px">Hands-on guides</h1>
+  <p class="group-note"><strong>Not public yet.</strong> {e(HAND_NOTE.replace("this guide", "these guides").replace("checked it", "checked them").replace("use it", "use them"))}</p>
+  {shelf}<p class="board-back"><a href="board.html">What fifty AI visitors think of the guides</a></p></section>""", depth=2,
+                 path=f"{HAND_DIR}/", extra_head=NOINDEX))
 
 # ---------------------------------------------------------------- studio machine monitor (reached only through the ant in the home footer)
 GIST_ID = "2c0137b06cd1d59b5ce603fed916861e"   # set after the PC monitor has made its gist (Documents\\TremorGlove_Project\\cnc_monitor\\gist_id.txt)
