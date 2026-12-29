@@ -309,6 +309,33 @@ PROJECTS = [
     },
     # ---------------- Film
     {
+        "slug": "art-school-with-a-terrible-mug",
+        "group": "videos",
+        "title": "How to Get Into Art School with a Terrible Mug",
+        "year": "2026",
+        "medium": "Cartoon, 5 minutes",
+        "summary": "Gigi Artistzan has three months to make a portfolio, eleven thousand photos of a cat, and one failed clay cup.",
+        "cover": "media/gigi/episode-1.png",
+        "film": {"src": "assets/video/gigi-episode-1.mp4", "poster": "media/gigi/episode-1.png",
+                 "download": "Download the video", "note": "MP4, 5 min 13 s, 1920 x 1080, 44 MB. English voice and captions.",
+                 "srt": "assets/video/gigi-episode-1.srt"},
+        "meta": [
+            ("Series", "Gigi Artistzan, episode 1"),
+            ("For", "Anyone who needs a portfolio and does not know where to start"),
+            ("Characters", "Gigi and the boy come from a sketch by Sorin Angeleanu. The sketch is in the film."),
+            ("Made with", "Drawn and animated with code by Claude, an AI by Anthropic. The voice is an AI voice (Kokoro)."),
+        ],
+        "body": [
+            ("p", "A portfolio is not a museum of perfect things. It is a story about how you think. Here are the five steps:"),
+            ("ol", ["Dig: collect everything you have made. Do not judge yet.",
+                    "Photograph: a table next to a window, white paper, lamps and flash off.",
+                    "Show the mess: the spark, the tries, the disaster, the result.",
+                    "Choose: keep what makes you say \u201cthat\u2019s me\u201d. Start strong, end strong.",
+                    "Read the rules: every school asks for something different, so check its own page."]),
+            ("p", "Homework, ten minutes: find your best failure, photograph it by a window, and write three lines about it. That is page one."),
+        ],
+    },
+    {
         "slug": "ten-skills-before-art-school",
         "group": "videos",
         "title": "10 Skills to Sharpen Before Art School",
