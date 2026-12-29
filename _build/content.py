@@ -5,7 +5,7 @@ ARTIST = {
     "name": "Sorin Angeleanu",
     "tagline": "Interactive media artist working with AI, electronics, sound and moving image.",
     "location": "The Hague, the Netherlands",
-    "form_key": "",   # Web3Forms access key (public by design). It decides which mailbox receives the messages.
+    "form_key": "fd2455f4-39e4-4e14-98dd-16e71bbe4f1b",   # Web3Forms access key (public by design). It decides which mailbox receives the messages.
     "instagram": "https://www.instagram.com/s.a.d.2026/",
     "instagram_handle": "@s.a.d.2026",
 }
