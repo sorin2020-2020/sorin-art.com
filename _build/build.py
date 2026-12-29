@@ -99,7 +99,7 @@ ANT_LINK = """<div class="ant-track"><a class="ant" href="monitor.html" aria-lab
 
 
 # ---------------------------------------------------------------- the dancing plant (link to the board of the AI reviewers)
-PLANT_LINK = """<a class="plant" href="{r}board.html" aria-label="Review board: what fifty AI visitors think of the guides" title="what do the AI visitors say?">
+PLANT_LINK = """<a class="plant" href="{r}board.html" aria-label="Review board: what the AI visitors think of the guides" title="what do the AI visitors say?">
 <svg viewBox="0 0 60 84" width="60" height="84" aria-hidden="true"><path d="M20 66 H40 L37 82 H23 Z" fill="currentColor"/>
 <g class="p1"><path d="M30 67 C28 60 28 56 30 50" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
 <path class="leaf" d="M29 58 C20 60 13 55 10 47 C20 46 27 50 29 58 Z" fill="currentColor"/>
@@ -520,7 +520,7 @@ for i, p in enumerate(order + hands):
     where = HAND_DIR if hidden else "work"
     doc = page(p["title"], html_out, depth=1, desc=f"{p['title']}: {p['summary']}",
                cls="is-project" + (" is-thesis" if p.get("template") == "thesis" else ""),
-               path=f"{where}/{p['slug']}.html", image=ogimg, plant=hidden, extra_head=NOINDEX if hidden else "")
+               path=f"{where}/{p['slug']}.html", image=ogimg, plant=bool(p.get("book")), extra_head=NOINDEX if hidden else "")
     with open(os.path.join(OUT, where, p["slug"] + ".html"), "w") as f:
         f.write(to_hands(doc) if hidden else doc)
 
@@ -602,7 +602,7 @@ index_body = f"""<section class="hero">
 {chr(10).join(groups_html)}
 </div>"""
 with open(os.path.join(OUT, "index.html"), "w") as f:
-    f.write(page(ARTIST["name"], index_body, cls="is-home", path="", ant=True))
+    f.write(page(ARTIST["name"], index_body, cls="is-home", path="", ant=True, plant=True))
 
 # ---------------------------------------------------------------- jewellery
 if JEWELLERY:
@@ -699,9 +699,9 @@ with open(os.path.join(OUT, "about.html"), "w") as f:
 REV = json.load(open(os.path.join(HERE, "reviews.json")))
 rev_titles = {p["slug"]: p["title"] for p in PROJECTS if p.get("book")}
 rev_leaf = '<svg viewBox="0 0 12 12" width="13" height="13"><path d="M1 11 C0 4 5 1 11 1 C11 7 8 12 1 11 Z"/></svg>'
-def rev_card(v):
+def rev_card(v, public):
     leaves = "".join(f'<span class="{"on" if i < v["stars"] else "off"}">{rev_leaf}</span>' for i in range(5))
-    links = ", ".join(f'<a href="{g if g in HANDS_ON else "../../work/" + g}.html">{e(rev_titles[g])}</a>' for g in v["guides"])
+    links = ", ".join(f'<a href="{"work/" + g if public else g if g in HANDS_ON else "../../work/" + g}.html">{e(rev_titles[g])}</a>' for g in v["guides"])
     return f"""<li class="note" data-guides="{' '.join(v['guides'])}">
   <h3>{e(v['who'])}</h3>
   <p class="note-leaves" role="img" aria-label="{v['stars']} of 5 leaves">{leaves}</p>
@@ -709,19 +709,24 @@ def rev_card(v):
   <p class="note-wish"><span>Wish</span> {e(v['wish'])}</p>
   {f'<p class="note-done"><span>Repaired</span> {e(v["done"])}</p>' if v.get("done") else ''}<p class="note-guides">{links}</p>
 </li>"""
-rev_opts = "".join(f'<option value="{s}">{e(n)}</option>' for s, n in rev_titles.items())
-board_body = f"""<section class="board">
+def board(public):
+    """public=True: only the opinions that are entirely about visible guides. False: all of them, for the hidden shelf."""
+    notes = [v for v in REV["notes"] if not public or not set(v["guides"]) & set(HANDS_ON)]
+    T = REV["public"] if public else REV
+    seen = {g for v in notes for g in v["guides"]}
+    rev_opts = "".join(f'<option value="{s}">{e(n)}</option>' for s, n in rev_titles.items() if s in seen)
+    return f"""<section class="board">
   <h1>The review board</h1>
-  <p class="board-warn"><strong>These visitors do not exist.</strong> {e(REV['warning'])}</p>
-  <div class="prose">{''.join(f'<p>{e(t)}</p>' for t in REV['intro'])}</div>
+  <p class="board-warn"><strong>These visitors do not exist.</strong> {e(T['warning'])}</p>
+  <div class="prose">{''.join(f'<p>{e(t)}</p>' for t in T['intro'])}</div>
   <h2 class="gallery-title">What they changed</h2>
-  <ul class="board-fixes">{''.join(f'<li>{e(t)}</li>' for t in REV['changed'])}</ul>
-  <div class="board-bar"><h2 class="gallery-title">Fifty opinions <span id="b-count">{len(REV['notes'])}</span></h2>
+  <ul class="board-fixes">{''.join(f'<li>{e(t)}</li>' for t in T['changed'])}</ul>
+  <div class="board-bar"><h2 class="gallery-title">Opinions <span id="b-count">{len(notes)}</span></h2>
   <label>About <select id="b-pick"><option value="">all guides</option>{rev_opts}</select></label></div>
   <ul class="notes" id="b-notes">
-{chr(10).join(rev_card(v) for v in REV['notes'])}
+{chr(10).join(rev_card(v, public) for v in notes)}
   </ul>
-  <p class="board-back"><a href="index.html">Back to the guides</a></p>
+  <p class="board-back"><a href="{"index.html#guides" if public else "index.html"}">Back to the guides</a></p>
 </section>
 <script>
 (function () {{
@@ -733,8 +738,11 @@ board_body = f"""<section class="board">
   }});
 }})();
 </script>"""
+with open(os.path.join(OUT, "board.html"), "w") as f:
+    f.write(page("Review board", board(True), desc="Opinions about the guides, written by AI agents.", cls="is-board", path="board.html",
+                 extra_head='<meta name="robots" content="noindex">\n'))
 with open(os.path.join(OUT, HAND_DIR, "board.html"), "w") as f:
-    f.write(page("Review board", board_body, depth=2, desc="Fifty opinions about the guides, written by AI agents.", cls="is-board",
+    f.write(page("Review board", board(False), depth=2, desc="Fifty opinions about the guides, written by AI agents.", cls="is-board",
                  path=f"{HAND_DIR}/board.html", extra_head=NOINDEX))
 
 # ---------------------------------------------------------------- the hidden shelf (no page links to it)
