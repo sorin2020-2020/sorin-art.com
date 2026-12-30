@@ -54,3 +54,8 @@ Python 3 with Pillow (`pip install pillow`).
 
 Guides in the list `HANDS_ON` (at the end of `content.py`) are only at `sorin-art.com/guides/handson`. No page links to them, they are not in the sitemap, and search engines are asked not to show them.
 To make one public again: delete its line in `HANDS_ON`, run `python3 _build/build.py`, commit and push. Its page and its files move back by themselves.
+
+## The audio reading of the thesis
+
+The chapters are in `assets/audio/thesis/` as `NN-male.mp3` and `NN-female.mp3`. Their titles and lengths (seconds) are in `_build/thesis-audio.json`.
+To replace a chapter, put a new file with the same name there, change its length in the JSON file, run `python3 _build/build.py`, commit and push.

@@ -508,3 +508,17 @@ a.book-button:hover { color: var(--on-signal); }
 .contact-form .book-button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 .contact-status { min-height: 1.5em; margin: 16px 0 0; font-weight: 600; }
 .contact-note { color: var(--mute); font-size: var(--step--1); line-height: 1.5; margin-top: 18px; }
+
+/* ---------- thesis: listen */
+.listen { margin-bottom: clamp(48px, 7vw, 88px); max-width: var(--measure); }
+.listen h2 { font-size: var(--step-1); font-stretch: 108%; margin-bottom: 12px; }
+.listen-voices { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+.listen-voices button { font: inherit; font-weight: 600; min-height: 44px; padding: 8px 16px; cursor: pointer; color: var(--ink); background: transparent; border: 1px solid var(--ink); border-radius: 0; }
+.listen-voices button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.listen-now { font-weight: 700; margin: 0 0 8px; }
+.listen audio { display: block; width: 100%; margin-bottom: 14px; }
+.listen .toc li { padding: 0; }
+.listen .toc button { font: inherit; text-align: left; width: 100%; min-height: 44px; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 8px 0; color: inherit; background: none; border: 0; cursor: pointer; }
+.listen .toc button:hover, .listen .toc button[aria-current="true"] { color: var(--signal); }
+.listen .toc button[aria-current="true"] { font-weight: 700; }
+.thesis-download { display: flex; flex-wrap: wrap; gap: 12px; }

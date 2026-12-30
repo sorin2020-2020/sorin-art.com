@@ -233,3 +233,47 @@
       .then(function () { button.disabled = false; label.textContent = "Send"; });
   });
 })();
+
+// Listen: thesis chapters in two voices; the next chapter starts by itself.
+(function () {
+  "use strict";
+  document.querySelectorAll("[data-listen]").forEach(function (box) {
+    var audio = box.querySelector("audio");
+    var now = box.querySelector(".listen-now");
+    var chapters = Array.prototype.slice.call(box.querySelectorAll("[data-chapter]"));
+    var voices = Array.prototype.slice.call(box.querySelectorAll("[data-voice]"));
+    var pattern = box.getAttribute("data-src");
+    var chapter = 0, voice = "male";
+
+    function load(play, share) {
+      audio.src = pattern.replace("{c}", chapters[chapter].getAttribute("data-chapter")).replace("{v}", voice);
+      now.textContent = chapters[chapter].querySelector("span").textContent;
+      chapters.forEach(function (b, i) {
+        if (i === chapter) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current");
+        var len = b.querySelector(".pg");
+        len.textContent = len.getAttribute("data-" + voice);
+      });
+      if (share) {
+        audio.preload = "metadata";
+        audio.addEventListener("loadedmetadata", function () { audio.currentTime = share * audio.duration; }, { once: true });
+      }
+      if (play) { var p = audio.play(); if (p) p.catch(function () {}); }
+    }
+    chapters.forEach(function (b, i) {
+      b.addEventListener("click", function () { chapter = i; load(true); });
+    });
+    // Changing the voice keeps the place in the chapter
+    voices.forEach(function (b) {
+      b.addEventListener("click", function () {
+        if (b.getAttribute("data-voice") === voice) return;
+        var playing = !audio.paused, share = audio.duration ? audio.currentTime / audio.duration : 0;
+        voice = b.getAttribute("data-voice");
+        voices.forEach(function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+        load(playing, share);
+      });
+    });
+    audio.addEventListener("ended", function () {
+      if (chapter < chapters.length - 1) { chapter++; load(true); }
+    });
+  });
+})();

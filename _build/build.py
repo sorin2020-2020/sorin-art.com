@@ -401,6 +401,34 @@ def to_hands(html):
 
 
 # ---------------------------------------------------------------- thesis page
+def thesis_audio(t):
+    """Listen player: chapters and lengths come from _build/<audio>.json, the files are in assets/audio/thesis/."""
+    if not t.get("audio"):
+        return ""
+    chapters = json.load(open(os.path.join(HERE, t["audio"]), encoding="utf-8"))
+    first = "../assets/audio/thesis/00-male.mp3"
+    mins = lambda s: f"{int(s) // 60}:{int(s) % 60:02d}"
+    items = "\n".join(
+        f'<li><button type="button" data-chapter="{i:02d}"><span>{e(c["title"])}</span>'
+        f'<span class="pg" data-male="{mins(c["male"])}" data-female="{mins(c["female"])}">{mins(c["male"])}</span></button></li>'
+        for i, c in enumerate(chapters))
+    total = round(sum(c["male"] for c in chapters) / 60)
+    return f"""  <section class="listen" aria-labelledby="listen" data-listen data-src="../assets/audio/thesis/{{c}}-{{v}}.mp3">
+    <h2 id="listen">Listen to the thesis</h2>
+    <p>The complete text of version two, about {total} minutes, read by a synthetic voice. Footnotes, figures and the bibliography are only in the PDF.</p>
+    <div class="listen-voices" role="group" aria-label="Voice">
+      <button type="button" data-voice="male" aria-pressed="true">Male voice</button>
+      <button type="button" data-voice="female" aria-pressed="false">Female voice</button>
+    </div>
+    <p class="listen-now" aria-live="polite">{e(chapters[0]["title"])}</p>
+    <audio controls preload="none" src="{first}"></audio>
+    <ol class="toc listen-list">
+{items}
+    </ol>
+  </section>
+"""
+
+
 def thesis_page(p, prev_p, next_p):
     t = p["thesis"]
     n = t["frames"]
@@ -435,11 +463,11 @@ def thesis_page(p, prev_p, next_p):
 {changed}
     </ul>
     <blockquote class="pull"><p>{e(t['pull_quote'])}</p></blockquote>
-    <p class="thesis-download"><a class="button" href="../assets/thesis/{t['pdf']}" download>Download the thesis (PDF, {t['pdf_size']})</a></p>
+    <p class="thesis-download">{'<a class="button" href="#listen">Listen to the thesis</a> ' if t.get('audio') else ''}<a class="button" href="../assets/thesis/{t['pdf']}" download>Download the thesis (PDF, {t['pdf_size']})</a></p>
   </div>
 </div>
 <div class="project-body thesis-after">
-  <section class="contents" aria-labelledby="toc">
+{thesis_audio(t)}  <section class="contents" aria-labelledby="toc">
     <h2 id="toc">Contents</h2>
     <ol class="toc">
 {contents}
