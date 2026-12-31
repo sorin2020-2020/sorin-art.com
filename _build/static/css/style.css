@@ -522,3 +522,5 @@ a.book-button:hover { color: var(--on-signal); }
 .listen .toc button:hover, .listen .toc button[aria-current="true"] { color: var(--signal); }
 .listen .toc button[aria-current="true"] { font-weight: 700; }
 .thesis-download { display: flex; flex-wrap: wrap; gap: 12px; }
+.prose a.button { color: var(--paper); }
+.prose a.button:hover { color: var(--on-signal); }
